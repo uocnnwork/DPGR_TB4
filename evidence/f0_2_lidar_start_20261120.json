@@ -1,0 +1,67 @@
+[
+  [
+    1,
+    {
+      "start": {
+        "rc": 1,
+        "out": "Traceback (most recent call last):\n  File \"/home/ubuntu/DPGR_TB4/tools/f0_2_lidar_motor.py\", line 37, in <module>\n    main()\n  File \"/home/ubuntu/DPGR_TB4/tools/f0_2_lidar_motor.py\", line 28, in main\n    raise TimeoutError(f'service timed out: {service}')\nTimeoutError: service timed out: /robot1/start_motor\n"
+      },
+      "scan": {
+        "rc": 0,
+        "out": "{\"robot\": 1, \"ready_for_pose_review\": false, \"issues\": [\"scan_missing\", \"odom_missing\", \"amcl_pose_missing\", \"tf_map_odom_missing\", \"tf_odom_base_link_missing\"], \"observations\": {}}\n"
+      }
+    }
+  ],
+  [
+    2,
+    {
+      "start": {
+        "rc": 0,
+        "out": "{\"service\": \"/robot2/start_motor\", \"success\": true}\n"
+      },
+      "scan": {
+        "rc": 0,
+        "out": "{\"robot\": 2, \"ready_for_pose_review\": false, \"issues\": [\"amcl_pose_missing\", \"tf_map_odom_missing\"], \"observations\": {\"tf_odom_base_link\": {\"received_wall_s\": 1795169955.2492416, \"stamp_s\": 1795169955.2135503, \"frame_id\": \"odom\", \"child_frame_id\": \"base_link\", \"age_s\": 0.036}, \"odom\": {\"received_wall_s\": 1795169955.2004168, \"stamp_s\": 1795169955.1655486, \"frame_id\": \"odom\", \"age_s\": 0.084}, \"scan\": {\"received_wall_s\": 1795169955.16498, \"stamp_s\": 1795169955.1637957, \"frame_id\": \"rplidar_link\", \"age_s\": 0.086}}}\n"
+      }
+    }
+  ],
+  [
+    3,
+    {
+      "start": {
+        "rc": 0,
+        "out": "{\"service\": \"/robot3/start_motor\", \"success\": true}\n"
+      },
+      "scan": {
+        "rc": 0,
+        "out": "{\"robot\": 3, \"ready_for_pose_review\": false, \"issues\": [\"amcl_pose_missing\", \"tf_map_odom_missing\"], \"observations\": {\"scan\": {\"received_wall_s\": 1795169954.85249, \"stamp_s\": 1795169954.8514075, \"frame_id\": \"rplidar_link\", \"age_s\": 0.045}, \"odom\": {\"received_wall_s\": 1795169954.8489466, \"stamp_s\": 1795169954.8123271, \"frame_id\": \"odom\", \"age_s\": 0.084}, \"tf_odom_base_link\": {\"received_wall_s\": 1795169954.896425, \"stamp_s\": 1795169954.8603795, \"frame_id\": \"odom\", \"child_frame_id\": \"base_link\", \"age_s\": 0.036}}}\n"
+      }
+    }
+  ],
+  [
+    4,
+    {
+      "start": {
+        "rc": 0,
+        "out": "{\"service\": \"/robot4/start_motor\", \"success\": true}\n"
+      },
+      "scan": {
+        "rc": 0,
+        "out": "{\"robot\": 4, \"ready_for_pose_review\": false, \"issues\": [\"amcl_pose_missing\", \"tf_map_odom_missing\"], \"observations\": {\"scan\": {\"received_wall_s\": 1795169952.7484894, \"stamp_s\": 1795169952.746776, \"frame_id\": \"rplidar_link\", \"age_s\": 0.089}, \"odom\": {\"received_wall_s\": 1795169952.8355675, \"stamp_s\": 1795169952.806273, \"frame_id\": \"odom\", \"age_s\": 0.03}, \"tf_odom_base_link\": {\"received_wall_s\": 1795169952.8318505, \"stamp_s\": 1795169952.806273, \"frame_id\": \"odom\", \"child_frame_id\": \"base_link\", \"age_s\": 0.03}}}\n"
+      }
+    }
+  ],
+  [
+    5,
+    {
+      "start": {
+        "rc": 0,
+        "out": "{\"service\": \"/robot5/start_motor\", \"success\": true}\n"
+      },
+      "scan": {
+        "rc": 0,
+        "out": "{\"robot\": 5, \"ready_for_pose_review\": false, \"issues\": [\"odom_stale\", \"amcl_pose_missing\", \"tf_map_odom_missing\", \"tf_odom_base_link_stale\"], \"observations\": {\"scan\": {\"received_wall_s\": 1795169952.4843018, \"stamp_s\": 1795169952.4830792, \"frame_id\": \"rplidar_link\", \"age_s\": 0.112}, \"tf_odom_base_link\": {\"received_wall_s\": 1795169948.6941996, \"stamp_s\": 1795169948.6625519, \"frame_id\": \"odom\", \"child_frame_id\": \"base_link\", \"age_s\": 3.933}, \"odom\": {\"received_wall_s\": 1795169948.6990364, \"stamp_s\": 1795169948.6625519, \"frame_id\": \"odom\", \"age_s\": 3.933}}}\n"
+      }
+    }
+  ]
+]

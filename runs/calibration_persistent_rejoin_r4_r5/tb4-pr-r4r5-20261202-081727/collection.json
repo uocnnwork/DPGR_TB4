@@ -1,0 +1,108 @@
+{
+  "run_id": "tb4-pr-r4r5-20261202-081727",
+  "protocol": "persistent GO, initial PBC then same-GO invitation rejoin, 5200 MHz, 24 dBm",
+  "nodes": {
+    "R4": {
+      "copied": {
+        "session.log": true,
+        "summary.json": true,
+        "restore.json": true,
+        "evidence.json": true,
+        "phase-trace.jsonl": true,
+        "manifest.json": true
+      },
+      "complete": true,
+      "status": "failed",
+      "restore_verified": true,
+      "intervals_s": {
+        "first_join_request_to_group_s": null,
+        "first_start_to_udp_stable_s": null,
+        "rejoin_start_to_group_s": null,
+        "rejoin_start_to_data_s": null,
+        "rejoin_start_to_invite_request_s": null,
+        "invite_request_to_group_s": null,
+        "group_to_data_s": null
+      },
+      "persistent_rejoin": null,
+      "event_utc": {
+        "EXPERIMENT_START": "2026-12-02T08:18:37.245411+00:00",
+        "GROUP_STARTED": "2026-12-02T08:18:38.171356+00:00",
+        "RESTORE_VERIFIED": "2026-12-02T08:21:42.172177+00:00",
+        "EXPERIMENT_FAILED": "2026-12-02T08:19:47.200604+00:00"
+      },
+      "sha256": {
+        "session.log": "92421a15be5c09c500b336b25079de3e4b1f3af53842c73840c8417759fd2f41",
+        "summary.json": "ec859bf7a64814cfa5c944c3aa760502a038f7f23c14ab19771caa371db6af7f",
+        "restore.json": "92c6b4871455a7ba95cf4038635e5dfb3a27d17c95445fcdfef15a05a77c8bc1",
+        "evidence.json": "c0feb39b85b1c8bd3c64325b6d1ba448a87eec9f778a8a402f4b2de47305d979",
+        "phase-trace.jsonl": "86966f667fdd0cdfbdb18d3f79e5a8c0d7f8176dcd0425eebfd8f6b241330c5a",
+        "manifest.json": "6816bb1a23ca133593fb49012e574d98947a0a53cec663924fc3e2056b81a81f"
+      },
+      "summary": {
+        "status": "failed",
+        "role": "go",
+        "final_role": "go",
+        "acceptance": "persistent_rejoin",
+        "run_id": "tb4-pr-r4r5-20261202-081727",
+        "reason": "Initial UDP was not healthy at scheduled rejoin",
+        "switched": false,
+        "pre_stats": null,
+        "pre_passed": false,
+        "promotion_received": false,
+        "promote_attempts": 0,
+        "restore_verified": true
+      }
+    },
+    "R5": {
+      "copied": {
+        "session.log": true,
+        "summary.json": true,
+        "restore.json": true,
+        "evidence.json": true,
+        "phase-trace.jsonl": true,
+        "manifest.json": true
+      },
+      "complete": true,
+      "status": "failed",
+      "restore_verified": true,
+      "intervals_s": {
+        "first_join_request_to_group_s": null,
+        "first_start_to_udp_stable_s": null,
+        "rejoin_start_to_group_s": null,
+        "rejoin_start_to_data_s": null,
+        "rejoin_start_to_invite_request_s": null,
+        "invite_request_to_group_s": null,
+        "group_to_data_s": null
+      },
+      "persistent_rejoin": null,
+      "event_utc": {
+        "EXPERIMENT_START": "2026-12-02T08:18:37.251590+00:00",
+        "RESTORE_VERIFIED": "2026-12-02T08:21:42.416616+00:00",
+        "EXPERIMENT_FAILED": "2026-12-02T08:19:32.894013+00:00"
+      },
+      "sha256": {
+        "session.log": "1277aa5dfbcb4d6d32f9a1a3308e5ae2bcce0e42a4696bc5cf645a1116e8b5a8",
+        "summary.json": "16c3a72bf25930ec637333562d6b567858f2b6fe1b25c6525da023a8416e633e",
+        "restore.json": "92c6b4871455a7ba95cf4038635e5dfb3a27d17c95445fcdfef15a05a77c8bc1",
+        "evidence.json": "556141b1ff2bb60157496f794c8bac07c992e856ada2a6763ac7b6fc67c9f116",
+        "phase-trace.jsonl": "03b81c049c03cd69608d3a7ca8875dbca74742722fe13e77b6d06a84bfa5d4d5",
+        "manifest.json": "e6224dae83f7644adb10cee498a900b23d09345a7d7c7aaea49f1688c57da4b0"
+      },
+      "summary": {
+        "status": "failed",
+        "role": "client",
+        "final_role": "client",
+        "acceptance": "persistent_rejoin",
+        "run_id": "tb4-pr-r4r5-20261202-081727",
+        "reason": "No P2P group before join timeout",
+        "switched": false,
+        "pre_stats": null,
+        "pre_passed": false,
+        "promotion_received": false,
+        "promote_attempts": 0,
+        "restore_verified": true
+      }
+    }
+  },
+  "measurement_definition": "monotonic local host observation times"
+}

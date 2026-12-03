@@ -1,0 +1,10 @@
+{
+  "ip": "10.11.57.173",
+  "probe": {
+    "serial": "100000001e29ae6f",
+    "rc": 0,
+    "stdout": "{\"motion_started\": true, \"reason\": \"duration reached\", \"command_mps\": 0.03, \"command_duration_s\": 1.078, \"odom_samples\": 70, \"scan_samples\": 26, \"front_clearance_m\": 2.259999990463257, \"displacement_m\": 0.027574474010585746, \"peak_reported_speed_mps\": 0.0323396700294554, \"final_speed_mps\": 0.0}\n",
+    "stderr": "",
+    "config_sha256": "b5e0501a04f673821fb683823b5f52efa7e9b6343058274a468603858eea0539"
+  }
+}

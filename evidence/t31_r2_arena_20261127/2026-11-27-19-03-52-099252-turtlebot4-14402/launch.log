@@ -1,0 +1,12 @@
+1795781032.1028223 [INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/t31_r2_arena_20261127/2026-11-27-19-03-52-099252-turtlebot4-14402
+1795781032.1034875 [INFO] [launch]: Default logging verbosity is set to INFO
+1795781032.5556357 [INFO] [map_server-1]: process started with pid [14487]
+1795781032.5563309 [INFO] [amcl-2]: process started with pid [14488]
+1795781032.5570047 [INFO] [lifecycle_manager-3]: process started with pid [14489]
+1795781337.0052519 [WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+1795781337.1557708 [INFO] [lifecycle_manager-3]: sending signal 'SIGINT' to process[lifecycle_manager-3]
+1795781337.1738501 [INFO] [amcl-2]: sending signal 'SIGINT' to process[amcl-2]
+1795781337.1865969 [INFO] [map_server-1]: sending signal 'SIGINT' to process[map_server-1]
+1795781338.0952601 [INFO] [lifecycle_manager-3]: process has finished cleanly [pid 14489]
+1795781338.2136657 [INFO] [map_server-1]: process has finished cleanly [pid 14487]
+1795781338.4663854 [INFO] [amcl-2]: process has finished cleanly [pid 14488]

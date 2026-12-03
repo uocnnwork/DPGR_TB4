@@ -1,0 +1,11 @@
+{"started_utc_ns": 1795851507719842303, "robot_id": "R2", "run_id": "t32-main-radio-r1r2-20261128b", "runtime_config": "/home/ubuntu/DPGR_TB4/config/t32-main-radio-r1r2-20261128b.yaml"}
+{
+  "ready": true,
+  "issues": [],
+  "robot_id": "R2",
+  "run_id": "t32-main-radio-r1r2-20261128b"
+}
+[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/f2_1_ros/2026-11-28-14-38-36-216876-turtlebot4-34724
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [dpgr_agent-1]: process started with pid [34817]
+[INFO] [dpgr_agent-1]: process has finished cleanly [pid 34817]

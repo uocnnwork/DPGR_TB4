@@ -1,0 +1,31 @@
+{
+  "ip": "10.11.57.174",
+  "probe": {
+    "robot_id": "R4",
+    "serial": "100000006fcd8c34",
+    "env": {
+      "rc": 0,
+      "out": "rmw_cyclonedds_cpp\n0\n\nTrue\n"
+    },
+    "usb": {
+      "rc": 0,
+      "out": "Bus 001 Device 006: ID 03e7:2485 Intel Movidius MyriadX\n"
+    },
+    "camera_process": {
+      "rc": 0,
+      "out": "   1347 /opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=oakd_container -r __ns:=/robot4\n"
+    },
+    "camera_topics": {
+      "rc": 0,
+      "out": "/robot4/oakd/rgb/preview/image_raw [sensor_msgs/msg/Image]\n"
+    },
+    "camera_services": {
+      "rc": 0,
+      "out": "/robot4/oakd/start_camera [std_srvs/srv/Trigger]\n/robot4/oakd/stop_camera [std_srvs/srv/Trigger]\n"
+    },
+    "sample": {
+      "rc": 0,
+      "out": "{\"samples\": [], \"observed_count\": 0, \"graph_publishers\": [[\"/robot4/oakd/rgb/preview/image_raw\", [\"sensor_msgs/msg/Image\"]], [\"/robot4/oakd/rgb/preview/image_raw/compressed\", [\"sensor_msgs/msg/CompressedImage\"]]]}\n"
+    }
+  }
+}

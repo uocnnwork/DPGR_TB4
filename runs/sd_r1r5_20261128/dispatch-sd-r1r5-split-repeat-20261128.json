@@ -1,0 +1,34 @@
+{
+  "run_id": "sd-r1r5-split-repeat-20261128",
+  "restore_delay_s": 155,
+  "robots": {
+    "R1": {
+      "restore_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.171's  \r\nSUDO_Running timer as unit: dpgr-f21-r1-restore-261128.timer\r\nWill run service as unit: dpgr-f21-r1-restore-261128.service\r\n"
+      },
+      "restore_active": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.171's  \r\nactive\r\n"
+      },
+      "worker_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.171's  \r\nSUDO_Running timer as unit: dpgr-f21-r1-worker-261128.timer\r\nWill run service as unit: dpgr-f21-r1-worker-261128.service\r\n"
+      }
+    },
+    "R5": {
+      "restore_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.175's  \r\nSUDO_Running timer as unit: dpgr-f21-r5-restore-261128.timer\r\nWill run service as unit: dpgr-f21-r5-restore-261128.service\r\n"
+      },
+      "restore_active": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.175's  \r\nactive\r\n"
+      },
+      "worker_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.175's  \r\nSUDO_Running timer as unit: dpgr-f21-r5-worker-261128.timer\r\nWill run service as unit: dpgr-f21-r5-worker-261128.service\r\n"
+      }
+    }
+  }
+}

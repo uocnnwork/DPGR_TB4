@@ -1,0 +1,34 @@
+{
+  "run_id": "gate2-relay-20261126a",
+  "mode": "relay",
+  "code_sha256": "d3380374ed17744f9485e6ac17233f2f51670ebaed97cba95fba4fbbfa4cc893",
+  "runtime_sha256": {
+    "R2": "c71ae5588a319a5933700e2e4fd540c3c89f259bb976b42ed387619548507b67",
+    "R1": "c71ae5588a319a5933700e2e4fd540c3c89f259bb976b42ed387619548507b67",
+    "R4": "c71ae5588a319a5933700e2e4fd540c3c89f259bb976b42ed387619548507b67",
+    "R3": "c71ae5588a319a5933700e2e4fd540c3c89f259bb976b42ed387619548507b67",
+    "R5": "01cedcbe32ef3a5aefd2f278b72f90859489a59a18573bed701b23e45c22cc72"
+  },
+  "robots": {
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"code_sha256\": \"d3380374ed17744f9485e6ac17233f2f51670ebaed97cba95fba4fbbfa4cc893\", \"runtime_sha256\": \"c71ae5588a319a5933700e2e4fd540c3c89f259bb976b42ed387619548507b67\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/gate2-relay-20261126a-R2.json\"}\r\n"
+    },
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"code_sha256\": \"d3380374ed17744f9485e6ac17233f2f51670ebaed97cba95fba4fbbfa4cc893\", \"runtime_sha256\": \"c71ae5588a319a5933700e2e4fd540c3c89f259bb976b42ed387619548507b67\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/gate2-relay-20261126a-R1.json\"}\r\n"
+    },
+    "R4": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.174's  \r\n{\"robot_id\": \"R4\", \"code_sha256\": \"d3380374ed17744f9485e6ac17233f2f51670ebaed97cba95fba4fbbfa4cc893\", \"runtime_sha256\": \"c71ae5588a319a5933700e2e4fd540c3c89f259bb976b42ed387619548507b67\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/gate2-relay-20261126a-R4.json\"}\r\n"
+    },
+    "R3": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.173's  \r\n{\"robot_id\": \"R3\", \"code_sha256\": \"d3380374ed17744f9485e6ac17233f2f51670ebaed97cba95fba4fbbfa4cc893\", \"runtime_sha256\": \"c71ae5588a319a5933700e2e4fd540c3c89f259bb976b42ed387619548507b67\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/gate2-relay-20261126a-R3.json\"}\r\n"
+    },
+    "R5": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot_id\": \"R5\", \"code_sha256\": \"d3380374ed17744f9485e6ac17233f2f51670ebaed97cba95fba4fbbfa4cc893\", \"runtime_sha256\": \"01cedcbe32ef3a5aefd2f278b72f90859489a59a18573bed701b23e45c22cc72\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/gate2-relay-20261126a-R5.json\"}\r\n"
+    }
+  }
+}

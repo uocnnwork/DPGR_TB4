@@ -1,0 +1,21 @@
+{
+  "run_id": "wfd-s1-20261128-175450",
+  "scenario": 1,
+  "passed": false,
+  "checks": {
+    "destinations": false,
+    "go_relay": true,
+    "two_confirmed_turns": false,
+    "distinct_frames": false,
+    "no_spin_failure": false,
+    "spin_between_frames": false
+  },
+  "frames": [
+    {
+      "job_id": "2c5878259adffa23810cbca8",
+      "destination": "R1",
+      "sha256": "74eaa18e933a58259425476535f30e3729d36ad2fe026bafd603a28a833f0e92",
+      "bytes": 7906
+    }
+  ]
+}

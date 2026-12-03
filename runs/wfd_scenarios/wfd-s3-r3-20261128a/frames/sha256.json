@@ -1,0 +1,12 @@
+{
+  "R2": {},
+  "R1": {
+    "received/1d77b1ac4e34ccd8aa3d4191.jpg": "c1506df78e0ea99684ddea0d15f1d08886aa7c283b4a279b5811dd23d51c8e28"
+  },
+  "R3": {
+    "1d77b1ac4e34ccd8aa3d4191.jpg": "c1506df78e0ea99684ddea0d15f1d08886aa7c283b4a279b5811dd23d51c8e28"
+  },
+  "R4": {
+    "custody/1d77b1ac4e34ccd8aa3d4191.jpg": "c1506df78e0ea99684ddea0d15f1d08886aa7c283b4a279b5811dd23d51c8e28"
+  }
+}

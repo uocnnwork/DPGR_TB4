@@ -1,0 +1,14 @@
+{
+  "status": "failed",
+  "role": "go",
+  "final_role": "go",
+  "acceptance": "persistent_rejoin",
+  "run_id": "tb4-pr-r1r2-20261202-085424",
+  "reason": "Persistent invitation did not form a group before timeout",
+  "switched": false,
+  "pre_stats": null,
+  "pre_passed": false,
+  "promotion_received": false,
+  "promote_attempts": 0,
+  "restore_verified": true
+}

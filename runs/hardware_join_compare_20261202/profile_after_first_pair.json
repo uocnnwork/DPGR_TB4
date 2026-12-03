@@ -1,0 +1,56 @@
+{
+  "R1": {
+    "R1-R1.conf": {
+      "mode": "0o600",
+      "networks": 1,
+      "sha256": "53cbc75b440ec2e77e343b4e2123310716f5aca9b0c596da525bf5027f76a009"
+    },
+    "R1-R2.conf": {
+      "mode": "0o600",
+      "networks": 1,
+      "sha256": "df8335785b22e67174753c094e830565f8c0bf837ce0dba1d2460ca36ebef7ac"
+    },
+    "R1-R3.conf": {
+      "mode": "0o600",
+      "networks": 1,
+      "sha256": "d682dc1c24dba175613c52044e5e8b1e333c1aa749811fb8cfa4de6bc054b4b2"
+    },
+    "R1-R4.conf": {
+      "mode": "0o600",
+      "networks": 1,
+      "sha256": "ffea68087f5bebbaf2715f8c53404abb8822c6434a91d255d15a8de64b1dd935"
+    },
+    "R1-R5.conf": {
+      "mode": "0o600",
+      "networks": 1,
+      "sha256": "8c0bbd34520f433240ce3d15b547048752e6a10dfb366b84e8ad5be70a021213"
+    }
+  },
+  "R2": {
+    "R2-R1.conf": {
+      "mode": "0o600",
+      "networks": 1,
+      "sha256": "666ed4a4007593f41b1b11d86343c12a32b1e3db4877a225c6ae3faf8016989c"
+    },
+    "R2-R2.conf": {
+      "mode": "0o600",
+      "networks": 1,
+      "sha256": "001524ed34b3eb6ce578aea23684f81b5fce4a65c57d9a23b2d6be5c8c6550fb"
+    },
+    "R2-R3.conf": {
+      "mode": "0o600",
+      "networks": 1,
+      "sha256": "504a475dee9682bb65a61979854406e53c63200b3f05e1b8c27766a9982eb73b"
+    },
+    "R2-R4.conf": {
+      "mode": "0o600",
+      "networks": 1,
+      "sha256": "4ae975bec9bb3bea2b2b41efe298eb4e860fefa9d21b9d3b8e63df10cb59ff82"
+    },
+    "R2-R5.conf": {
+      "mode": "0o600",
+      "networks": 1,
+      "sha256": "82db58fa2c213e70a7e5241391f1a9e5c9372f83458466ba89a68d88f653b5f1"
+    }
+  }
+}

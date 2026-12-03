@@ -1,0 +1,67 @@
+{
+  "schema_version": 3,
+  "captured_utc": "2026-12-02T08:17:46.582719+00:00",
+  "hostname": "turtlebot4",
+  "kernel": "6.8.0-1068-raspi",
+  "platform": "Linux-6.8.0-1068-raspi-aarch64-with-glibc2.39",
+  "python": "3.12.3",
+  "pyyaml": "6.0.1",
+  "interface": "wlan0",
+  "driver": "brcmfmac",
+  "hardware_model": "Raspberry Pi 4 Model B Rev 1.5",
+  "driver_details": {
+    "driver": "brcmfmac",
+    "version": "7.45.234",
+    "firmware-version": "01-996384e2",
+    "bus-info": "mmc1:0001:1"
+  },
+  "config_sha256": "b394a1fa64b01a4c4487f2b86d0ab91437055514de46820ff0167b5b36f197f5",
+  "config_file_sha256": "2f84858fe4e92c6228457e8c6da10f38822a6dd8142ed24afe83e7f22639630f",
+  "source_sha256": {
+    "turtlebot4ComVerify/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "turtlebot4ComVerify/cli.py": "072e4d91ecd3ba4760ae2b01b290f395a0cab417e319f096bcfcbd5e815cd31d",
+    "turtlebot4ComVerify/continuous_runner.py": "5f4beeba833a63c3c3be619fc45ba9c45d13f00033ea9d62d9b08febbbe5e205",
+    "turtlebot4ComVerify/control.py": "8483f277c3686dd3f051b6987e242b32f73c5b0fd4b56ac2bb9f39dfd7440408",
+    "turtlebot4ComVerify/core.py": "ac9b584bab2c38efaedfb0485615282c6d462d79faea1216b9726513de4f864e",
+    "turtlebot4ComVerify/debug_capture.py": "4fee142a67a0a111a1d2a9676087e17457f334fba93bab150d572fde94bd271d",
+    "turtlebot4ComVerify/dhcp_hook.py": "1fece7b9139a294b26b3ffcfb2a2b61301cbaec95ab03af823b25a893bbc30d7",
+    "turtlebot4ComVerify/evidence.py": "7fdebb1bac72143c9e9b61e021263c7969b55fbcac6c940ba15efa932dcf0d56",
+    "turtlebot4ComVerify/f2_runner.py": "cc62b9913b65785ccb6ca5e8301dc2cf9d536e4695743fe8df4c4606a2d0a8f3",
+    "turtlebot4ComVerify/f2_strategy.py": "5644294db4014273d55901bed0d9992bb7a208a6c5159e5623a6cd73d4c59026",
+    "turtlebot4ComVerify/latency_trace.py": "9ae39aa4d2ac41933e01610fd616e72ae30c6bb58e0d6cb2502a21795aea3ee3",
+    "turtlebot4ComVerify/metadata.py": "d550220c7e7f3fa5c441b15039297ee335e06f128e6f54122de1215614fc37db",
+    "turtlebot4ComVerify/network.py": "0fcd331ae5a03d7270f8bfc96b69932bfcdf601b1cbf86c4c5111d55109bc041",
+    "turtlebot4ComVerify/session.py": "36d7b347ee09453d8999c61a7dbb383c9d300a4a294d64b84466865b23b9e68d"
+  },
+  "measurement_protocol_sha256": null,
+  "supplicant_binary_sha256": "0e029951f34688b7f17d440b3d0a7803916cca26fe09d14bd766bb84e9310e2e",
+  "supplicant_binary_path": "/usr/sbin/wpa_supplicant",
+  "study": {
+    "cohort": "unlabelled",
+    "condition_id": "unspecified",
+    "trial": 1,
+    "distance_m": null,
+    "environment": "unspecified",
+    "participants": [],
+    "execution_order": null,
+    "random_seed": null
+  },
+  "traffic": {
+    "offered_kbps": 0,
+    "payload_bytes": 512
+  },
+  "measurement": {
+    "probe_interval_s": 0.5,
+    "stable_probes": 3,
+    "stable_window_s": 5.0,
+    "supplicant_debug": false,
+    "capture_iw_events": false
+  },
+  "frequency_mhz": 5200,
+  "credential_state_at_start": "fresh_private_supplicant_in_memory",
+  "cache_state_at_start": "fresh_private_supplicant_no_persisted_peer_cache",
+  "trial_order": null,
+  "random_seed": null,
+  "custom_patch_sha256": null,
+  "clock_note": "mono_ns is local to this host; never subtract between hosts"
+}

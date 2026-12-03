@@ -1,0 +1,38 @@
+{
+  "run_id": "sd-r1r5-split-20261128",
+  "go_a": "R1",
+  "go_b": "R5",
+  "sd_directions": [
+    {
+      "source": "R1",
+      "target": "R5",
+      "scheduled": 4,
+      "peer_request_received": 4,
+      "response_received_and_matched": 3,
+      "matched_via_mirror": 1,
+      "timeout": 0,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.0,
+      "loss_denominator_completed_attempts": 3,
+      "rtt_ms_median": 17802.677318999486,
+      "rtt_ms_max": 29829.9132630018
+    },
+    {
+      "source": "R5",
+      "target": "R1",
+      "scheduled": 3,
+      "peer_request_received": 1,
+      "response_received_and_matched": 1,
+      "matched_via_mirror": 0,
+      "timeout": 1,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.5,
+      "loss_denominator_completed_attempts": 2,
+      "rtt_ms_median": 17488.847242999327,
+      "rtt_ms_max": 17488.847242999327
+    }
+  ],
+  "client": null,
+  "f2_1_evidence_complete": true,
+  "issues": []
+}

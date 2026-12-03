@@ -1,0 +1,29 @@
+[INFO] [1795781405.401018951] [robot2.behavior_server]: 
+	behavior_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1795781411.698240590] [robot2.behavior_server]: Configuring
+[INFO] [1795781411.795335395] [robot2.behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[INFO] [1795781411.805111594] [robot2.behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[INFO] [1795781411.819010553] [robot2.behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[INFO] [1795781411.829503206] [robot2.behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors::AssistedTeleop
+[INFO] [1795781411.848902089] [robot2.behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[INFO] [1795781411.924455910] [robot2.behavior_server]: Configuring spin
+[INFO] [1795781412.016254212] [robot2.behavior_server]: Configuring backup
+[INFO] [1795781412.086154907] [robot2.behavior_server]: Configuring drive_on_heading
+[INFO] [1795781412.190751220] [robot2.behavior_server]: Configuring assisted_teleop
+[INFO] [1795781412.340016923] [robot2.behavior_server]: Configuring wait
+[INFO] [1795781418.918776015] [robot2.behavior_server]: Activating
+[INFO] [1795781418.918871810] [robot2.behavior_server]: Activating spin
+[INFO] [1795781418.918933717] [robot2.behavior_server]: Activating backup
+[INFO] [1795781418.918978698] [robot2.behavior_server]: Activating drive_on_heading
+[INFO] [1795781418.919019771] [robot2.behavior_server]: Activating assisted_teleop
+[INFO] [1795781418.919080715] [robot2.behavior_server]: Activating wait
+[INFO] [1795781418.919136196] [robot2.behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[INFO] [1795781461.092475422] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781461.094060160] [robot2.behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[INFO] [1795781461.094428785] [robot2.behavior_server]: Deactivating
+[INFO] [1795781461.094582227] [robot2.behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[INFO] [1795781461.195592422] [robot2.behavior_server]: Cleaning up
+[INFO] [1795781461.400524866] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781462.136187880] [robot2.behavior_server]: Destroying bond (behavior_server) to lifecycle manager.

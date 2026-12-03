@@ -1,0 +1,4 @@
+{
+  "rc": 0,
+  "out": "\rubuntu@10.11.57.175's  \r\n{\"robot_id\": \"R5\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/f2-go-pair-20261120e-runtime.yaml\", \"runtime_sha256\": \"431c5fe1975b0badb8200883493aaf6b9dc8e998e8a01f36708ad2f579910ad8\", \"robots\": \"/home/ubuntu/DPGR_TB4/config/f2-go-pair-20261120e-robots.yaml\", \"robots_sha256\": \"a787d0340544cd299655bb1fd90ebd61e0d2c5316dd59f7dad19e85c18c8aa53\", \"proof\": \"/home/ubuntu/DPGR_TB4/runs/pi_wfd_verify/tb4-pi-parity-20261119-114030/r5-client\", \"camera_jobs\": false, \"roles\": \"GO-GO\"}\r\n"
+}

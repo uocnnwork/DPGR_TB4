@@ -1,0 +1,22 @@
+{
+  "R1": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"path\": \"/home/ubuntu/DPGR_TB4/state/static-pilot-20261130b-R1.jpg\", \"bytes\": 6713, \"sha256\": \"b9545111ed19b449b399aa9d99d060c229c416047a73474e46ed42e940eb4fa9\", \"capture_ns\": 1796026935178360941}\r\n"
+  },
+  "R2": {
+    "rc": 1,
+    "out": "\rubuntu@10.11.57.172's  \r\nTraceback (most recent call last):\r\n  File \"<string>\", line 1, in <module>\r\n  File \"<string>\", line 19, in <module>\r\nTimeoutError: R2 camera did not publish a frame\r\n"
+  },
+  "R3": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.173's  \r\n{\"robot_id\": \"R3\", \"path\": \"/home/ubuntu/DPGR_TB4/state/static-pilot-20261130b-R3.jpg\", \"bytes\": 13993, \"sha256\": \"1b825de61243d8ff0fdf590a46c1d07f59ea13b26acdfaa6076d907f4646f0e5\", \"capture_ns\": 1796026935060740736}\r\n"
+  },
+  "R4": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.174's  \r\n{\"robot_id\": \"R4\", \"path\": \"/home/ubuntu/DPGR_TB4/state/static-pilot-20261130b-R4.jpg\", \"bytes\": 20956, \"sha256\": \"19bf9e187369e39423687a7691857fc764be9f435e9d874c42d6f39f3701f91a\", \"capture_ns\": 1796026933195183776}\r\n"
+  },
+  "R5": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.175's  \r\n{\"robot_id\": \"R5\", \"path\": \"/home/ubuntu/DPGR_TB4/state/static-pilot-20261130b-R5.jpg\", \"bytes\": 5789, \"sha256\": \"1cf5261297c919ea226b42c9be8cd4a358a153ba217f2fd1d2472c50528e860f\", \"capture_ns\": 1796026933237738124}\r\n"
+  }
+}

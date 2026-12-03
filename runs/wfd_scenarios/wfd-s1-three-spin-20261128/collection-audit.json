@@ -1,0 +1,31 @@
+{
+  "run_id": "wfd-s1-three-spin-20261128",
+  "robots": {
+    "R2": {
+      "verified": false,
+      "pull": {
+        "rc": 23,
+        "out": "\rubuntu@10.11.57.172's  \r\nrsync: [sender] change_dir \"/home/ubuntu/DPGR_TB4/logs/wfd-s1-three-spin-20261128/R2\" failed: No such file or directory (2)\r\nrsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1887) [Receiver=3.2.7]\r\nrsync: [Receiver] write error: Broken pipe (32)\r\n"
+      }
+    },
+    "R1": {
+      "verified": true,
+      "restored": true,
+      "hashes": {
+        "metrics.jsonl": "211750c9862be43cb9c0e9b169ae22857870c6575e8f9bbe501654726a6579b3",
+        "events.jsonl": "b74098eab2c2bfc29862e4afb34ebac8c3623cd8ab444498dd08533edfdc7ca7",
+        "manifest.json": "a14eb6360992c70a0347998430057fc4e1bd5b452751af7e0b37ee6c22da1cfd"
+      }
+    },
+    "R5": {
+      "verified": true,
+      "restored": true,
+      "hashes": {
+        "metrics.jsonl": "abf91b10b8637d3f30b1247b2120274a8264924ae5d1c3650ad8cbfd631c0a88",
+        "events.jsonl": "5f752f75d477114a4924995e83a64bd8c3351bf1c5332a40fc2913932a4a30c0",
+        "manifest.json": "ebd5f68a2014feaf63208769b05f97653acb92280cf3cf3f664f702a270129e1"
+      }
+    }
+  },
+  "complete": false
+}

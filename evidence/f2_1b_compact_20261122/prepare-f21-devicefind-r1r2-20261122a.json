@@ -1,0 +1,15 @@
+{
+  "run_id": "f21-devicefind-r1r2-20261122a",
+  "runtime_sha256": "f69c7a1ee4a547c41e8b0f353f962861df7175e499d9f873a6d5d803672a3292",
+  "code_sha256": "734804f6ee15023519e6e2b20511d7bcadd3111090db520b8ee5f245ee5d6083",
+  "robots": {
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/f21-devicefind-r1r2-20261122a.yaml\", \"runtime_sha256\": \"f69c7a1ee4a547c41e8b0f353f962861df7175e499d9f873a6d5d803672a3292\", \"code_sha256\": \"734804f6ee15023519e6e2b20511d7bcadd3111090db520b8ee5f245ee5d6083\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f21-devicefind-r1r2-20261122a-R1.json\"}\r\n"
+    },
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/f21-devicefind-r1r2-20261122a.yaml\", \"runtime_sha256\": \"f69c7a1ee4a547c41e8b0f353f962861df7175e499d9f873a6d5d803672a3292\", \"code_sha256\": \"734804f6ee15023519e6e2b20511d7bcadd3111090db520b8ee5f245ee5d6083\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f21-devicefind-r1r2-20261122a-R2.json\"}\r\n"
+    }
+  }
+}

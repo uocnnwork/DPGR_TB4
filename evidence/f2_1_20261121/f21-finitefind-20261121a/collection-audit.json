@@ -1,0 +1,24 @@
+{
+  "run_id": "f21-finitefind-20261121a",
+  "robots": {
+    "R1": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "4eaedf81b600a893431214849a24c2e5066dba42ea0f32c7d7aede69e5f14b27",
+        "manifest.json": "ec96306a1f420c4b867e06e4dc59c81f73c4ee239bafff7c25d563972b8bd4f0",
+        "metrics.jsonl": "1471883dd01216da7fb0775c069650688e789930d65a02275b70a5883aec90a3"
+      }
+    },
+    "R5": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "4ad395019fc5a63bf8fd6204dc90557451309803ef6df293b08bcf11917c8380",
+        "manifest.json": "a06f64d5c8da67a26cd14ce6220e1e72be7d1bffb89a1d15121d5362dd036b4c",
+        "metrics.jsonl": "5d6a27d22b3e1c4db81f508ad6fac1b6cb515da202dfd26e51b6e51ed720c822"
+      }
+    }
+  },
+  "complete": true
+}

@@ -1,0 +1,26 @@
+{
+  "R1_restore_armed": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.171's  \r\nSUDO_Running timer as unit: dpgr-f14-r1-restore-live-b.timer\r\nWill run service as unit: dpgr-f14-r1-restore-live-b.service\r\n"
+  },
+  "R1_restore_active": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.171's  \r\nactive\r\n"
+  },
+  "R5_restore_armed": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.175's  \r\nSUDO_Running timer as unit: dpgr-f14-r5-restore-live-b.timer\r\nWill run service as unit: dpgr-f14-r5-restore-live-b.service\r\n"
+  },
+  "R5_restore_active": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.175's  \r\nactive\r\n"
+  },
+  "R1_worker_armed": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.171's  \r\nSUDO_Running timer as unit: dpgr-f14-r1-worker-live-b.timer\r\nWill run service as unit: dpgr-f14-r1-worker-live-b.service\r\n"
+  },
+  "R5_worker_armed": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.175's  \r\nSUDO_Running timer as unit: dpgr-f14-r5-worker-live-b.timer\r\nWill run service as unit: dpgr-f14-r5-worker-live-b.service\r\n"
+  }
+}

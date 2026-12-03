@@ -1,0 +1,11 @@
+{"started_utc_ns": 1795689876091710213, "robot_id": "R4", "run_id": "gate2-relay-20261126a"}
+{
+  "ready": true,
+  "issues": [],
+  "robot_id": "R4",
+  "run_id": "gate2-relay-20261126a"
+}
+[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/f1_4_ros/2026-11-26-17-44-43-375943-turtlebot4-5060
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [dpgr_agent-1]: process started with pid [5083]
+[INFO] [dpgr_agent-1]: process has finished cleanly [pid 5083]

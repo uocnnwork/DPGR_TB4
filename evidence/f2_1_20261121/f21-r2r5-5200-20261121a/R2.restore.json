@@ -1,0 +1,35 @@
+{
+  "robot_id": "R2",
+  "run_id": "f21-r2r5-5200-20261121a",
+  "serial": "100000007cf13c87",
+  "started_utc_ns": 1795262961999373239,
+  "commands": {
+    "stop_find": {
+      "rc": 0,
+      "out": "OK\n"
+    },
+    "cancel": {
+      "rc": 0,
+      "out": "FAIL\n"
+    },
+    "p2p_managed": {
+      "rc": 0,
+      "out": ""
+    },
+    "wlan_managed": {
+      "rc": 0,
+      "out": ""
+    },
+    "uuid_after": {
+      "rc": 0,
+      "out": "17a49e49-dcf5-3ed7-b087-7ea3318689e4\n"
+    },
+    "ipv4_after": {
+      "rc": 0,
+      "out": "[{\"ifindex\":4,\"ifname\":\"wlan0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"fq_codel\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.11.57.172\",\"prefixlen\":20,\"broadcast\":\"10.11.63.255\",\"scope\":\"global\",\"noprefixroute\":true,\"label\":\"wlan0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]}]\n"
+    }
+  },
+  "new_p2p_interfaces_remaining": [],
+  "passed": true,
+  "finished_utc_ns": 1795262962453025545
+}

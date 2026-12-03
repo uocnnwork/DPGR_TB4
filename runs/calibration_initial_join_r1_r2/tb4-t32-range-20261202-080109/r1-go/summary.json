@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "acceptance": "f2_sequence",
+  "role": "go",
+  "run_id": "tb4-t32-range-20261202-080109",
+  "attempts": [
+    {
+      "index": 0,
+      "route": "fresh_go_no_profile",
+      "status": "passed",
+      "elapsed_s": 28.849396,
+      "group": "p2p-wlan0-0",
+      "address": "10.77.1.1",
+      "addressing": "static"
+    }
+  ],
+  "all_attempts_passed": true,
+  "reason": null,
+  "restore_verified": true
+}

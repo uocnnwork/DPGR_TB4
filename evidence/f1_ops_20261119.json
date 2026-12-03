@@ -1,0 +1,21 @@
+{
+  "ip": "10.11.57.171",
+  "probe": {
+    "preflight": {
+      "rc": 0,
+      "out": "{\n  \"ready\": true,\n  \"issues\": [],\n  \"robot_id\": \"R1\",\n  \"run_id\": \"f1-ops-20261119a\"\n}\n"
+    },
+    "start": {
+      "rc": 0,
+      "out": "{\n  \"pid\": 4298,\n  \"console\": \"/home/ubuntu/DPGR_TB4/logs/f1-ops-20261119a/R1.console.log\",\n  \"run_id\": \"f1-ops-20261119a\",\n  \"robot_id\": \"R1\"\n}\n"
+    },
+    "status": {
+      "rc": 0,
+      "out": "{\n  \"running\": true,\n  \"robot_id\": \"R1\",\n  \"run_id\": \"f1-ops-20261119a\"\n}\n"
+    },
+    "stop": {
+      "rc": 0,
+      "out": "{\n  \"stopped\": true,\n  \"pid\": 4298,\n  \"note\": \"radio profile restore is a separate F0 watchdog operation\"\n}\n"
+    }
+  }
+}

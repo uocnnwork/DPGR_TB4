@@ -1,0 +1,80 @@
+{
+  "ip": "10.11.57.171",
+  "probe": {
+    "utc_s": 1794981089.1183827,
+    "hostname": "turtlebot4",
+    "serial": "1000000034433c48",
+    "ros": {
+      "env": {
+        "rc": 0,
+        "out": "jazzy\nrmw_fastrtps_cpp\n32\n"
+      },
+      "topics": {
+        "rc": 0,
+        "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/rosout [rcl_interfaces/msg/Log]\n"
+      },
+      "actions": {
+        "rc": 0,
+        "out": ""
+      },
+      "nodes": {
+        "rc": 0,
+        "out": ""
+      },
+      "services": {
+        "rc": 0,
+        "out": ""
+      },
+      "processes": {
+        "rc": 0,
+        "out": "   1350 /usr/bin/python3 /opt/ros/jazzy/bin/ros2 launch /tmp/turtlebot4.launch.py\n   1413 /opt/ros/jazzy/lib/create3_republisher/create3_republisher --ros-args -r __ns:=/robot1 --params-file /opt/ros/jazzy/share/turtlebot4_bringup/config/republisher.yaml --params-file /tmp/launch_params_ne9caztx -r cmd_vel:=cmd_vel_unstamped -r cmd_vel_stamped:=cmd_vel\n   1425 /opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args -r __node:=robot_state_publisher -r __ns:=/robot1 --params-file /tmp/launch_params_cazzl12t --params-file /tmp/launch_params_dics9fxk -r /tf:=tf -r /tf_static:=tf_static\n   1621 /opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=oakd_container -r __ns:=/robot1\n"
+      },
+      "units": {
+        "rc": 0,
+        "out": "turtlebot4.service          loaded active running \"bringup turtlebot4\"\nwebserver.service           loaded active running Create 3 Webserver forwarding service\n"
+      },
+      "usb": {
+        "rc": 0,
+        "out": "Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub\nBus 001 Device 002: ID 2109:3431 VIA Labs, Inc. Hub\nBus 001 Device 003: ID 0424:2134 Microchip Technology, Inc. (formerly SMSC) Hub\nBus 001 Device 004: ID 10c4:ea60 Silicon Labs CP210x UART Bridge\nBus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub\nBus 002 Device 002: ID 0424:5534 Microchip Technology, Inc. (formerly SMSC) Hub\nBus 002 Device 003: ID 03e7:f63b Intel Myriad VPU [Movidius Neural Compute Stick]\n"
+      },
+      "video_devices": {
+        "rc": 0,
+        "out": "crw-rw-r-- 1 root root  189,   0 Oct 12 14:38 /dev/bus/usb/001/001\ncrw-rw-r-- 1 root root  189,   1 Nov 18 11:55 /dev/bus/usb/001/002\ncrw-rw-r-- 1 root root  189,   2 Nov 18 11:55 /dev/bus/usb/001/003\ncrw-rw-r-- 1 root root  189,   3 Oct 12 14:38 /dev/bus/usb/001/004\ncrw-rw-r-- 1 root root  189, 128 Nov 18 11:55 /dev/bus/usb/002/001\ncrw-rw-r-- 1 root root  189, 129 Nov 18 11:55 /dev/bus/usb/002/002\ncrw-rw-rw- 1 root root  189, 130 Nov 18 12:51 /dev/bus/usb/002/003\ncrw-rw---- 1 root video  81,   2 Oct 12 14:38 /dev/video10\ncrw-rw---- 1 root video  81,   6 Oct 12 14:38 /dev/video11\ncrw-rw---- 1 root video  81,   9 Oct 12 14:38 /dev/video12\ncrw-rw---- 1 root video  81,   1 Oct 12 14:38 /dev/video13\ncrw-rw---- 1 root video  81,   3 Oct 12 14:38 /dev/video14\ncrw-rw---- 1 root video  81,   4 Oct 12 14:38 /dev/video15\ncrw-rw---- 1 root video  81,   5 Oct 12 14:38 /dev/video16\ncrw-rw---- 1 root video  81,  12 Oct 12 14:38 /dev/video18\ncrw-rw---- 1 root video  81,   0 Oct 12 14:38 /dev/video19\ncrw-rw---- 1 root video  81,   7 Oct 12 14:38 /dev/video20\ncrw-rw---- 1 root video  81,   8 Oct 12 14:38 /dev/video21\ncrw-rw---- 1 root video  81,  10 Oct 12 14:38 /dev/video22\ncrw-rw---- 1 root video  81,  11 Oct 12 14:38 /dev/video23\ncrw-rw---- 1 root video  81,  13 Oct 12 14:38 /dev/video31\n"
+      },
+      "bringup_log": {
+        "rc": 0,
+        "out": ""
+      },
+      "process_env": {
+        "rc": 0,
+        "out": "10791 bash -lc source /etc/turtlebot4/setup.bash >/dev/null 2>&1 || source /opt/ros/jazzy/setup.bash >/dev/null 2>&1; python3 - <<'PY'\ni {'ROS_DOMAIN_ID': None, 'RMW_IMPLEMENTATION': None, 'ROS_LOCALHOST_ONLY': None, 'ROS_AUTOMATIC_DISCOVERY_RANGE': None, 'CYCLONEDDS_URI': None, 'FASTRTPS_DEFAULT_PROFILES_FILE': None, 'FASTDDS_DEFAULT_PROFILES_FILE': None}\n"
+      },
+      "service_env": {
+        "rc": 0,
+        "out": "ExecStart={ path=/usr/sbin/turtlebot4-start ; argv[]=/usr/sbin/turtlebot4-start ; ignore_errors=no ; start_time=[Mon 2026-10-12 14:39:13 +07] ; stop_time=[n/a] ; pid=1126 ; code=(null) ; status=0/0 }\nEnvironment=\n"
+      },
+      "cyclone_domain0_topics": {
+        "rc": 0,
+        "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/rosout [rcl_interfaces/msg/Log]\n"
+      },
+      "cyclone_domain32_topics": {
+        "rc": 0,
+        "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/rosout [rcl_interfaces/msg/Log]\n"
+      },
+      "robot_namespace": "robot1",
+      "camera_direct_info": {
+        "rc": 1,
+        "out": "Unknown topic '/robot1/oakd/rgb/preview/image_raw'\n"
+      },
+      "camera_direct_frame": {
+        "rc": 1,
+        "out": "WARNING: topic [/robot1/oakd/rgb/preview/image_raw] does not appear to be published yet\nCould not determine the type for the passed topic\n"
+      },
+      "oakd_node_info": {
+        "rc": 1,
+        "out": "Unable to find node '/robot1/oakd'\n"
+      },
+      "camera_topic": null
+    }
+  }
+}

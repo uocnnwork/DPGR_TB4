@@ -1,0 +1,24 @@
+{
+  "run_id": "sd-r1r5-near-debug-20261128",
+  "robots": {
+    "R1": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "453caa18cbeb17e6f79c9181e76bba812c85c71eca1dce2cae829e3209eb571d",
+        "manifest.json": "47f5fecf4ab80ef320061e84d4d3d4878590b4e8341b153abdc53b8f5ae59456",
+        "metrics.jsonl": "41714c83eca4a852a3803ee8cf5c885f33660916d67950f8a46859197290eaa8"
+      }
+    },
+    "R5": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "7786f1dac8309ccffb13dc619550a533b7440324101f6099f4212fb59321c3e4",
+        "manifest.json": "3033ea77c78d276412e609a50b0608b405767a4f4fcb667c228f230640097f59",
+        "metrics.jsonl": "8172f84e7d52cc37a851a9f33128c689bab184cd461735efa58f92f6beaedef6"
+      }
+    }
+  },
+  "complete": true
+}

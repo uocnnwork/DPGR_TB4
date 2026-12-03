@@ -1,0 +1,28 @@
+{
+  "ip": "10.11.57.175",
+  "probe": {
+    "rc": 0,
+    "frame": {
+      "start": {
+        "cli_rc": 0,
+        "cli_out": "requester: making request: std_srvs.srv.Trigger_Request()\n\nresponse:\nstd_srvs.srv.Trigger_Response(success=True, message='')\n\n"
+      },
+      "frame": {
+        "width": 250,
+        "height": 250,
+        "encoding": "bgr8",
+        "step_bytes": 750,
+        "raw_data_bytes": 187500,
+        "jpeg_quality": 80,
+        "jpeg_bytes": 6449,
+        "capture_stamp_ns": 1794982619849904328,
+        "receive_utc_ns": 1794982620442891929
+      },
+      "restore_stop": {
+        "success": true,
+        "message": ""
+      }
+    },
+    "stderr": ""
+  }
+}

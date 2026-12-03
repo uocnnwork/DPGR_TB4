@@ -1,0 +1,41 @@
+ubuntu@10.11.57.171's  
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             DOWN           
+usb0             UP             192.168.186.3/24 fe80::80be:51ff:fe9e:c56c/64 
+wlan0            DORMANT        10.11.57.171/20 fe80::da3a:ddff:fe71:cfd6/64 
+p2p-wlan0-0      UP             10.77.1.2/24 fe80::d83a:ddff:fe71:4fd6/64 
+Interface p2p-wlan0-0
+	ifindex 10
+	wdev 0x13
+	addr da:3a:dd:71:4f:d6
+	ssid DIRECT-60
+	type P2P-client
+	wiphy 0
+	channel 40 (5200 MHz), width: 20 MHz, center1: 5200 MHz
+	txpower 1.00 dBm
+Connected to da:3a:dd:71:4e:6d (on p2p-wlan0-0)
+	SSID: DIRECT-60
+	freq: 5200.0
+	RX: 3965 bytes (35 packets)
+	TX: 7460 bytes (65 packets)
+	signal: -77 dBm
+	rx bitrate: 26.0 MBit/s
+	tx bitrate: 43.3 MBit/s
+	bss flags: 
+	dtim period: 2
+	beacon int: 100
+PING 10.77.1.1 (10.77.1.1) from 10.77.1.2 p2p-wlan0-0: 56(84) bytes of data.
+64 bytes from 10.77.1.1: icmp_seq=1 ttl=64 time=5.01 ms
+64 bytes from 10.77.1.1: icmp_seq=2 ttl=64 time=7.03 ms
+64 bytes from 10.77.1.1: icmp_seq=3 ttl=64 time=9.05 ms
+64 bytes from 10.77.1.1: icmp_seq=4 ttl=64 time=8.20 ms
+64 bytes from 10.77.1.1: icmp_seq=5 ttl=64 time=7.57 ms
+64 bytes from 10.77.1.1: icmp_seq=6 ttl=64 time=8.27 ms
+64 bytes from 10.77.1.1: icmp_seq=7 ttl=64 time=7.44 ms
+64 bytes from 10.77.1.1: icmp_seq=8 ttl=64 time=6.76 ms
+64 bytes from 10.77.1.1: icmp_seq=9 ttl=64 time=7.53 ms
+64 bytes from 10.77.1.1: icmp_seq=10 ttl=64 time=8.05 ms
+
+--- 10.77.1.1 ping statistics ---
+10 packets transmitted, 10 received, 0% packet loss, time 2708ms
+rtt min/avg/max/mdev = 5.010/7.492/9.049/1.037 ms

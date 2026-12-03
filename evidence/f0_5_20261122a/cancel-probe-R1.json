@@ -1,0 +1,4 @@
+{
+  "rc": 0,
+  "out": "\rubuntu@10.11.57.171's  \r\n{\"passed\": true, \"cancel_confirmed\": true, \"server_canceled\": true, \"events\": [{\"name\": \"NAV2_CANCEL_ON_STOP\", \"confirmed\": true}]}\r\n"
+}

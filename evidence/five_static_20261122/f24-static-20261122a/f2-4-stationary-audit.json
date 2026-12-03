@@ -1,0 +1,61 @@
+{
+  "run_id": "f24-static-20261122a",
+  "robots": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5"
+  ],
+  "passed": true,
+  "issues": [],
+  "sd": {
+    "accepted_requests": 22,
+    "paired_rx": 28,
+    "accepted_responses": 6,
+    "response_matched": 6
+  },
+  "images": {
+    "released": 4,
+    "expired": 2,
+    "pending_or_censored": 2
+  },
+  "moves": {
+    "requests": 0
+  },
+  "error_categories": {
+    "camera": {
+      "JOB_REJECTED": 17
+    },
+    "pose": {},
+    "nav2": {},
+    "sd": {
+      "SD_TIMEOUT": 15,
+      "SD_REQUEST_REPLY_TIMEOUT": 5,
+      "SD_RESPONSE_REPLY_TIMEOUT": 13
+    },
+    "join": {
+      "WFD_INITIAL_JOIN_REPLY_TIMEOUT": 5,
+      "MOVE_TARGET_FIND_ERROR": 1
+    },
+    "app": {
+      "JOB_EXPIRED": 2,
+      "STATUS_SEND_FAILED": 10
+    },
+    "logging": {},
+    "policy": {
+      "JOB_DECISION": 4
+    }
+  },
+  "coverage": {
+    "sd": "observed",
+    "images": "observed",
+    "move": "not_exercised",
+    "rollback": "not_exercised"
+  },
+  "limits": [
+    "STATUS has no message_id; exact STATUS TX/RX pairing is unavailable",
+    "Protocol checks require original logs from every participating robot",
+    "Cross-robot ordering relies on IDs and local sequence, not raw UTC"
+  ]
+}

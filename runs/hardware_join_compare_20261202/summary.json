@@ -1,0 +1,72 @@
+{
+  "runs": [
+    {
+      "run_id": "hw-invite-r1r2-20261202a",
+      "method": "INVITATION",
+      "frequency_mhz": 5200,
+      "loaded_profile_go": true,
+      "loaded_profile_client": true,
+      "pbc_arms": 0,
+      "invite_status": 0,
+      "request_to_invite_result_s": 3.934,
+      "request_to_group_s": 12.101,
+      "request_to_first_status_tx_s": 13.885,
+      "go_received_status": true,
+      "go_group_removed_early": false,
+      "success": true,
+      "logs_hash_verified": true,
+      "restore_verified": true
+    },
+    {
+      "run_id": "hw-invite-r1r2-20261202b",
+      "method": "INVITATION",
+      "frequency_mhz": 5200,
+      "loaded_profile_go": true,
+      "loaded_profile_client": true,
+      "pbc_arms": 0,
+      "invite_status": 0,
+      "request_to_invite_result_s": 3.925,
+      "request_to_group_s": null,
+      "request_to_first_status_tx_s": null,
+      "go_received_status": false,
+      "go_group_removed_early": true,
+      "success": false,
+      "logs_hash_verified": true,
+      "restore_verified": true
+    },
+    {
+      "run_id": "hw-pbc-r1r2-20261202a",
+      "method": "PBC",
+      "frequency_mhz": 5200,
+      "loaded_profile_go": false,
+      "loaded_profile_client": false,
+      "pbc_arms": 2,
+      "invite_status": null,
+      "request_to_invite_result_s": null,
+      "request_to_group_s": 25.879,
+      "request_to_first_status_tx_s": 28.972,
+      "go_received_status": true,
+      "go_group_removed_early": false,
+      "success": true,
+      "logs_hash_verified": true,
+      "restore_verified": true
+    },
+    {
+      "run_id": "hw-pbc-r1r2-20261202b",
+      "method": "PBC",
+      "frequency_mhz": 5200,
+      "loaded_profile_go": false,
+      "loaded_profile_client": false,
+      "pbc_arms": 2,
+      "invite_status": null,
+      "request_to_invite_result_s": null,
+      "request_to_group_s": 25.894,
+      "request_to_first_status_tx_s": 28.859,
+      "go_received_status": true,
+      "go_group_removed_early": false,
+      "success": true,
+      "logs_hash_verified": true,
+      "restore_verified": true
+    }
+  ]
+}

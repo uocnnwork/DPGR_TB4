@@ -1,0 +1,27 @@
+{
+  "run_id": "gate2-deny4-20261127a",
+  "mode": "deny",
+  "duration_s": 360,
+  "robots": {
+    "R2": {
+      "restore_armed": true,
+      "restore_active": true,
+      "worker_armed": true
+    },
+    "R1": {
+      "restore_armed": true,
+      "restore_active": true,
+      "worker_armed": true
+    },
+    "R5": {
+      "restore_armed": true,
+      "restore_active": true,
+      "worker_armed": true
+    },
+    "R4": {
+      "restore_armed": true,
+      "restore_active": true,
+      "worker_armed": true
+    }
+  }
+}

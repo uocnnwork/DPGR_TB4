@@ -1,0 +1,27 @@
+{
+  "ip": "10.11.57.172",
+  "probe": {
+    "serial": "100000007cf13c87",
+    "rid": 2,
+    "env": {
+      "rc": 0,
+      "out": ";;127.0.0.1:11811;\nTrue\nrmw_fastrtps_cpp\n32\n"
+    },
+    "topics_super": {
+      "rc": 0,
+      "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/rosout [rcl_interfaces/msg/Log]\n"
+    },
+    "odom": {
+      "rc": 0,
+      "out": "0.0\n---\n"
+    },
+    "battery": {
+      "rc": 0,
+      "out": "0.9399999976158142\n---\n"
+    },
+    "scan": {
+      "rc": 0,
+      "out": "stamp:\n  sec: 1794985885\n  nanosec: 147679077\nframe_id: rplidar_link\n---\n"
+    }
+  }
+}

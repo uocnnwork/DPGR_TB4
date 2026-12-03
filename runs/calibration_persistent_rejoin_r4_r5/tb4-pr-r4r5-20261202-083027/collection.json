@@ -1,0 +1,116 @@
+{
+  "run_id": "tb4-pr-r4r5-20261202-083027",
+  "protocol": "persistent GO, initial PBC then same-GO invitation rejoin, 5200 MHz, 24 dBm",
+  "nodes": {
+    "R4": {
+      "copied": {
+        "session.log": true,
+        "summary.json": true,
+        "restore.json": true,
+        "evidence.json": true,
+        "phase-trace.jsonl": true,
+        "manifest.json": true
+      },
+      "complete": true,
+      "status": "failed",
+      "restore_verified": true,
+      "intervals_s": {
+        "first_join_request_to_group_s": null,
+        "first_start_to_udp_stable_s": 26.534,
+        "rejoin_start_to_group_s": 32.172,
+        "rejoin_start_to_data_s": null,
+        "rejoin_start_to_invite_request_s": null,
+        "invite_request_to_group_s": null,
+        "group_to_data_s": null
+      },
+      "persistent_rejoin": null,
+      "event_utc": {
+        "EXPERIMENT_START": "2026-12-02T08:31:37.843365+00:00",
+        "GROUP_STARTED": "2026-12-02T08:31:38.774899+00:00",
+        "UDP_STABLE": "2026-12-02T08:32:04.377548+00:00",
+        "PERSISTENT_REJOIN_START": "2026-12-02T08:32:47.893875+00:00",
+        "REJOIN_GROUP_STARTED": "2026-12-02T08:33:20.065824+00:00",
+        "RESTORE_VERIFIED": "2026-12-02T08:34:42.188599+00:00",
+        "EXPERIMENT_FAILED": "2026-12-02T08:33:35.081216+00:00"
+      },
+      "sha256": {
+        "session.log": "426cde9ad27a352a8c6aa2f74a8c7429bb6f28a08646333db05b2bc3953770e8",
+        "summary.json": "e916bfac1f11df121d80d33b70fd044286b4294e3658c0756214e8e7dacf32da",
+        "restore.json": "92c6b4871455a7ba95cf4038635e5dfb3a27d17c95445fcdfef15a05a77c8bc1",
+        "evidence.json": "c6aa03e727da04b28924921f447d355ad169cba2106ed00382aec73710b0cdcb",
+        "phase-trace.jsonl": "b6504eb1203705841ab967bc7bf893782330833681eb7ad2376aefc0d6f7912b",
+        "manifest.json": "dd66bc33f51ce0581e6f415c4569f1362ab32f5772cc86331eff73838bd13e74"
+      },
+      "summary": {
+        "status": "failed",
+        "role": "go",
+        "final_role": "go",
+        "acceptance": "persistent_rejoin",
+        "run_id": "tb4-pr-r4r5-20261202-083027",
+        "reason": "P2P group removed before experiment ended",
+        "switched": false,
+        "pre_stats": null,
+        "pre_passed": false,
+        "promotion_received": false,
+        "promote_attempts": 0,
+        "restore_verified": true
+      }
+    },
+    "R5": {
+      "copied": {
+        "session.log": true,
+        "summary.json": true,
+        "restore.json": true,
+        "evidence.json": true,
+        "phase-trace.jsonl": true,
+        "manifest.json": true
+      },
+      "complete": true,
+      "status": "failed",
+      "restore_verified": true,
+      "intervals_s": {
+        "first_join_request_to_group_s": 16.009,
+        "first_start_to_udp_stable_s": 26.563,
+        "rejoin_start_to_group_s": null,
+        "rejoin_start_to_data_s": null,
+        "rejoin_start_to_invite_request_s": 2.011,
+        "invite_request_to_group_s": null,
+        "group_to_data_s": null
+      },
+      "persistent_rejoin": null,
+      "event_utc": {
+        "EXPERIMENT_START": "2026-12-02T08:31:37.859820+00:00",
+        "JOIN_REQUESTED": "2026-12-02T08:31:43.635114+00:00",
+        "GROUP_STARTED": "2026-12-02T08:31:59.643684+00:00",
+        "UDP_STABLE": "2026-12-02T08:32:04.423217+00:00",
+        "PERSISTENT_REJOIN_START": "2026-12-02T08:32:47.853267+00:00",
+        "PERSISTENT_INVITATION_REQUESTED": "2026-12-02T08:32:49.863823+00:00",
+        "RESTORE_VERIFIED": "2026-12-02T08:34:42.325793+00:00",
+        "EXPERIMENT_FAILED": "2026-12-02T08:33:43.596849+00:00"
+      },
+      "sha256": {
+        "session.log": "4b2116b9e987c17b5981e6ce75a57bb372c520537e4761d382ee874445b0ffcd",
+        "summary.json": "aef4618294939b03a01234329f3eafbf9a5f56b0ca6c40e04074c99c38949d6e",
+        "restore.json": "92c6b4871455a7ba95cf4038635e5dfb3a27d17c95445fcdfef15a05a77c8bc1",
+        "evidence.json": "febde650dddc51f1aac5fb5c68dc6b2b7a2a534fd248bc1d896f934aa0992a28",
+        "phase-trace.jsonl": "482865b3917e2e2f2b83e55ce3b3c2e06cc26d2528dce46b2226c9ba86c2720e",
+        "manifest.json": "ef1b06a31697cc325b597d8756afb41df5e9423fda3f12ecf23be012dba31605"
+      },
+      "summary": {
+        "status": "failed",
+        "role": "client",
+        "final_role": "client",
+        "acceptance": "persistent_rejoin",
+        "run_id": "tb4-pr-r4r5-20261202-083027",
+        "reason": "Persistent invitation did not form a group before timeout",
+        "switched": false,
+        "pre_stats": null,
+        "pre_passed": false,
+        "promotion_received": false,
+        "promote_attempts": 0,
+        "restore_verified": true
+      }
+    }
+  },
+  "measurement_definition": "monotonic local host observation times"
+}

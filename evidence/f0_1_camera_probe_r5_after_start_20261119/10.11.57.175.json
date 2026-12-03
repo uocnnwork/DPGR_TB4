@@ -1,0 +1,31 @@
+{
+  "ip": "10.11.57.175",
+  "probe": {
+    "robot_id": "R5",
+    "serial": "100000009477a2e3",
+    "env": {
+      "rc": 0,
+      "out": "rmw_cyclonedds_cpp\n0\n\nTrue\n"
+    },
+    "usb": {
+      "rc": 0,
+      "out": "Bus 001 Device 008: ID 03e7:f63b Intel Myriad VPU [Movidius Neural Compute Stick]\n"
+    },
+    "camera_process": {
+      "rc": 0,
+      "out": "   1366 /opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=oakd_container -r __ns:=/robot5\n"
+    },
+    "camera_topics": {
+      "rc": 0,
+      "out": "/robot5/oakd/imu/data [sensor_msgs/msg/Imu]\n/robot5/oakd/rgb/preview/camera_info [sensor_msgs/msg/CameraInfo]\n/robot5/oakd/rgb/preview/image_raw [sensor_msgs/msg/Image]\n/robot5/oakd/rgb/preview/image_raw/compressed [sensor_msgs/msg/CompressedImage]\n/robot5/oakd/rgb/preview/image_raw/compressedDepth [sensor_msgs/msg/CompressedImage]\n/robot5/oakd/rgb/preview/image_raw/theora [theora_image_transport/msg/Packet]\n/robot5/oakd/rgb/preview/image_raw/zstd [sensor_msgs/msg/CompressedImage]\n"
+    },
+    "camera_services": {
+      "rc": 0,
+      "out": "/robot5/oakd/start_camera [std_srvs/srv/Trigger]\n/robot5/oakd/stop_camera [std_srvs/srv/Trigger]\n"
+    },
+    "sample": {
+      "rc": 0,
+      "out": "{\"samples\": [{\"kind\": \"compressed\", \"topic\": \"/robot5/oakd/rgb/preview/image_raw/compressed\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8; jpeg compressed bgr8\", \"raw_bytes\": 18003, \"jpeg_quality_80_bytes\": 18003, \"stamp_ns\": 1795077490085739719, \"receive_ns\": 1795077490416608203}, {\"kind\": \"compressed\", \"topic\": \"/robot5/oakd/rgb/preview/image_raw/compressed\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8; jpeg compressed bgr8\", \"raw_bytes\": 18003, \"jpeg_quality_80_bytes\": 18003, \"stamp_ns\": 1795077490085739719, \"receive_ns\": 1795077490419828748}, {\"kind\": \"raw\", \"topic\": \"/robot5/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 8294, \"stamp_ns\": 1795077490085739719, \"receive_ns\": 1795077490428171625}], \"observed_count\": 3, \"graph_publishers\": [[\"/robot5/oakd/imu/data\", [\"sensor_msgs/msg/Imu\"]], [\"/robot5/oakd/rgb/preview/camera_info\", [\"sensor_msgs/msg/CameraInfo\"]], [\"/robot5/oakd/rgb/preview/image_raw\", [\"sensor_msgs/msg/Image\"]], [\"/robot5/oakd/rgb/preview/image_raw/compressed\", [\"sensor_msgs/msg/CompressedImage\"]], [\"/robot5/oakd/rgb/preview/image_raw/compressedDepth\", [\"sensor_msgs/msg/CompressedImage\"]], [\"/robot5/oakd/rgb/preview/image_raw/theora\", [\"theora_image_transport/msg/Packet\"]], [\"/robot5/oakd/rgb/preview/image_raw/zstd\", [\"sensor_msgs/msg/CompressedImage\"]]]}\n"
+    }
+  }
+}

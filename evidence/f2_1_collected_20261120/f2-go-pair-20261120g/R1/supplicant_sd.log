@@ -1,0 +1,1138 @@
+1795167968.300402: P2P: Add operating class 81
+1795167968.300438: P2P: Add operating class 115
+1795167968.300449: P2P: Add operating class 116
+1795167968.300458: P2P: Add operating class 117
+1795167968.300470: P2P: Add operating class 124
+1795167968.300480: P2P: Add operating class 125
+1795167968.300490: P2P: Add operating class 126
+1795167968.300501: P2P: Add operating class 127
+1795167968.300512: P2P: Add operating class 128
+1795167968.300531: P2P: Add operating class 129
+1795167968.300549: P2P: Add operating class 130
+1795167968.300789: P2P: Own listen channel: 81:6
+1795167968.300976: P2P: Random operating channel: 81:11
+1795167968.301466: P2P: initialized
+1795167968.301559: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11,12,13 115:36,40,44,48 116:36,44 117:40,48 124:149,153,157,161 125:149,153,157,161,165 126:149,157 127:153,161 128:36,40,44,48,149,153,157,161 129:100,104,108,112,116,120,124,128 130:36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128,1
+1795167968.301579: P2P: cli_channels:
+1795167968.301826: P2P: Add operating class 81
+1795167968.301844: P2P: Add operating class 115
+1795167968.301855: P2P: Add operating class 116
+1795167968.301864: P2P: Add operating class 117
+1795167968.301876: P2P: Add operating class 124
+1795167968.301886: P2P: Add operating class 125
+1795167968.301897: P2P: Add operating class 126
+1795167968.301908: P2P: Add operating class 127
+1795167968.301918: P2P: Add operating class 128
+1795167968.301938: P2P: Add operating class 129
+1795167968.302169: P2P: Add operating class 130
+1795167968.302192: P2P: Update channel list
+1795167968.302243: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11,12,13 115:36,40,44,48 116:36,44 117:40,48 124:149,153,157,161 125:149,153,157,161,165 126:149,157 127:153,161 128:36,40,44,48,149,153,157,161 129:100,104,108,112,116,120,124,128 130:36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128,1
+1795167968.302263: P2P: cli_channels:
+1795167968.396712: P2P: Set 6 GHz capability to 0
+1795167968.396732: P2P: Stop any on-going P2P FIND
+1795167968.396740: P2P: Stopping find
+1795167968.396757: P2P: Clear timeout (state=IDLE)
+1795167968.396775: P2P: State IDLE -> IDLE
+1795167968.396836: wlan0: P2P: num_unused_channels: 2
+1795167968.396888: wlan0: P2P: Common group frequencies:
+1795167968.396904: P2P: force GO freq (5200 MHz) on a free channel
+1795167968.397380: P2P: Create a new interface p2p-wlan0-0 for the group
+1795167968.419526: P2P: Created pending virtual interface p2p-wlan0-0 addr da:3a:dd:71:4f:d6
+1795167968.440753: P2P: Add operating class 81
+1795167968.440769: P2P: Add operating class 115
+1795167968.440780: P2P: Add operating class 116
+1795167968.440790: P2P: Add operating class 117
+1795167968.440800: P2P: Add operating class 124
+1795167968.440810: P2P: Add operating class 125
+1795167968.440821: P2P: Add operating class 126
+1795167968.440831: P2P: Add operating class 127
+1795167968.440841: P2P: Add operating class 128
+1795167968.440860: P2P: Add operating class 129
+1795167968.440877: P2P: Add operating class 130
+1795167968.440897: P2P: Update channel list
+1795167968.440944: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11,12,13 115:36,40,44,48 116:36,44 117:40,48 124:149,153,157,161 125:149,153,157,161,165 126:149,157 127:153,161 128:36,40,44,48,149,153,157,161 129:100,104,108,112,116,120,124,128 130:36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128,1
+1795167968.441008: P2P: cli_channels:
+1795167968.454754: P2P: Add operating class 81
+1795167968.455912: P2P: Add operating class 115
+1795167968.455930: P2P: Add operating class 116
+1795167968.455941: P2P: Add operating class 117
+1795167968.455983: P2P: Add operating class 124
+1795167968.455994: P2P: Add operating class 125
+1795167968.456006: P2P: Add operating class 126
+1795167968.456016: P2P: Add operating class 127
+1795167968.456029: P2P: Add operating class 128
+1795167968.456051: P2P: Add operating class 129
+1795167968.456069: P2P: Add operating class 130
+1795167968.456099: P2P: Update channel list
+1795167968.456182: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11,12,13 115:36,40,44,48 116:36,44 117:40,48 124:149,153,157,161 125:149,153,157,161,165 126:149,157 127:153,161 128:36,40,44,48,149,153,157,161 129:100,104,108,112,116,120,124,128 130:36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128,1
+1795167968.456213: P2P: cli_channels:
+1795167968.456260: wlan0: P2P: Use separate group interface p2p-wlan0-0
+1795167968.456293: p2p-wlan0-0: P2P: Starting GO
+1795167968.456354: P2P: Set 6 GHz capability to 0
+1795167968.471257: p2p-wlan0-0: P2P: Request scan (that will be skipped) to start GO)
+1795167968.475098: P2P: * Capability dev=25 group=49
+1795167968.475106: P2P: * Device Info
+1795167968.475114: P2P: * P2P IE header
+1795167968.475119: P2P: * Capability dev=25 group=49
+1795167968.475128: P2P: * Device ID: da:3a:dd:71:cf:d6
+1795167968.475137: P2P: GO - group idle
+1795167968.475144: P2P: * Capability dev=25 group=09
+1795167968.475151: P2P: * Device Info
+1795167968.475156: P2P: * P2P IE header
+1795167968.475160: P2P: * Capability dev=25 group=09
+1795167968.475165: P2P: * Device ID: da:3a:dd:71:cf:d6
+1795167968.478562: P2P: * P2P IE header
+1795167968.590226: P2P: Add operating class 81
+1795167968.590249: P2P: Add operating class 115
+1795167968.590260: P2P: Add operating class 116
+1795167968.590270: P2P: Add operating class 117
+1795167968.590282: P2P: Add operating class 124
+1795167968.590292: P2P: Add operating class 125
+1795167968.590303: P2P: Add operating class 126
+1795167968.590313: P2P: Add operating class 127
+1795167968.590324: P2P: Add operating class 128
+1795167968.590351: P2P: Add operating class 129
+1795167968.590369: P2P: Add operating class 130
+1795167968.590388: P2P: Update channel list
+1795167968.590432: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11,12,13 115:36,40,44,48 116:36,44 117:40,48 124:149,153,157,161 125:149,153,157,161,165 126:149,157 127:153,161 128:36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128,132,136,140,144,149,153,157,161 129:100,104,108,112,116,120,124,128 1
+1795167968.590451: P2P: cli_channels:
+1795167968.590468: p2p-wlan0-0: P2P: GO move - schedule re-consideration
+1795167968.590492: p2p-wlan0-0: P2P: Common group frequencies:
+1795167968.590509: P2P: Group setup without provisioning
+1795167968.590659: P2P-GROUP-STARTED p2p-wlan0-0 GO ssid="DIRECT-ax" freq=5200 go_dev_addr=da:3a:dd:71:cf:d6
+1795167968.604361: P2P: * P2P IE header
+1795167970.678688: P2P: Parsing P2P IE
+1795167970.678693: P2P: Attribute 2 length 2
+1795167970.678698: P2P: * Device Capability 25 Group Capability 00
+1795167970.678703: P2P: Attribute 6 length 5
+1795167970.678708: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.678725: P2P: Created device entry based on Probe Req: da:3a:dd:69:aa:99 dev_capab=0x25 group_capab=0x0 name='DPGR-7feaaae23297c11e' listen_freq=2462
+1795167970.678766: P2P: Parsing P2P IE
+1795167970.678771: P2P: Attribute 2 length 2
+1795167970.678775: P2P: * Device Capability 25 Group Capability 00
+1795167970.678780: P2P: Attribute 6 length 5
+1795167970.678784: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.678791: P2P: No P2PS Hash in Probe Request
+1795167970.678808: P2P: Not in Listen state (in_listen=0 drv_in_listen=0) - ignore Probe Request
+1795167970.678829: P2P: Parsing P2P IE
+1795167970.678834: P2P: Attribute 2 length 2
+1795167970.678839: P2P: * Device Capability 25 Group Capability 00
+1795167970.678844: P2P: Attribute 6 length 5
+1795167970.678848: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.679021: nl80211: send_mlme - da=da:3a:dd:69:aa:99 noack=1 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=9
+1795167970.679045: nl80211: send_mlme -> send_frame_cmd
+1795167970.679320: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=5 cookie=0x0 ack=1
+1795167970.700712: P2P: Parsing P2P IE
+1795167970.700717: P2P: Attribute 2 length 2
+1795167970.700722: P2P: * Device Capability 25 Group Capability 00
+1795167970.700727: P2P: Attribute 6 length 5
+1795167970.700732: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.700763: P2P: Parsing P2P IE
+1795167970.700768: P2P: Attribute 2 length 2
+1795167970.700772: P2P: * Device Capability 25 Group Capability 00
+1795167970.700777: P2P: Attribute 6 length 5
+1795167970.700781: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.700788: P2P: No P2PS Hash in Probe Request
+1795167970.700807: P2P: Not in Listen state (in_listen=0 drv_in_listen=0) - ignore Probe Request
+1795167970.700829: P2P: Parsing P2P IE
+1795167970.700835: P2P: Attribute 2 length 2
+1795167970.700843: P2P: * Device Capability 25 Group Capability 00
+1795167970.700848: P2P: Attribute 6 length 5
+1795167970.700852: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.701089: nl80211: send_mlme - da=da:3a:dd:69:aa:99 noack=1 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=9
+1795167970.701112: nl80211: send_mlme -> send_frame_cmd
+1795167970.701367: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=5 cookie=0x0 ack=1
+1795167970.721326: P2P: Parsing P2P IE
+1795167970.721331: P2P: Attribute 2 length 2
+1795167970.721337: P2P: * Device Capability 25 Group Capability 00
+1795167970.721342: P2P: Attribute 6 length 5
+1795167970.721347: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.721381: P2P: Parsing P2P IE
+1795167970.721385: P2P: Attribute 2 length 2
+1795167970.721390: P2P: * Device Capability 25 Group Capability 00
+1795167970.721395: P2P: Attribute 6 length 5
+1795167970.721399: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.721407: P2P: No P2PS Hash in Probe Request
+1795167970.721427: P2P: Not in Listen state (in_listen=0 drv_in_listen=0) - ignore Probe Request
+1795167970.721449: P2P: Parsing P2P IE
+1795167970.721455: P2P: Attribute 2 length 2
+1795167970.721460: P2P: * Device Capability 25 Group Capability 00
+1795167970.721464: P2P: Attribute 6 length 5
+1795167970.721469: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.721586: nl80211: send_mlme - da=da:3a:dd:69:aa:99 noack=1 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=9
+1795167970.721602: nl80211: send_mlme -> send_frame_cmd
+1795167970.721854: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=5 cookie=0x0 ack=1
+1795167970.741226: P2P: Parsing P2P IE
+1795167970.741231: P2P: Attribute 2 length 2
+1795167970.741237: P2P: * Device Capability 25 Group Capability 00
+1795167970.741241: P2P: Attribute 6 length 5
+1795167970.741246: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.741279: P2P: Parsing P2P IE
+1795167970.741283: P2P: Attribute 2 length 2
+1795167970.741287: P2P: * Device Capability 25 Group Capability 00
+1795167970.741292: P2P: Attribute 6 length 5
+1795167970.741297: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.741304: P2P: No P2PS Hash in Probe Request
+1795167970.741324: P2P: Not in Listen state (in_listen=0 drv_in_listen=0) - ignore Probe Request
+1795167970.741346: P2P: Parsing P2P IE
+1795167970.741352: P2P: Attribute 2 length 2
+1795167970.741356: P2P: * Device Capability 25 Group Capability 00
+1795167970.741361: P2P: Attribute 6 length 5
+1795167970.741365: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.741528: nl80211: send_mlme - da=da:3a:dd:69:aa:99 noack=1 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=9
+1795167970.741550: nl80211: send_mlme -> send_frame_cmd
+1795167970.741853: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=5 cookie=0x0 ack=1
+1795167970.760899: P2P: Parsing P2P IE
+1795167970.760903: P2P: Attribute 2 length 2
+1795167970.760909: P2P: * Device Capability 25 Group Capability 00
+1795167970.760914: P2P: Attribute 6 length 5
+1795167970.760918: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.760975: P2P: Parsing P2P IE
+1795167970.760979: P2P: Attribute 2 length 2
+1795167970.760984: P2P: * Device Capability 25 Group Capability 00
+1795167970.760989: P2P: Attribute 6 length 5
+1795167970.760993: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.761001: P2P: No P2PS Hash in Probe Request
+1795167970.761022: P2P: Not in Listen state (in_listen=0 drv_in_listen=0) - ignore Probe Request
+1795167970.761043: P2P: Parsing P2P IE
+1795167970.761048: P2P: Attribute 2 length 2
+1795167970.761053: P2P: * Device Capability 25 Group Capability 00
+1795167970.761057: P2P: Attribute 6 length 5
+1795167970.761062: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.761222: nl80211: send_mlme - da=da:3a:dd:69:aa:99 noack=1 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=9
+1795167970.761238: nl80211: send_mlme -> send_frame_cmd
+1795167970.761501: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=5 cookie=0x0 ack=1
+1795167970.781253: P2P: Parsing P2P IE
+1795167970.781258: P2P: Attribute 2 length 2
+1795167970.781263: P2P: * Device Capability 25 Group Capability 00
+1795167970.781268: P2P: Attribute 6 length 5
+1795167970.781273: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.781303: P2P: Parsing P2P IE
+1795167970.781308: P2P: Attribute 2 length 2
+1795167970.781312: P2P: * Device Capability 25 Group Capability 00
+1795167970.781316: P2P: Attribute 6 length 5
+1795167970.781321: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.781328: P2P: No P2PS Hash in Probe Request
+1795167970.781347: P2P: Not in Listen state (in_listen=0 drv_in_listen=0) - ignore Probe Request
+1795167970.781368: P2P: Parsing P2P IE
+1795167970.781373: P2P: Attribute 2 length 2
+1795167970.781378: P2P: * Device Capability 25 Group Capability 00
+1795167970.781382: P2P: Attribute 6 length 5
+1795167970.781387: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.781507: nl80211: send_mlme - da=da:3a:dd:69:aa:99 noack=1 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=9
+1795167970.781522: nl80211: send_mlme -> send_frame_cmd
+1795167970.781760: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=5 cookie=0x0 ack=1
+1795167970.801107: P2P: Parsing P2P IE
+1795167970.801112: P2P: Attribute 2 length 2
+1795167970.801118: P2P: * Device Capability 25 Group Capability 00
+1795167970.801123: P2P: Attribute 6 length 5
+1795167970.801128: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.801159: P2P: Parsing P2P IE
+1795167970.801163: P2P: Attribute 2 length 2
+1795167970.801168: P2P: * Device Capability 25 Group Capability 00
+1795167970.801173: P2P: Attribute 6 length 5
+1795167970.801177: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.801187: P2P: No P2PS Hash in Probe Request
+1795167970.801213: P2P: Not in Listen state (in_listen=0 drv_in_listen=0) - ignore Probe Request
+1795167970.801241: P2P: Parsing P2P IE
+1795167970.801248: P2P: Attribute 2 length 2
+1795167970.801252: P2P: * Device Capability 25 Group Capability 00
+1795167970.801257: P2P: Attribute 6 length 5
+1795167970.801261: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.801482: nl80211: send_mlme - da=da:3a:dd:69:aa:99 noack=1 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=9
+1795167970.801507: nl80211: send_mlme -> send_frame_cmd
+1795167970.801870: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=5 cookie=0x0 ack=1
+1795167970.821086: P2P: Parsing P2P IE
+1795167970.821091: P2P: Attribute 2 length 2
+1795167970.821097: P2P: * Device Capability 25 Group Capability 00
+1795167970.821102: P2P: Attribute 6 length 5
+1795167970.821107: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.821139: P2P: Parsing P2P IE
+1795167970.821144: P2P: Attribute 2 length 2
+1795167970.821149: P2P: * Device Capability 25 Group Capability 00
+1795167970.821154: P2P: Attribute 6 length 5
+1795167970.821158: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.821166: P2P: No P2PS Hash in Probe Request
+1795167970.821186: P2P: Not in Listen state (in_listen=0 drv_in_listen=0) - ignore Probe Request
+1795167970.821208: P2P: Parsing P2P IE
+1795167970.821214: P2P: Attribute 2 length 2
+1795167970.821219: P2P: * Device Capability 25 Group Capability 00
+1795167970.821224: P2P: Attribute 6 length 5
+1795167970.821228: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.821375: nl80211: send_mlme - da=da:3a:dd:69:aa:99 noack=1 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=9
+1795167970.821391: nl80211: send_mlme -> send_frame_cmd
+1795167970.821644: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=5 cookie=0x0 ack=1
+1795167970.842142: P2P: Parsing P2P IE
+1795167970.842146: P2P: Attribute 2 length 2
+1795167970.842151: P2P: * Device Capability 25 Group Capability 00
+1795167970.842157: P2P: Attribute 6 length 5
+1795167970.842161: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.842192: P2P: Parsing P2P IE
+1795167970.842197: P2P: Attribute 2 length 2
+1795167970.842201: P2P: * Device Capability 25 Group Capability 00
+1795167970.842206: P2P: Attribute 6 length 5
+1795167970.842210: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.842217: P2P: No P2PS Hash in Probe Request
+1795167970.842236: P2P: Not in Listen state (in_listen=0 drv_in_listen=0) - ignore Probe Request
+1795167970.842259: P2P: Parsing P2P IE
+1795167970.842264: P2P: Attribute 2 length 2
+1795167970.842268: P2P: * Device Capability 25 Group Capability 00
+1795167970.842276: P2P: Attribute 6 length 5
+1795167970.842280: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.842416: nl80211: send_mlme - da=da:3a:dd:69:aa:99 noack=1 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=9
+1795167970.842432: nl80211: send_mlme -> send_frame_cmd
+1795167970.842670: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=5 cookie=0x0 ack=1
+1795167970.862033: P2P: Parsing P2P IE
+1795167970.862038: P2P: Attribute 2 length 2
+1795167970.862043: P2P: * Device Capability 25 Group Capability 00
+1795167970.862048: P2P: Attribute 6 length 5
+1795167970.862053: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.862086: P2P: Parsing P2P IE
+1795167970.862090: P2P: Attribute 2 length 2
+1795167970.862095: P2P: * Device Capability 25 Group Capability 00
+1795167970.862099: P2P: Attribute 6 length 5
+1795167970.862104: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.862111: P2P: No P2PS Hash in Probe Request
+1795167970.862133: P2P: Not in Listen state (in_listen=0 drv_in_listen=0) - ignore Probe Request
+1795167970.862154: P2P: Parsing P2P IE
+1795167970.862159: P2P: Attribute 2 length 2
+1795167970.862163: P2P: * Device Capability 25 Group Capability 00
+1795167970.862168: P2P: Attribute 6 length 5
+1795167970.862172: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167970.862324: nl80211: send_mlme - da=da:3a:dd:69:aa:99 noack=1 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=9
+1795167970.862340: nl80211: send_mlme -> send_frame_cmd
+1795167970.862583: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=5 cookie=0x0 ack=1
+1795167973.630174: P2P: Starting find (type=0)
+1795167973.630214: P2P: Clear timeout (state=IDLE)
+1795167973.630241: P2P: State IDLE -> SEARCH
+1795167973.630394: P2P: * P2P IE header
+1795167973.630400: P2P: * Capability dev=25 group=00
+1795167973.630407: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1795167973.636812: P2P: Running p2p_scan
+1795167973.637060: p2p-dev-wlan0: nl80211: Scan trigger
+1795167973.839872: p2p-dev-wlan0: nl80211: New scan results available
+1795167973.840434: P2P: Scan results received (1 BSS)
+1795167973.840487: P2P: Parsing P2P IE
+1795167973.840492: P2P: Attribute 2 length 2
+1795167973.840497: P2P: * Device Capability 25 Group Capability 09
+1795167973.840502: P2P: Attribute 13 length 42
+1795167973.840508: P2P: * Device Info: addr da:3a:dd:69:aa:99 primary device type 1-0050F204-1 device name 'DPGR-7feaaae23297c11e' config methods 0x1108
+1795167973.840520: P2P: Update Listen frequency based on scan results (da:3a:dd:69:aa:99 2462 -> 5200 MHz (DS param -1)
+1795167973.840542: P2P: Update peer da:3a:dd:69:aa:99 config_methods 0x0 -> 0x1108
+1795167973.840562: P2P: Peer found with Listen frequency 5200 MHz (rx_time=11848.713374)
+1795167973.840587: P2P-DEVICE-FOUND da:3a:dd:69:2a:99 p2p_dev_addr=da:3a:dd:69:aa:99 pri_dev_type=1-0050F204-1 name='DPGR-7feaaae23297c11e' config_methods=0x1108 dev_capab=0x25 group_capab=0x9 vendor_elems=1 new=1
+1795167973.840728: p2p-dev-wlan0: P2P: Use 500 ms search delay due to concurrent operation on interface p2p-wlan0-0
+1795167973.840756: P2P: State SEARCH -> SEARCH
+1795167973.840774: P2P: Starting short listen state (state=SEARCH)
+1795167973.841056: P2P: * P2P IE header
+1795167973.841060: P2P: * Capability dev=25 group=00
+1795167973.841066: P2P: * Device Info
+1795167981.435848: P2P: Added SD Query 0xaaaae9ef15f0
+1795167981.436062: P2P: Parsing P2P IE
+1795167981.436067: P2P: Attribute 2 length 2
+1795167981.436072: P2P: * Device Capability 25 Group Capability 00
+1795167981.436077: P2P: Attribute 6 length 5
+1795167981.436082: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167981.436091: P2P: Updated peer da:3a:dd:69:aa:99 Listen channel (Probe Request): 5200 -> 2462 MHz
+1795167981.436133: P2P: Parsing P2P IE
+1795167981.436137: P2P: Attribute 2 length 2
+1795167981.436142: P2P: * Device Capability 25 Group Capability 00
+1795167981.436147: P2P: Attribute 6 length 5
+1795167981.436151: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167981.436157: P2P: No P2PS Hash in Probe Request
+1795167981.436174: P2P: Not in Listen state (in_listen=0 drv_in_listen=0) - ignore Probe Request
+1795167981.436195: P2P: Parsing P2P IE
+1795167981.436201: P2P: Attribute 2 length 2
+1795167981.436206: P2P: * Device Capability 25 Group Capability 00
+1795167981.436210: P2P: Attribute 6 length 5
+1795167981.436215: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167981.436334: nl80211: send_mlme - da=da:3a:dd:69:aa:99 noack=1 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=9
+1795167981.436350: nl80211: send_mlme -> send_frame_cmd
+1795167981.438310: nl80211: Remain-on-channel cookie 0xae for freq=2437 MHz duration=102
+1795167981.438480: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=5 cookie=0x0 ack=1
+1795167981.438643: nl80211: Ignored event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167981.438656: nl80211: Drv Event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167981.438663: nl80211: Remain-on-channel event (cancel=0 freq=2437 channel_type=0 duration=102 cookie=0xae (match))
+1795167981.438692: Off-channel: Send Action callback (without_roc=0 pending_action_tx=(nil) pending_action_tx_done=0)
+1795167981.438699: P2P: remain-on-channel callback (off_channel_freq=2437 pending_listen_freq=2437 roc_waiting_drv_freq=0 freq=2437 duration=102)
+1795167981.438708: P2P: Starting Listen timeout(0,102400) on freq=2437 based on callback
+1795167981.438726: P2P: Set timeout (state=SEARCH): 0.122400 sec
+1795167981.550020: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167981.550067: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167981.550077: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xae (match))
+1795167981.550130: P2P: Cancel remain-on-channel callback (p2p_long_listen=0 ms pending_action_tx=(nil))
+1795167981.550191: P2P: Driver ended Listen state (freq=2437)
+1795167981.550213: P2P: Skip stop_listen since not in listen_only state.
+1795167981.561311: P2P: Timeout (state=SEARCH)
+1795167981.561384: P2P: Delay search operation by 500 ms
+1795167981.561404: P2P: Set timeout (state=SEARCH): 0.500000 sec
+1795167982.062212: P2P: Timeout (state=SEARCH)
+1795167982.062992: P2P: Starting search (+ freq 5200)
+1795167982.063246: P2P: * P2P IE header
+1795167982.063255: P2P: * Capability dev=25 group=00
+1795167982.063263: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1795167982.070413: P2P: Running p2p_scan
+1795167982.070557: p2p-dev-wlan0: nl80211: Scan trigger
+1795167982.310795: p2p-dev-wlan0: nl80211: New scan results available
+1795167982.311283: P2P: Scan results received (1 BSS)
+1795167982.311320: P2P: Parsing P2P IE
+1795167982.311324: P2P: Attribute 2 length 2
+1795167982.311330: P2P: * Device Capability 25 Group Capability 09
+1795167982.311335: P2P: Attribute 13 length 42
+1795167982.311341: P2P: * Device Info: addr da:3a:dd:69:aa:99 primary device type 1-0050F204-1 device name 'DPGR-7feaaae23297c11e' config methods 0x1108
+1795167982.311352: P2P: Update Listen frequency based on scan results (da:3a:dd:69:aa:99 2462 -> 5200 MHz (DS param -1)
+1795167982.311376: p2p-dev-wlan0: P2P: Use 500 ms search delay due to concurrent operation on interface p2p-wlan0-0
+1795167982.311395: P2P: State SEARCH -> SEARCH
+1795167982.311413: P2P: Start Service Discovery with da:3a:dd:69:aa:99
+1795167982.311432: P2P: Schedule new radio work for Action frame TX (listen_freq=-1 send_freq=-1 freq=5200)
+1795167989.916783: Off-channel: Send action frame: freq=5200 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 len=330
+1795167989.916795: Off-channel: Stored pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9ef6570)
+1795167989.916804: nl80211: Send Action frame (ifindex=0, freq=5200 MHz wait=5000 ms no_cck=1 offchanok=1)
+1795167991.365891: P2P: Parsing P2P IE
+1795167991.365896: P2P: Attribute 2 length 2
+1795167991.365902: P2P: * Device Capability 25 Group Capability 00
+1795167991.365907: P2P: Attribute 6 length 5
+1795167991.365912: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167991.365922: P2P: Updated peer da:3a:dd:69:aa:99 Listen channel (Probe Request): 5200 -> 2462 MHz
+1795167991.366008: P2P: Parsing P2P IE
+1795167991.366012: P2P: Attribute 2 length 2
+1795167991.366017: P2P: * Device Capability 25 Group Capability 00
+1795167991.366022: P2P: Attribute 6 length 5
+1795167991.366026: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167991.366033: P2P: No P2PS Hash in Probe Request
+1795167991.366051: P2P: Not in Listen state (in_listen=0 drv_in_listen=0) - ignore Probe Request
+1795167991.366073: P2P: Parsing P2P IE
+1795167991.366078: P2P: Attribute 2 length 2
+1795167991.366082: P2P: * Device Capability 25 Group Capability 00
+1795167991.366087: P2P: Attribute 6 length 5
+1795167991.366091: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795167991.366223: nl80211: send_mlme - da=da:3a:dd:69:aa:99 noack=1 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=9
+1795167991.366239: nl80211: send_mlme -> send_frame_cmd
+1795167991.366493: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=13 cookie=0x0 ack=1
+1795167991.366500: nl80211: Frame TX status: cookie=0x0 (match) (ack=1)
+1795167991.366551: Off-channel: Delete matching pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9ef6570)
+1795167991.366558: Off-channel: TX status result=0 cb=0xaaaaada6bdb0
+1795167991.366564: P2P: Clear Action TX work @0xaaaae9ef1590 (wait_time=5000)
+1795167991.366578: P2P: Action frame TX callback (state=5 freq=5200 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 result=0 p2p_state=SEARCH)
+1795167991.366595: P2P: Service Discovery Query TX callback: success=1
+1795167991.366612: P2P: State SEARCH -> SD_DURING_FIND
+1795167991.366630: P2P: Set timeout (state=SD_DURING_FIND): 0.200000 sec
+1795167991.366721: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=5 cookie=0x0 ack=1
+1795167991.566887: P2P: Timeout (state=SD_DURING_FIND)
+1795167991.566978: P2P: Service Discovery Query timeout
+1795167991.567041: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=5000 off_channel_freq=0 roc_waiting_drv_freq=0
+1795167991.567196: P2P: State SD_DURING_FIND -> SEARCH
+1795167991.567216: P2P: Start Service Discovery with da:3a:dd:69:aa:99
+1795167991.567236: P2P: Schedule new radio work for Action frame TX (listen_freq=-1 send_freq=-1 freq=2462)
+1795167991.567341: Off-channel: Send action frame: freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 len=330
+1795167991.567350: Off-channel: Stored pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9ef6c10)
+1795167991.567357: nl80211: Send Action frame (ifindex=0, freq=2462 MHz wait=5000 ms no_cck=1 offchanok=1)
+1795167995.255597: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167995.255661: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167995.255669: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xaf (unknown))
+1795167995.255747: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167995.255756: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167995.255762: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xb0 (unknown))
+1795167995.255831: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167995.255838: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167995.255843: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xb1 (unknown))
+1795167995.255910: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167995.255917: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167995.255922: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xb2 (unknown))
+1795167995.256061: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167995.256077: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167995.256082: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xb3 (unknown))
+1795167995.256173: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=13 cookie=0x0 ack=0
+1795167995.256181: nl80211: Frame TX status: cookie=0x0 (match) (ack=0)
+1795167995.256249: Off-channel: Delete matching pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9ef6c10)
+1795167995.256257: Off-channel: TX status result=1 cb=0xaaaaada6bdb0
+1795167995.256409: P2P: Clear Action TX work @0xaaaae9ef1590 (wait_time=5000)
+1795167995.256439: P2P: Action frame TX callback (state=5 freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 result=1 p2p_state=SEARCH)
+1795167995.256480: P2P: Service Discovery Query TX callback: success=0
+1795167995.256500: P2P: First SD Query no-ACK in this search iteration: da:3a:dd:69:aa:99
+1795167995.256557: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=5000 off_channel_freq=0 roc_waiting_drv_freq=0
+1795167995.256785: P2P: State SEARCH -> SEARCH
+1795167995.256811: P2P: Do not start Service Discovery with da:3a:dd:69:aa:99 due to it being the first no-ACK peer in this search iteration
+1795167995.256829: P2P: Starting short listen state (state=SEARCH)
+1795167995.257119: P2P: * P2P IE header
+1795167995.257124: P2P: * Capability dev=25 group=00
+1795167995.257130: P2P: * Device Info
+1795167995.262481: nl80211: Remain-on-channel cookie 0xb4 for freq=2437 MHz duration=307
+1795167995.263466: nl80211: Ignored event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167995.263514: nl80211: Drv Event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167995.263523: nl80211: Remain-on-channel event (cancel=0 freq=2437 channel_type=0 duration=307 cookie=0xb4 (match))
+1795167995.263596: Off-channel: Send Action callback (without_roc=0 pending_action_tx=(nil) pending_action_tx_done=1)
+1795167995.263606: P2P: remain-on-channel callback (off_channel_freq=2437 pending_listen_freq=2437 roc_waiting_drv_freq=0 freq=2437 duration=307)
+1795167995.263619: P2P: Starting Listen timeout(0,307200) on freq=2437 based on callback
+1795167995.263642: P2P: Set timeout (state=SEARCH): 0.327200 sec
+1795167995.577916: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167995.578019: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167995.578029: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xb4 (match))
+1795167995.578090: P2P: Cancel remain-on-channel callback (p2p_long_listen=0 ms pending_action_tx=(nil))
+1795167995.578149: P2P: Driver ended Listen state (freq=2437)
+1795167995.578170: P2P: Skip stop_listen since not in listen_only state.
+1795167995.591399: P2P: Timeout (state=SEARCH)
+1795167995.591471: P2P: Delay search operation by 500 ms
+1795167995.591491: P2P: Set timeout (state=SEARCH): 0.500000 sec
+1795167995.676905: GAS: No pending query found for da:3a:dd:69:aa:99 dialog token 0
+1795167995.676917: P2P: Ignore unexpected GAS Initial Response from da:3a:dd:69:aa:99
+1795167996.092497: P2P: Timeout (state=SEARCH)
+1795167996.093017: P2P: Starting search (+ freq 5200)
+1795167996.093241: P2P: * P2P IE header
+1795167996.093250: P2P: * Capability dev=25 group=00
+1795167996.093258: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1795167996.101262: nl80211: Scan trigger failed: ret=-11 (Resource temporarily unavailable)
+1795167996.101378: P2P: Scan request failed
+1795167996.101397: P2P: State SEARCH -> SEARCH
+1795167996.101421: P2P: Start Service Discovery with da:3a:dd:69:aa:99
+1795167996.101444: P2P: Schedule new radio work for Action frame TX (listen_freq=-1 send_freq=-1 freq=2462)
+1795167996.101560: Off-channel: Send action frame: freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 len=330
+1795167996.101569: Off-channel: Stored pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9efbbb0)
+1795167996.101577: nl80211: Send Action frame (ifindex=0, freq=2462 MHz wait=5000 ms no_cck=1 offchanok=1)
+1795167999.791460: p2p-wlan0-0: P2P: Common group frequencies:
+1795167999.791508: P2P: Group common freqs before iterating members: 81:1,2,3,4,5,6,7,8,9,10,11,12,13 115:36,40,44,48 116:36,44 117:40,48 124:149,153,157,161 125:149,153,157,161,165 126:149,157 127:153,161 128:36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128,132,136,140,144,149,153,157,161 12
+1795167999.791552: P2P: Group common channels: 81:1,2,3,4,5,6,7,8,9,10,11,12,13 115:36,40,44,48 116:36,44 117:40,48 124:149,153,157,161 125:149,153,157,161,165 126:149,157 127:153,161 128:36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128,132,136,140,144,149,153,157,161 129:100,104,108,112,116,
+1795167999.791584: p2p-wlan0-0: P2P: Common group frequencies: 2412 2417 2422 2427 2432 2437 2442 2447 2452 2457 2462 2467 2472 5180 5200 5220 5240 5745 5765 5785 5805 5825 5260 5280 5300 5320 5500 5520 5540 5560 5580 5600 5620 5640 5660 5680 5700 5720
+1795167999.791608: p2p-wlan0-0: P2P: GO move: invalid_freq=0, policy_move=0, flags=0x0
+1795167999.791625: p2p-wlan0-0: P2P: Cancel a GO move from freq=5200 MHz
+1795167999.791643: p2p-wlan0-0: P2P: GO move: policy CS is not allowed - setting timeout to re-consider GO move
+1795167999.791706: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167999.791716: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167999.791722: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xb5 (unknown))
+1795167999.791799: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167999.791807: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167999.791812: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xb6 (unknown))
+1795167999.791878: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167999.791885: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167999.791890: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xb7 (unknown))
+1795167999.792019: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167999.792030: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167999.792036: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xb8 (unknown))
+1795167999.792107: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167999.792114: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167999.792120: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xb9 (unknown))
+1795167999.792201: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=13 cookie=0x0 ack=0
+1795167999.792208: nl80211: Frame TX status: cookie=0x0 (match) (ack=0)
+1795167999.792264: Off-channel: Delete matching pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9efbbb0)
+1795167999.792271: Off-channel: TX status result=1 cb=0xaaaaada6bdb0
+1795167999.792277: P2P: Clear Action TX work @0xaaaae9ef1590 (wait_time=5000)
+1795167999.792290: P2P: Action frame TX callback (state=5 freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 result=1 p2p_state=SEARCH)
+1795167999.792307: P2P: Service Discovery Query TX callback: success=0
+1795167999.792326: P2P: First SD Query no-ACK in this search iteration: da:3a:dd:69:aa:99
+1795167999.792381: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=5000 off_channel_freq=0 roc_waiting_drv_freq=0
+1795167999.792615: P2P: State SEARCH -> SEARCH
+1795167999.792652: P2P: Do not start Service Discovery with da:3a:dd:69:aa:99 due to it being the first no-ACK peer in this search iteration
+1795167999.792672: P2P: Starting short listen state (state=SEARCH)
+1795167999.793287: P2P: * P2P IE header
+1795167999.793294: P2P: * Capability dev=25 group=00
+1795167999.793304: P2P: * Device Info
+1795167999.803056: nl80211: Remain-on-channel cookie 0xba for freq=2437 MHz duration=102
+1795167999.803182: nl80211: Ignored event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167999.803195: nl80211: Drv Event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167999.803201: nl80211: Remain-on-channel event (cancel=0 freq=2437 channel_type=0 duration=102 cookie=0xba (match))
+1795167999.803242: Off-channel: Send Action callback (without_roc=0 pending_action_tx=(nil) pending_action_tx_done=1)
+1795167999.803248: P2P: remain-on-channel callback (off_channel_freq=2437 pending_listen_freq=2437 roc_waiting_drv_freq=0 freq=2437 duration=102)
+1795167999.803257: P2P: Starting Listen timeout(0,102400) on freq=2437 based on callback
+1795167999.803275: P2P: Set timeout (state=SEARCH): 0.122400 sec
+1795167999.914125: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795167999.914172: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795167999.914180: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xba (match))
+1795167999.914233: P2P: Cancel remain-on-channel callback (p2p_long_listen=0 ms pending_action_tx=(nil))
+1795167999.914288: P2P: Driver ended Listen state (freq=2437)
+1795167999.914306: P2P: Skip stop_listen since not in listen_only state.
+1795167999.925862: P2P: Timeout (state=SEARCH)
+1795167999.925938: P2P: Delay search operation by 500 ms
+1795167999.925981: P2P: Set timeout (state=SEARCH): 0.500000 sec
+1795168000.426851: P2P: Timeout (state=SEARCH)
+1795168000.427329: P2P: Starting search (+ freq 5200)
+1795168000.427607: P2P: * P2P IE header
+1795168000.427622: P2P: * Capability dev=25 group=00
+1795168000.427631: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1795168000.435840: nl80211: Scan trigger failed: ret=-11 (Resource temporarily unavailable)
+1795168000.435937: P2P: Scan request failed
+1795168000.436047: P2P: State SEARCH -> SEARCH
+1795168000.436074: P2P: Start Service Discovery with da:3a:dd:69:aa:99
+1795168000.436095: P2P: Schedule new radio work for Action frame TX (listen_freq=-1 send_freq=-1 freq=2462)
+1795168000.436270: Off-channel: Send action frame: freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 len=330
+1795168000.436280: Off-channel: Stored pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9efbbb0)
+1795168000.436288: nl80211: Send Action frame (ifindex=0, freq=2462 MHz wait=5000 ms no_cck=1 offchanok=1)
+1795168004.128384: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168004.128423: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168004.128431: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xbb (unknown))
+1795168004.128510: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168004.128518: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168004.128524: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xbc (unknown))
+1795168004.128591: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168004.128599: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168004.128604: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xbd (unknown))
+1795168004.128670: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168004.128677: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168004.128682: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xbe (unknown))
+1795168004.128748: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168004.128755: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168004.128760: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xbf (unknown))
+1795168004.128841: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=13 cookie=0x0 ack=0
+1795168004.128847: nl80211: Frame TX status: cookie=0x0 (match) (ack=0)
+1795168004.128906: Off-channel: Delete matching pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9efbbb0)
+1795168004.128913: Off-channel: TX status result=1 cb=0xaaaaada6bdb0
+1795168004.128919: P2P: Clear Action TX work @0xaaaae9ef1590 (wait_time=5000)
+1795168004.128932: P2P: Action frame TX callback (state=5 freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 result=1 p2p_state=SEARCH)
+1795168004.129006: P2P: Service Discovery Query TX callback: success=0
+1795168004.129031: P2P: First SD Query no-ACK in this search iteration: da:3a:dd:69:aa:99
+1795168004.129086: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=5000 off_channel_freq=0 roc_waiting_drv_freq=0
+1795168004.129245: P2P: State SEARCH -> SEARCH
+1795168004.129269: P2P: Do not start Service Discovery with da:3a:dd:69:aa:99 due to it being the first no-ACK peer in this search iteration
+1795168004.129287: P2P: Starting short listen state (state=SEARCH)
+1795168004.129511: P2P: * P2P IE header
+1795168004.129517: P2P: * Capability dev=25 group=00
+1795168004.129524: P2P: * Device Info
+1795168004.136343: nl80211: Remain-on-channel cookie 0xc0 for freq=2437 MHz duration=102
+1795168004.136501: nl80211: Ignored event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168004.136515: nl80211: Drv Event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168004.136522: nl80211: Remain-on-channel event (cancel=0 freq=2437 channel_type=0 duration=102 cookie=0xc0 (match))
+1795168004.136563: Off-channel: Send Action callback (without_roc=0 pending_action_tx=(nil) pending_action_tx_done=1)
+1795168004.136570: P2P: remain-on-channel callback (off_channel_freq=2437 pending_listen_freq=2437 roc_waiting_drv_freq=0 freq=2437 duration=102)
+1795168004.136579: P2P: Starting Listen timeout(0,102400) on freq=2437 based on callback
+1795168004.136598: P2P: Set timeout (state=SEARCH): 0.122400 sec
+1795168004.244318: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168004.244361: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168004.244369: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xc0 (match))
+1795168004.244416: P2P: Cancel remain-on-channel callback (p2p_long_listen=0 ms pending_action_tx=(nil))
+1795168004.244468: P2P: Driver ended Listen state (freq=2437)
+1795168004.244487: P2P: Skip stop_listen since not in listen_only state.
+1795168004.259304: P2P: Timeout (state=SEARCH)
+1795168004.259467: P2P: Delay search operation by 500 ms
+1795168004.259491: P2P: Set timeout (state=SEARCH): 0.500000 sec
+1795168004.760383: P2P: Timeout (state=SEARCH)
+1795168004.760832: P2P: Starting search (+ freq 5200)
+1795168004.761096: P2P: * P2P IE header
+1795168004.761104: P2P: * Capability dev=25 group=00
+1795168004.761112: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1795168004.769206: nl80211: Scan trigger failed: ret=-11 (Resource temporarily unavailable)
+1795168004.769309: P2P: Scan request failed
+1795168004.769328: P2P: State SEARCH -> SEARCH
+1795168004.769346: P2P: Start Service Discovery with da:3a:dd:69:aa:99
+1795168004.769366: P2P: Schedule new radio work for Action frame TX (listen_freq=-1 send_freq=-1 freq=2462)
+1795168004.769477: Off-channel: Send action frame: freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 len=330
+1795168004.769486: Off-channel: Stored pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9efbbb0)
+1795168004.769494: nl80211: Send Action frame (ifindex=0, freq=2462 MHz wait=5000 ms no_cck=1 offchanok=1)
+1795168008.461994: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168008.462109: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168008.462121: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xc1 (unknown))
+1795168008.462288: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168008.462312: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168008.462318: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xc2 (unknown))
+1795168008.462399: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168008.462412: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168008.462417: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xc3 (unknown))
+1795168008.462491: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168008.462502: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168008.462507: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xc4 (unknown))
+1795168008.462578: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168008.462587: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168008.462593: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xc5 (unknown))
+1795168008.462691: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=13 cookie=0x0 ack=0
+1795168008.462700: nl80211: Frame TX status: cookie=0x0 (match) (ack=0)
+1795168008.462799: Off-channel: Delete matching pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9efbbb0)
+1795168008.462808: Off-channel: TX status result=1 cb=0xaaaaada6bdb0
+1795168008.462816: P2P: Clear Action TX work @0xaaaae9ef1590 (wait_time=5000)
+1795168008.462839: P2P: Action frame TX callback (state=5 freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 result=1 p2p_state=SEARCH)
+1795168008.462860: P2P: Service Discovery Query TX callback: success=0
+1795168008.462881: P2P: First SD Query no-ACK in this search iteration: da:3a:dd:69:aa:99
+1795168008.462944: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=5000 off_channel_freq=0 roc_waiting_drv_freq=0
+1795168008.464132: P2P: State SEARCH -> SEARCH
+1795168008.464180: P2P: Do not start Service Discovery with da:3a:dd:69:aa:99 due to it being the first no-ACK peer in this search iteration
+1795168008.464198: P2P: Starting short listen state (state=SEARCH)
+1795168008.464439: P2P: * P2P IE header
+1795168008.464443: P2P: * Capability dev=25 group=00
+1795168008.464449: P2P: * Device Info
+1795168008.469497: nl80211: Remain-on-channel cookie 0xc6 for freq=2437 MHz duration=102
+1795168008.469629: nl80211: Ignored event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168008.469641: nl80211: Drv Event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168008.469648: nl80211: Remain-on-channel event (cancel=0 freq=2437 channel_type=0 duration=102 cookie=0xc6 (match))
+1795168008.469688: Off-channel: Send Action callback (without_roc=0 pending_action_tx=(nil) pending_action_tx_done=1)
+1795168008.469695: P2P: remain-on-channel callback (off_channel_freq=2437 pending_listen_freq=2437 roc_waiting_drv_freq=0 freq=2437 duration=102)
+1795168008.469704: P2P: Starting Listen timeout(0,102400) on freq=2437 based on callback
+1795168008.469722: P2P: Set timeout (state=SEARCH): 0.122400 sec
+1795168008.515226: P2P: Cancel pending SD query 0xaaaae9ef15f0
+1795168008.581330: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168008.581370: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168008.581379: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xc6 (match))
+1795168008.581428: P2P: Cancel remain-on-channel callback (p2p_long_listen=0 ms pending_action_tx=(nil))
+1795168008.581482: P2P: Driver ended Listen state (freq=2437)
+1795168008.581502: P2P: Skip stop_listen since not in listen_only state.
+1795168008.592428: P2P: Timeout (state=SEARCH)
+1795168008.592595: P2P: Delay search operation by 500 ms
+1795168008.592620: P2P: Set timeout (state=SEARCH): 0.500000 sec
+1795168009.095067: P2P: Timeout (state=SEARCH)
+1795168009.095257: P2P: Starting search (+ freq 5200)
+1795168009.095368: P2P: * P2P IE header
+1795168009.095373: P2P: * Capability dev=25 group=00
+1795168009.095378: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1795168009.104064: nl80211: Scan trigger failed: ret=-11 (Resource temporarily unavailable)
+1795168009.104154: P2P: Scan request failed
+1795168009.104172: P2P: State SEARCH -> SEARCH
+1795168009.104190: P2P: Starting short listen state (state=SEARCH)
+1795168009.104407: P2P: * P2P IE header
+1795168009.104412: P2P: * Capability dev=25 group=00
+1795168009.104418: P2P: * Device Info
+1795168009.108730: nl80211: Remain-on-channel cookie 0xc7 for freq=2437 MHz duration=204
+1795168009.108868: nl80211: Ignored event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168009.108881: nl80211: Drv Event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168009.108888: nl80211: Remain-on-channel event (cancel=0 freq=2437 channel_type=0 duration=204 cookie=0xc7 (match))
+1795168009.108928: Off-channel: Send Action callback (without_roc=0 pending_action_tx=(nil) pending_action_tx_done=1)
+1795168009.108934: P2P: remain-on-channel callback (off_channel_freq=2437 pending_listen_freq=2437 roc_waiting_drv_freq=0 freq=2437 duration=204)
+1795168009.108943: P2P: Starting Listen timeout(0,204800) on freq=2437 based on callback
+1795168009.108994: P2P: Set timeout (state=SEARCH): 0.224800 sec
+1795168009.320317: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168009.320370: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168009.320379: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xc7 (match))
+1795168009.320422: P2P: Cancel remain-on-channel callback (p2p_long_listen=0 ms pending_action_tx=(nil))
+1795168009.320472: P2P: Driver ended Listen state (freq=2437)
+1795168009.320491: P2P: Skip stop_listen since not in listen_only state.
+1795168009.333994: P2P: Timeout (state=SEARCH)
+1795168009.334055: P2P: Delay search operation by 500 ms
+1795168009.334074: P2P: Set timeout (state=SEARCH): 0.500000 sec
+1795168009.834695: P2P: Timeout (state=SEARCH)
+1795168009.834880: P2P: Starting search (+ freq 5200)
+1795168009.835030: P2P: * P2P IE header
+1795168009.835036: P2P: * Capability dev=25 group=00
+1795168009.835042: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1795168009.842770: nl80211: Scan trigger failed: ret=-11 (Resource temporarily unavailable)
+1795168009.842912: P2P: Scan request failed
+1795168009.842933: P2P: State SEARCH -> SEARCH
+1795168009.842997: P2P: Starting short listen state (state=SEARCH)
+1795168009.843307: P2P: * P2P IE header
+1795168009.843312: P2P: * Capability dev=25 group=00
+1795168009.843319: P2P: * Device Info
+1795168009.848067: nl80211: Remain-on-channel cookie 0xc8 for freq=2437 MHz duration=307
+1795168009.848224: nl80211: Ignored event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168009.848238: nl80211: Drv Event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168009.848246: nl80211: Remain-on-channel event (cancel=0 freq=2437 channel_type=0 duration=307 cookie=0xc8 (match))
+1795168009.848303: Off-channel: Send Action callback (without_roc=0 pending_action_tx=(nil) pending_action_tx_done=1)
+1795168009.848311: P2P: remain-on-channel callback (off_channel_freq=2437 pending_listen_freq=2437 roc_waiting_drv_freq=0 freq=2437 duration=307)
+1795168009.848322: P2P: Starting Listen timeout(0,307200) on freq=2437 based on callback
+1795168009.848343: P2P: Set timeout (state=SEARCH): 0.327200 sec
+1795168010.166500: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168010.166545: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168010.166554: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xc8 (match))
+1795168010.166594: P2P: Cancel remain-on-channel callback (p2p_long_listen=0 ms pending_action_tx=(nil))
+1795168010.166654: P2P: Driver ended Listen state (freq=2437)
+1795168010.166673: P2P: Skip stop_listen since not in listen_only state.
+1795168010.175729: P2P: Timeout (state=SEARCH)
+1795168010.175802: P2P: Delay search operation by 500 ms
+1795168010.175824: P2P: Set timeout (state=SEARCH): 0.500000 sec
+1795168010.676075: P2P: Timeout (state=SEARCH)
+1795168010.676362: P2P: Starting search (+ freq 5200)
+1795168010.676499: P2P: * P2P IE header
+1795168010.676505: P2P: * Capability dev=25 group=00
+1795168010.676512: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1795168010.684240: nl80211: Scan trigger failed: ret=-11 (Resource temporarily unavailable)
+1795168010.684355: P2P: Scan request failed
+1795168010.684376: P2P: State SEARCH -> SEARCH
+1795168010.684396: P2P: Starting short listen state (state=SEARCH)
+1795168010.684707: P2P: * P2P IE header
+1795168010.684712: P2P: * Capability dev=25 group=00
+1795168010.684719: P2P: * Device Info
+1795168010.690389: nl80211: Remain-on-channel cookie 0xc9 for freq=2437 MHz duration=204
+1795168010.690816: nl80211: Ignored event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168010.690869: nl80211: Drv Event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168010.690878: nl80211: Remain-on-channel event (cancel=0 freq=2437 channel_type=0 duration=204 cookie=0xc9 (match))
+1795168010.691009: Off-channel: Send Action callback (without_roc=0 pending_action_tx=(nil) pending_action_tx_done=1)
+1795168010.691033: P2P: remain-on-channel callback (off_channel_freq=2437 pending_listen_freq=2437 roc_waiting_drv_freq=0 freq=2437 duration=204)
+1795168010.691047: P2P: Starting Listen timeout(0,204800) on freq=2437 based on callback
+1795168010.691072: P2P: Set timeout (state=SEARCH): 0.224800 sec
+1795168010.905301: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168010.905344: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168010.905352: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xc9 (match))
+1795168010.905400: P2P: Cancel remain-on-channel callback (p2p_long_listen=0 ms pending_action_tx=(nil))
+1795168010.905455: P2P: Driver ended Listen state (freq=2437)
+1795168010.905474: P2P: Skip stop_listen since not in listen_only state.
+1795168010.916095: P2P: Timeout (state=SEARCH)
+1795168010.916157: P2P: Delay search operation by 500 ms
+1795168010.916176: P2P: Set timeout (state=SEARCH): 0.500000 sec
+1795168011.416837: P2P: Timeout (state=SEARCH)
+1795168011.417114: P2P: Starting search (+ freq 5200)
+1795168011.417258: P2P: * P2P IE header
+1795168011.417264: P2P: * Capability dev=25 group=00
+1795168011.417272: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1795168011.426255: nl80211: Scan trigger failed: ret=-11 (Resource temporarily unavailable)
+1795168011.426478: P2P: Scan request failed
+1795168011.426500: P2P: State SEARCH -> SEARCH
+1795168011.426522: P2P: Starting short listen state (state=SEARCH)
+1795168011.427060: P2P: * P2P IE header
+1795168011.427066: P2P: * Capability dev=25 group=00
+1795168011.427075: P2P: * Device Info
+1795168011.434178: nl80211: Remain-on-channel cookie 0xca for freq=2437 MHz duration=204
+1795168011.434330: nl80211: Ignored event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168011.434346: nl80211: Drv Event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168011.434353: nl80211: Remain-on-channel event (cancel=0 freq=2437 channel_type=0 duration=204 cookie=0xca (match))
+1795168011.434394: Off-channel: Send Action callback (without_roc=0 pending_action_tx=(nil) pending_action_tx_done=1)
+1795168011.434402: P2P: remain-on-channel callback (off_channel_freq=2437 pending_listen_freq=2437 roc_waiting_drv_freq=0 freq=2437 duration=204)
+1795168011.434410: P2P: Starting Listen timeout(0,204800) on freq=2437 based on callback
+1795168011.434430: P2P: Set timeout (state=SEARCH): 0.224800 sec
+1795168011.646340: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168011.646386: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168011.646395: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xca (match))
+1795168011.646455: P2P: Cancel remain-on-channel callback (p2p_long_listen=0 ms pending_action_tx=(nil))
+1795168011.646515: P2P: Driver ended Listen state (freq=2437)
+1795168011.646536: P2P: Skip stop_listen since not in listen_only state.
+1795168011.661162: P2P: Timeout (state=SEARCH)
+1795168011.661359: P2P: Delay search operation by 500 ms
+1795168011.661385: P2P: Set timeout (state=SEARCH): 0.500000 sec
+1795168012.162116: P2P: Timeout (state=SEARCH)
+1795168012.162323: P2P: Starting search (+ freq 5200)
+1795168012.162435: P2P: * P2P IE header
+1795168012.162440: P2P: * Capability dev=25 group=00
+1795168012.162446: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1795168012.170342: nl80211: Scan trigger failed: ret=-11 (Resource temporarily unavailable)
+1795168012.170490: P2P: Scan request failed
+1795168012.170511: P2P: State SEARCH -> SEARCH
+1795168012.170533: P2P: Starting short listen state (state=SEARCH)
+1795168012.170830: P2P: * P2P IE header
+1795168012.170835: P2P: * Capability dev=25 group=00
+1795168012.170842: P2P: * Device Info
+1795168012.175101: nl80211: Remain-on-channel cookie 0xcb for freq=2437 MHz duration=102
+1795168012.175237: nl80211: Ignored event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168012.175252: nl80211: Drv Event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168012.175259: nl80211: Remain-on-channel event (cancel=0 freq=2437 channel_type=0 duration=102 cookie=0xcb (match))
+1795168012.175304: Off-channel: Send Action callback (without_roc=0 pending_action_tx=(nil) pending_action_tx_done=1)
+1795168012.175312: P2P: remain-on-channel callback (off_channel_freq=2437 pending_listen_freq=2437 roc_waiting_drv_freq=0 freq=2437 duration=102)
+1795168012.175322: P2P: Starting Listen timeout(0,102400) on freq=2437 based on callback
+1795168012.175344: P2P: Set timeout (state=SEARCH): 0.122400 sec
+1795168012.289522: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168012.289576: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168012.289585: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xcb (match))
+1795168012.289631: P2P: Cancel remain-on-channel callback (p2p_long_listen=0 ms pending_action_tx=(nil))
+1795168012.289680: P2P: Driver ended Listen state (freq=2437)
+1795168012.289698: P2P: Skip stop_listen since not in listen_only state.
+1795168012.297923: P2P: Timeout (state=SEARCH)
+1795168012.298022: P2P: Delay search operation by 500 ms
+1795168012.298042: P2P: Set timeout (state=SEARCH): 0.500000 sec
+1795168012.798684: P2P: Timeout (state=SEARCH)
+1795168012.798838: P2P: Starting search (+ freq 5200)
+1795168012.799018: P2P: * P2P IE header
+1795168012.799023: P2P: * Capability dev=25 group=00
+1795168012.799029: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1795168012.807230: nl80211: Scan trigger failed: ret=-11 (Resource temporarily unavailable)
+1795168012.807345: P2P: Scan request failed
+1795168012.807363: P2P: State SEARCH -> SEARCH
+1795168012.807382: P2P: Starting short listen state (state=SEARCH)
+1795168012.807655: P2P: * P2P IE header
+1795168012.807660: P2P: * Capability dev=25 group=00
+1795168012.807666: P2P: * Device Info
+1795168012.812099: nl80211: Remain-on-channel cookie 0xcc for freq=2437 MHz duration=307
+1795168012.812245: nl80211: Ignored event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168012.812260: nl80211: Drv Event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168012.812268: nl80211: Remain-on-channel event (cancel=0 freq=2437 channel_type=0 duration=307 cookie=0xcc (match))
+1795168012.812316: Off-channel: Send Action callback (without_roc=0 pending_action_tx=(nil) pending_action_tx_done=1)
+1795168012.812324: P2P: remain-on-channel callback (off_channel_freq=2437 pending_listen_freq=2437 roc_waiting_drv_freq=0 freq=2437 duration=307)
+1795168012.812333: P2P: Starting Listen timeout(0,307200) on freq=2437 based on callback
+1795168012.812353: P2P: Set timeout (state=SEARCH): 0.327200 sec
+1795168013.129580: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168013.129659: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168013.129668: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xcc (match))
+1795168013.129708: P2P: Cancel remain-on-channel callback (p2p_long_listen=0 ms pending_action_tx=(nil))
+1795168013.129756: P2P: Driver ended Listen state (freq=2437)
+1795168013.129773: P2P: Skip stop_listen since not in listen_only state.
+1795168013.139742: P2P: Timeout (state=SEARCH)
+1795168013.139814: P2P: Delay search operation by 500 ms
+1795168013.139837: P2P: Set timeout (state=SEARCH): 0.500000 sec
+1795168013.479035: P2P: Added SD Query 0xaaaae9eef0f0
+1795168013.640054: P2P: Timeout (state=SEARCH)
+1795168013.640236: P2P: Starting search (+ freq 5200)
+1795168013.640360: P2P: * P2P IE header
+1795168013.640366: P2P: * Capability dev=25 group=00
+1795168013.640372: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1795168013.648306: nl80211: Scan trigger failed: ret=-11 (Resource temporarily unavailable)
+1795168013.648442: P2P: Scan request failed
+1795168013.648462: P2P: State SEARCH -> SEARCH
+1795168013.648484: P2P: Start Service Discovery with da:3a:dd:69:aa:99
+1795168013.648508: P2P: Schedule new radio work for Action frame TX (listen_freq=-1 send_freq=-1 freq=2462)
+1795168013.648640: Off-channel: Send action frame: freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 len=330
+1795168013.648650: Off-channel: Stored pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9efbbb0)
+1795168013.648659: nl80211: Send Action frame (ifindex=0, freq=2462 MHz wait=5000 ms no_cck=1 offchanok=1)
+1795168016.690739: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168016.690843: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168016.690857: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xcd (unknown))
+1795168016.691422: P2P: Parsing P2P IE
+1795168016.691427: P2P: Attribute 2 length 2
+1795168016.691434: P2P: * Device Capability 25 Group Capability 00
+1795168016.691439: P2P: Attribute 6 length 5
+1795168016.691445: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795168016.691491: P2P: Parsing P2P IE
+1795168016.691495: P2P: Attribute 2 length 2
+1795168016.691499: P2P: * Device Capability 25 Group Capability 00
+1795168016.691504: P2P: Attribute 6 length 5
+1795168016.691508: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795168016.691524: P2P: No P2PS Hash in Probe Request
+1795168016.691553: P2P: Not in Listen state (in_listen=0 drv_in_listen=0) - ignore Probe Request
+1795168016.691584: P2P: Parsing P2P IE
+1795168016.691590: P2P: Attribute 2 length 2
+1795168016.691595: P2P: * Device Capability 25 Group Capability 00
+1795168016.691599: P2P: Attribute 6 length 5
+1795168016.691603: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795168016.692066: nl80211: send_mlme - da=da:3a:dd:69:aa:99 noack=1 freq=0 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=9
+1795168016.692134: nl80211: send_mlme -> send_frame_cmd
+1795168016.692703: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168016.692774: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168016.692784: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xce (unknown))
+1795168016.694154: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=13 cookie=0x0 ack=1
+1795168016.694201: nl80211: Frame TX status: cookie=0x0 (match) (ack=1)
+1795168016.694313: Off-channel: Delete matching pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9efbbb0)
+1795168016.694324: Off-channel: TX status result=0 cb=0xaaaaada6bdb0
+1795168016.694333: P2P: Clear Action TX work @0xaaaae9ef1590 (wait_time=5000)
+1795168016.694364: P2P: Action frame TX callback (state=5 freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 result=0 p2p_state=SEARCH)
+1795168016.694388: P2P: Service Discovery Query TX callback: success=1
+1795168016.694405: P2P: State SEARCH -> SD_DURING_FIND
+1795168016.694423: P2P: Set timeout (state=SD_DURING_FIND): 0.200000 sec
+1795168016.694572: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=5 cookie=0x0 ack=1
+1795168016.894740: P2P: Timeout (state=SD_DURING_FIND)
+1795168016.894798: P2P: Service Discovery Query timeout
+1795168016.894860: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=5000 off_channel_freq=0 roc_waiting_drv_freq=0
+1795168016.895135: P2P: State SD_DURING_FIND -> SEARCH
+1795168016.895162: P2P: Start Service Discovery with da:3a:dd:69:aa:99
+1795168016.895182: P2P: Schedule new radio work for Action frame TX (listen_freq=-1 send_freq=-1 freq=2462)
+1795168016.895282: Off-channel: Send action frame: freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 len=330
+1795168016.895291: Off-channel: Stored pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9efb4d0)
+1795168016.895298: nl80211: Send Action frame (ifindex=0, freq=2462 MHz wait=5000 ms no_cck=1 offchanok=1)
+1795168020.583459: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168020.583505: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168020.583513: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xcf (unknown))
+1795168020.583584: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168020.583592: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168020.583598: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xd0 (unknown))
+1795168020.583665: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168020.583673: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168020.583678: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xd1 (unknown))
+1795168020.583743: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168020.583749: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168020.583755: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xd2 (unknown))
+1795168020.583818: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168020.583825: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168020.583829: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xd3 (unknown))
+1795168020.583909: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=13 cookie=0x0 ack=0
+1795168020.583917: nl80211: Frame TX status: cookie=0x0 (match) (ack=0)
+1795168020.584034: Off-channel: Delete matching pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9efb4d0)
+1795168020.584041: Off-channel: TX status result=1 cb=0xaaaaada6bdb0
+1795168020.584047: P2P: Clear Action TX work @0xaaaae9efd240 (wait_time=5000)
+1795168020.584061: P2P: Action frame TX callback (state=5 freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 result=1 p2p_state=SEARCH)
+1795168020.584079: P2P: Service Discovery Query TX callback: success=0
+1795168020.584098: P2P: First SD Query no-ACK in this search iteration: da:3a:dd:69:aa:99
+1795168020.584152: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=5000 off_channel_freq=0 roc_waiting_drv_freq=0
+1795168020.584304: P2P: State SEARCH -> SEARCH
+1795168020.584325: P2P: Do not start Service Discovery with da:3a:dd:69:aa:99 due to it being the first no-ACK peer in this search iteration
+1795168020.584343: P2P: Starting short listen state (state=SEARCH)
+1795168020.584580: P2P: * P2P IE header
+1795168020.584585: P2P: * Capability dev=25 group=00
+1795168020.584591: P2P: * Device Info
+1795168020.589604: nl80211: Remain-on-channel cookie 0xd4 for freq=2437 MHz duration=307
+1795168020.589941: nl80211: Ignored event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168020.590027: nl80211: Drv Event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168020.590039: nl80211: Remain-on-channel event (cancel=0 freq=2437 channel_type=0 duration=307 cookie=0xd4 (match))
+1795168020.590113: Off-channel: Send Action callback (without_roc=0 pending_action_tx=(nil) pending_action_tx_done=1)
+1795168020.590122: P2P: remain-on-channel callback (off_channel_freq=2437 pending_listen_freq=2437 roc_waiting_drv_freq=0 freq=2437 duration=307)
+1795168020.590136: P2P: Starting Listen timeout(0,307200) on freq=2437 based on callback
+1795168020.590160: P2P: Set timeout (state=SEARCH): 0.327200 sec
+1795168020.907363: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168020.907409: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168020.907418: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xd4 (match))
+1795168020.907469: P2P: Cancel remain-on-channel callback (p2p_long_listen=0 ms pending_action_tx=(nil))
+1795168020.907526: P2P: Driver ended Listen state (freq=2437)
+1795168020.907547: P2P: Skip stop_listen since not in listen_only state.
+1795168020.917580: P2P: Timeout (state=SEARCH)
+1795168020.917647: P2P: Delay search operation by 500 ms
+1795168020.917667: P2P: Set timeout (state=SEARCH): 0.500000 sec
+1795168021.418094: P2P: Timeout (state=SEARCH)
+1795168021.418322: P2P: Starting search (+ freq 5200)
+1795168021.418453: P2P: * P2P IE header
+1795168021.418459: P2P: * Capability dev=25 group=00
+1795168021.418465: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1795168021.427279: nl80211: Scan trigger failed: ret=-11 (Resource temporarily unavailable)
+1795168021.427501: P2P: Scan request failed
+1795168021.427522: P2P: State SEARCH -> SEARCH
+1795168021.427543: P2P: Start Service Discovery with da:3a:dd:69:aa:99
+1795168021.427579: P2P: Schedule new radio work for Action frame TX (listen_freq=-1 send_freq=-1 freq=2462)
+1795168021.427759: Off-channel: Send action frame: freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 len=330
+1795168021.427770: Off-channel: Stored pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9efb4d0)
+1795168021.427781: nl80211: Send Action frame (ifindex=0, freq=2462 MHz wait=5000 ms no_cck=1 offchanok=1)
+1795168025.111441: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168025.111508: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168025.111519: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xd5 (unknown))
+1795168025.111675: GAS: No pending query found for da:3a:dd:69:aa:99 dialog token 0
+1795168025.111686: P2P: Ignore unexpected GAS Initial Response from da:3a:dd:69:aa:99
+1795168025.111795: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168025.111805: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168025.111812: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xd6 (unknown))
+1795168025.111890: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168025.111899: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168025.111905: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xd7 (unknown))
+1795168025.112017: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168025.112030: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168025.112037: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xd8 (unknown))
+1795168025.112119: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168025.112128: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168025.112134: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xd9 (unknown))
+1795168025.112231: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=13 cookie=0x0 ack=0
+1795168025.112240: nl80211: Frame TX status: cookie=0x0 (match) (ack=0)
+1795168025.112304: Off-channel: Delete matching pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9efb4d0)
+1795168025.112312: Off-channel: TX status result=1 cb=0xaaaaada6bdb0
+1795168025.112319: P2P: Clear Action TX work @0xaaaae9eee250 (wait_time=5000)
+1795168025.112334: P2P: Action frame TX callback (state=5 freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 result=1 p2p_state=SEARCH)
+1795168025.112355: P2P: Service Discovery Query TX callback: success=0
+1795168025.112377: P2P: First SD Query no-ACK in this search iteration: da:3a:dd:69:aa:99
+1795168025.112441: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=5000 off_channel_freq=0 roc_waiting_drv_freq=0
+1795168025.112596: P2P: State SEARCH -> SEARCH
+1795168025.112634: P2P: Do not start Service Discovery with da:3a:dd:69:aa:99 due to it being the first no-ACK peer in this search iteration
+1795168025.112653: P2P: Starting short listen state (state=SEARCH)
+1795168025.112865: P2P: * P2P IE header
+1795168025.112870: P2P: * Capability dev=25 group=00
+1795168025.112876: P2P: * Device Info
+1795168025.117111: nl80211: Remain-on-channel cookie 0xda for freq=2437 MHz duration=307
+1795168025.117234: nl80211: Ignored event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168025.117246: nl80211: Drv Event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168025.117253: nl80211: Remain-on-channel event (cancel=0 freq=2437 channel_type=0 duration=307 cookie=0xda (match))
+1795168025.117294: Off-channel: Send Action callback (without_roc=0 pending_action_tx=(nil) pending_action_tx_done=1)
+1795168025.117300: P2P: remain-on-channel callback (off_channel_freq=2437 pending_listen_freq=2437 roc_waiting_drv_freq=0 freq=2437 duration=307)
+1795168025.117309: P2P: Starting Listen timeout(0,307200) on freq=2437 based on callback
+1795168025.117329: P2P: Set timeout (state=SEARCH): 0.327200 sec
+1795168025.249713: P2P: Parsing P2P IE
+1795168025.249718: P2P: Attribute 2 length 2
+1795168025.249724: P2P: * Device Capability 25 Group Capability 00
+1795168025.249729: P2P: Attribute 6 length 5
+1795168025.249733: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795168025.249767: P2P: Parsing P2P IE
+1795168025.249771: P2P: Attribute 2 length 2
+1795168025.249776: P2P: * Device Capability 25 Group Capability 00
+1795168025.249780: P2P: Attribute 6 length 5
+1795168025.249785: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795168025.249792: P2P: No P2PS Hash in Probe Request
+1795168025.249813: P2P: Reply to P2P Probe Request in Listen state
+1795168025.249850: P2P: * P2P IE header
+1795168025.249854: P2P: * Capability dev=25 group=00
+1795168025.249860: P2P: * Device Info
+1795168025.249869: nl80211: send_mlme - da=da:3a:dd:69:aa:99 noack=1 freq=5200 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=10
+1795168025.249876: nl80211: send_mlme -> send_frame_cmd
+1795168025.251177: P2P: Parsing P2P IE
+1795168025.251182: P2P: Attribute 2 length 2
+1795168025.251187: P2P: * Device Capability 25 Group Capability 00
+1795168025.251192: P2P: Attribute 6 length 5
+1795168025.251197: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795168025.251227: P2P: Parsing P2P IE
+1795168025.251231: P2P: Attribute 2 length 2
+1795168025.251236: P2P: * Device Capability 25 Group Capability 00
+1795168025.251242: P2P: Attribute 6 length 5
+1795168025.251246: P2P: * Listen Channel: Country XX(0x04) Regulatory Class 81 Channel Number 11
+1795168025.251253: P2P: No P2PS Hash in Probe Request
+1795168025.251272: P2P: Reply to P2P Probe Request in Listen state
+1795168025.251309: P2P: * P2P IE header
+1795168025.251313: P2P: * Capability dev=25 group=00
+1795168025.251319: P2P: * Device Info
+1795168025.251327: nl80211: send_mlme - da=da:3a:dd:69:aa:99 noack=1 freq=2437 no_cck=0 offchanok=0 wait_time=0 no_encrypt=0 fc=0x50 (WLAN_FC_STYPE_PROBE_RESP) nlmode=10
+1795168025.251335: nl80211: send_mlme -> send_frame_cmd
+1795168025.251581: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=5 cookie=0x0 ack=1
+1795168025.251700: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=5 cookie=0x0 ack=1
+1795168025.432298: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168025.432346: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168025.432354: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xda (match))
+1795168025.432405: P2P: Cancel remain-on-channel callback (p2p_long_listen=0 ms pending_action_tx=(nil))
+1795168025.432458: P2P: Driver ended Listen state (freq=2437)
+1795168025.432477: P2P: Skip stop_listen since not in listen_only state.
+1795168025.444707: P2P: Timeout (state=SEARCH)
+1795168025.444772: P2P: Delay search operation by 500 ms
+1795168025.444793: P2P: Set timeout (state=SEARCH): 0.500000 sec
+1795168025.945448: P2P: Timeout (state=SEARCH)
+1795168025.945640: P2P: Starting search (+ freq 5200)
+1795168025.945758: P2P: * P2P IE header
+1795168025.945763: P2P: * Capability dev=25 group=00
+1795168025.945770: P2P: * Listen Channel: Regulatory Class 81 Channel 6
+1795168025.953614: nl80211: Scan trigger failed: ret=-11 (Resource temporarily unavailable)
+1795168025.953837: P2P: Scan request failed
+1795168025.953857: P2P: State SEARCH -> SEARCH
+1795168025.953877: P2P: Start Service Discovery with da:3a:dd:69:aa:99
+1795168025.953899: P2P: Schedule new radio work for Action frame TX (listen_freq=-1 send_freq=-1 freq=2462)
+1795168025.958594: Off-channel: Send action frame: freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 len=330
+1795168025.958611: Off-channel: Stored pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9efb4d0)
+1795168025.958623: nl80211: Send Action frame (ifindex=0, freq=2462 MHz wait=5000 ms no_cck=1 offchanok=1)
+1795168029.647404: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168029.647448: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168029.647456: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xdb (unknown))
+1795168029.647586: P2P: Cancel pending SD query 0xaaaae9eef0f0
+1795168029.647760: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168029.647774: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168029.647779: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xdc (unknown))
+1795168029.647849: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168029.647857: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168029.647862: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xdd (unknown))
+1795168029.647941: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168029.648035: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168029.648044: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xde (unknown))
+1795168029.648133: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168029.648143: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168029.648148: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xdf (unknown))
+1795168029.648236: nl80211: Frame TX status event A1=da:3a:dd:69:aa:99 stype=13 cookie=0x0 ack=0
+1795168029.648244: nl80211: Frame TX status: cookie=0x0 (match) (ack=0)
+1795168029.648305: Off-channel: Delete matching pending action frame (dst=da:3a:dd:69:aa:99 pending_action_tx=0xaaaae9efb4d0)
+1795168029.648312: Off-channel: TX status result=1 cb=0xaaaaada6bdb0
+1795168029.648318: P2P: Clear Action TX work @0xaaaae9eee250 (wait_time=5000)
+1795168029.648331: P2P: Action frame TX callback (state=5 freq=2462 dst=da:3a:dd:69:aa:99 src=da:3a:dd:71:cf:d6 bssid=da:3a:dd:69:aa:99 result=1 p2p_state=SEARCH)
+1795168029.648350: P2P: Service Discovery Query TX callback: success=0
+1795168029.648368: P2P: First SD Query no-ACK in this search iteration: da:3a:dd:69:aa:99
+1795168029.648424: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=5000 off_channel_freq=0 roc_waiting_drv_freq=0
+1795168029.648591: P2P: State SEARCH -> SEARCH
+1795168029.648614: P2P: Starting short listen state (state=SEARCH)
+1795168029.648843: P2P: * P2P IE header
+1795168029.648848: P2P: * Capability dev=25 group=00
+1795168029.648854: P2P: * Device Info
+1795168029.655396: nl80211: Remain-on-channel cookie 0xe0 for freq=2437 MHz duration=102
+1795168029.655698: nl80211: Ignored event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168029.655742: nl80211: Drv Event 55 (NL80211_CMD_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168029.655752: nl80211: Remain-on-channel event (cancel=0 freq=2437 channel_type=0 duration=102 cookie=0xe0 (match))
+1795168029.655825: Off-channel: Send Action callback (without_roc=0 pending_action_tx=(nil) pending_action_tx_done=1)
+1795168029.655834: P2P: remain-on-channel callback (off_channel_freq=2437 pending_listen_freq=2437 roc_waiting_drv_freq=0 freq=2437 duration=102)
+1795168029.655849: P2P: Starting Listen timeout(0,102400) on freq=2437 based on callback
+1795168029.655872: P2P: Set timeout (state=SEARCH): 0.122400 sec
+1795168029.656240: P2P: Stopping find
+1795168029.656270: P2P: Clear timeout (state=SEARCH)
+1795168029.656289: P2P-FIND-STOPPED 
+1795168029.656493: P2P: State SEARCH -> IDLE
+1795168029.656538: P2P: Clear timeout (state=IDLE)
+1795168029.656557: P2P: Clear drv_in_listen (2437)
+1795168029.656577: nl80211: Cancel remain-on-channel with cookie 0xe0
+1795168029.661682: nl80211: Ignored event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) for foreign interface (ifindex -1 wdev 0x1b)
+1795168029.661701: nl80211: Drv Event 56 (NL80211_CMD_CANCEL_REMAIN_ON_CHANNEL) received for p2p-dev-wlan0
+1795168029.661708: nl80211: Remain-on-channel event (cancel=1 freq=2437 channel_type=0 duration=0 cookie=0xe0 (match))
+1795168029.661744: P2P: Cancel remain-on-channel callback (p2p_long_listen=0 ms pending_action_tx=(nil))
+1795168029.661754: P2P: Driver ended Listen state (freq=2437)
+1795168029.661771: P2P: Skip stop_listen since not in listen_only state.
+1795168029.670565: P2P-GROUP-REMOVED p2p-wlan0-0 GO reason=REQUESTED
+1795168029.670744: P2P: Remove group interface p2p-wlan0-0
+1795168029.671086: p2p-wlan0-0: nl80211: MLME command failed: reason=3 ret=-95 (Operation not supported)
+1795168029.677044: P2P: Add operating class 81
+1795168029.677063: P2P: Add operating class 115
+1795168029.677076: P2P: Add operating class 116
+1795168029.677085: P2P: Add operating class 117
+1795168029.677096: P2P: Add operating class 124
+1795168029.677107: P2P: Add operating class 125
+1795168029.677117: P2P: Add operating class 126
+1795168029.677127: P2P: Add operating class 127
+1795168029.677138: P2P: Add operating class 128
+1795168029.677166: P2P: Add operating class 129
+1795168029.677183: P2P: Add operating class 130
+1795168029.677202: P2P: Update channel list
+1795168029.677247: P2P: channels: 81:1,2,3,4,5,6,7,8,9,10,11,12,13 115:36,40,44,48 116:36,44 117:40,48 124:149,153,157,161 125:149,153,157,161,165 126:149,157 127:153,161 128:36,40,44,48,52,56,60,64,100,104,108,112,116,120,124,128,132,136,140,144,149,153,157,161 129:100,104,108,112,116,120,124,128 1
+1795168029.677265: P2P: cli_channels:
+1795168029.695297: Off-channel: Clear pending Action frame TX (pending_action_tx=(nil)
+1795168029.697046: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=0 off_channel_freq=0 roc_waiting_drv_freq=0
+1795168030.236796: Off-channel: Clear pending Action frame TX (pending_action_tx=(nil)
+1795168030.237712: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=5000 off_channel_freq=0 roc_waiting_drv_freq=0
+1795168030.237900: p2p-dev-wlan0: P2P: Disable P2P since removing the management interface is being removed
+1795168030.237920: P2P: All ASP advertisements flushed
+1795168030.237938: P2P: Disabling Extended Listen Timing
+1795168030.237975: P2P: Stopping find
+1795168030.237996: P2P: Clear timeout (state=IDLE)
+1795168030.238014: P2P: State IDLE -> IDLE
+1795168030.238034: P2P-DEVICE-LOST p2p_dev_addr=da:3a:dd:69:aa:99
+1795168030.238056: P2P: All ASP advertisements flushed
+1795168030.264323: Off-channel: Clear pending Action frame TX (pending_action_tx=(nil)
+1795168030.265492: Off-channel: Action frame sequence done notification: pending_action_tx=(nil) drv_offchan_tx=1 action_tx_wait_time=0 off_channel_freq=0 roc_waiting_drv_freq=0

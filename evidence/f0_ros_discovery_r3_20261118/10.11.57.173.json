@@ -1,0 +1,30 @@
+{
+  "ip": "10.11.57.173",
+  "probe": {
+    "utc_s": 1794981498.9674692,
+    "discovery_listeners": {
+      "rc": 0,
+      "out": "UNCONN 0      0            0.0.0.0:11811      0.0.0.0:*    users:((\"fast-discovery-\",pid=1451,fd=14))\n"
+    },
+    "discovery_processes": {
+      "rc": 0,
+      "out": "ubuntu      1166 /bin/bash -e /usr/sbin/discovery\nubuntu      1437 sh /opt/ros/jazzy/bin/fastdds discovery -i 3 -p 11811\nubuntu      1443 python3 /opt/ros/jazzy/bin/../tools/fastdds/fastdds.py discovery -i 3 -p 11811\nubuntu      1451 /opt/ros/jazzy/bin/fast-discovery-server -i 3 -p 11811\n"
+    },
+    "fastdds_profile": {
+      "rc": 0,
+      "out": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<dds xmlns=\"http://www.eprosima.com/XMLSchemas/fastRTPS_Profiles\">\n    <profiles xmlns=\"http://www.eprosima.com/XMLSchemas/fastRTPS_Profiles\">\n        <participant profile_name=\"turtlebot4_default_profile\" is_default_profile=\"true\">\n            <rtps/>\n        </participant>\n    </profiles>\n</dds>\n"
+    },
+    "launch_settings": {
+      "rc": 0,
+      "out": "#!/bin/bash\n# THIS IS A GENERATED FILE, NOT RECOMMENDED TO EDIT.\n\nfunction log() {\n  logger -s -p user.$1 ${@:2}\n}\n\nlog info \"turtlebot4: Using workspace setup file /etc/turtlebot4/setup.bash\"\n\nexport RMW_IMPLEMENTATION=rmw_fastrtps_cpp\n\nrmw=\"rmw_fastrtps_cpp\"\nrmw_config=\"/etc/turtlebot4/fastdds_rpi.xml\"\n\nif [[ \"$rmw\" == \"rmw_fastrtps_cpp\" ]]\nthen\n  if [[ ! -z $rmw_config ]]\n  then\n    export FASTRTPS_DEFAULT_PROFILES_FILE=$rmw_config\n  fi\nelif [[ \"$rmw\" == \"rmw_cyclonedds_cpp\" ]]\nthen\n  if [[ ! -z $rmw_config ]]\n  then\n    export CYCLONEDDS_URI=$rmw_config\n  fi\nfi\n\n\nsource /etc/turtlebot4/setup.bash\nJOB_FOLDER=/etc/ros/jazzy/turtlebot4.d\n\nlog_path=\"/tmp\"\nif [[ ! -d $log_path ]]; then\n  CREATED_LOGDIR=true\n  trap 'CREATED_LOGDIR=false' ERR\n    log warn \"turtlebot4: The log directory you specified \\\"$log_path\\\" does not exist. Attempting to create.\"\n    mkdir -p $log_path 2>/dev/null\n    chown ubuntu:ubuntu $log_path 2>/dev/null\n    chmod ug+wr $log_path 2>/dev/null\n  trap - ERR\n  # if log_path could not be created, default to tmp\n  if [[ $CREATED_LOGDIR == false ]]; then\n    log warn \"turtlebot4: The log directory you specified \\\"$log_path\\\" cannot be created. Defaulting to \\\"/tmp\\\"!\"\n    log_path=\"/tmp\"\n  fi\nfi\n\nexport ROS_HOSTNAME=$(hostname)\n\nexport ROS_HOME=${ROS_HOME:=$(echo ~ubuntu)/.ros}\nexport ROS_LOG_DIR=$log_path\n\nlog info \"turtlebot4: Launching ROS_HOSTNAME=$ROS_HOSTNAME, ROS_IP=$ROS_IP, ROS_MASTER_URI=$ROS_MASTER_URI, ROS_HOME=$ROS_HOME, ROS_LOG_DIR=$log_path\"\n\n# If xacro files are present in job folder, generate and expand an amalgamated urdf.\nXACRO_FILENAME=$log_path/turtlebot4.xacro\nXACRO_ROBOT_NAME=$(echo \"turtlebot4\" | cut -d- -f1)\nros2 run robot_upstart mkxacro $JOB_FOLDER $XACRO_ROBOT_NAME > $XACRO_FILENAME\nif [[ \"$?\" == \"0\" ]]; then\n  URDF_FILENAME=$log_path/turtlebot4.urdf\n  ros2 run xacro xacro $XACRO_FILENAME -o $URDF_FILENAME\n  if [[ \"$?\" == \"0\" ]]; then\n    log info \"turtlebot4: Generated URDF: $URDF_FILENAME\"\n  else\n    log warn \"turtlebot4: URDF macro expansion failure. Robot description will not function.\"\n  fi\n  export ROBOT_URDF_FILENAME=$URDF_FILENAME\nfi\n\n# Assemble amalgamated launchfile.\nLAUNCH_FILENAME=$log_path/turtlebot4.launch.py\nros2 run robot_upstart mklaunch $JOB_FOLDER > $LAUNCH_FILENAME\nif [[ \"$?\" != \"0\" ]]; then\n  log err \"turtlebot4: Unable to generate amalgamated launchfile. $JOB_FOLDER $LAUNCH_FILENAME\"\n  exit 1\nfi\nlog info \"turtlebot4: Generated launchfile: $LAUNCH_FILENAME\"\n\n# Warn and exit if setpriv is missing from the system.\nwhich setpriv > /dev/null\nif [ \"$?\" != \"0\" ]; then\n  log err \"turtlebot4: Can't launch as unprivileged user without setpriv. Please install the setpriv package.\"\n  exit 1\nfi\n\n# Punch it.\nsetpriv --reuid ubuntu ros2 launch $LAUNCH_FILENAME &\nPID=$!\n\nlog info \"turtlebot4: Started ros2 launch as background process, PID $PID, ROS_LOG_DIR=$ROS_LOG_DIR\"\necho \"$PID\" > $log_path/turtlebot4.pid\n\nwait \"$PID\"\n"
+    },
+    "oakd_history": {
+      "rc": 0,
+      "out": "Nov 18 11:30:01 turtlebot4 turtlebot4-start[1472]: [component_container-11] [INFO] [1794976201.812927568] [robot3.oakd]: USB SPEED: SUPER\nNov 18 11:30:01 turtlebot4 turtlebot4-start[1472]: [component_container-11] [INFO] [1794976201.861427589] [robot3.oakd]: Device type: OAK-D-PRO\nNov 18 11:30:04 turtlebot4 turtlebot4-start[1472]: [component_container-11] [INFO] [1794976204.240972734] [robot3.oakd]: Camera ready!\n"
+    },
+    "topics_without_discovery_server": {
+      "rc": 0,
+      "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/rosout [rcl_interfaces/msg/Log]\n"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{"schema_version":1,"run_id":"f1-wfd-20261119c","robot_id":"R1","seq":1,"utc_ns":1795085109995225344,"monotonic_ns":6871822639118,"event":"AGENT_STARTED","mode":"F1_INFRASTRUCTURE","initial_role":"GO"}
+{"schema_version":1,"run_id":"f1-wfd-20261119c","robot_id":"R1","seq":2,"utc_ns":1795085110193274996,"monotonic_ns":6872020688808,"event":"RADIO_CONTROL_READY","p2p_device":"p2p-dev-wlan0","membership":"unverified_until_group_event"}
+{"schema_version":1,"run_id":"f1-wfd-20261119c","robot_id":"R1","seq":3,"utc_ns":1795085110277779791,"monotonic_ns":6872105193102,"event":"WFD_GROUP_CREATE_REQUESTED","frequency_mhz":2412,"group_observed":false}
+{"schema_version":1,"run_id":"f1-wfd-20261119c","robot_id":"R1","seq":4,"utc_ns":1795085110373915855,"monotonic_ns":6872201329074,"event":"GROUP_MONITOR_READY","interface":"p2p-wlan0-1"}
+{"schema_version":1,"run_id":"f1-wfd-20261119c","robot_id":"R1","seq":5,"utc_ns":1795085110375048193,"monotonic_ns":6872202461542,"event":"WFD_GROUP_STARTED","role":"GO","group_interface":"p2p-wlan0-1","go_mac":"da:3a:dd:71:cf:d6"}
+{"schema_version":1,"run_id":"f1-wfd-20261119c","robot_id":"R1","seq":6,"utc_ns":1795085111019238502,"monotonic_ns":6872846651573,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f1-wfd-20261119c","robot_id":"R1","seq":11,"utc_ns":1795085120443461351,"monotonic_ns":6882270874274,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f1-wfd-20261119c","robot_id":"R1","seq":16,"utc_ns":1795085130527682618,"monotonic_ns":6892355095614,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f1-wfd-20261119c","robot_id":"R1","seq":21,"utc_ns":1795085140726271695,"monotonic_ns":6902553684951,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f1-wfd-20261119c","robot_id":"R1","seq":26,"utc_ns":1795085150862475846,"monotonic_ns":6912689888843,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f1-wfd-20261119c","robot_id":"R1","seq":31,"utc_ns":1795085161011718934,"monotonic_ns":6922839131968,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f1-wfd-20261119c","robot_id":"R1","seq":36,"utc_ns":1795085171037039233,"monotonic_ns":6932864452859,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f1-wfd-20261119c","robot_id":"R1","seq":41,"utc_ns":1795085181054353422,"monotonic_ns":6942881766382,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f1-wfd-20261119c","robot_id":"R1","seq":44,"utc_ns":1795085185280321349,"monotonic_ns":6947107733976,"event":"RUN_DURATION_ELAPSED","configured_s":75}
+{"schema_version":1,"run_id":"f1-wfd-20261119c","robot_id":"R1","seq":45,"utc_ns":1795085185471745969,"monotonic_ns":6947299158947,"event":"AGENT_STOPPED"}

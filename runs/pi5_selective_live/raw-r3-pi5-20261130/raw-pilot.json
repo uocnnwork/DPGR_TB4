@@ -1,0 +1,7 @@
+{
+  "transport": "uncompressed BGR8 over WFD",
+  "web_preview": "lossless PNG generated only after Pi5 reception",
+  "robots": [
+    "R3"
+  ]
+}

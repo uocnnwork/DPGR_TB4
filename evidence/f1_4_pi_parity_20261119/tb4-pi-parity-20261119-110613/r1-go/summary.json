@@ -1,0 +1,18 @@
+{
+  "status": "failed",
+  "acceptance": "f2_sequence",
+  "role": "go",
+  "run_id": "tb4-pi-parity-20261119-110613",
+  "attempts": [
+    {
+      "index": 0,
+      "route": "fresh_go_no_profile",
+      "status": "failed",
+      "elapsed_s": 54.081091,
+      "error": "F2 stable application data timeout"
+    }
+  ],
+  "all_attempts_passed": false,
+  "reason": "F2 stable application data timeout",
+  "restore_verified": true
+}

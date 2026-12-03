@@ -1,0 +1,9 @@
+{
+  "ip": "10.11.57.175",
+  "probe": {
+    "serial": "100000009477a2e3",
+    "rc": 1,
+    "stdout": "",
+    "stderr": "Exception ignored in: <function TransformListener.__del__ at 0xffffb978e840>\nTraceback (most recent call last):\n  File \"/opt/ros/jazzy/lib/python3.12/site-packages/tf2_ros/transform_listener.py\", line 106, in __del__\n    self.unregister()\n  File \"/opt/ros/jazzy/lib/python3.12/site-packages/tf2_ros/transform_listener.py\", line 112, in unregister\n    self.node.destroy_subscription(self.tf_sub)\n    ^^^^^^^^^\nAttributeError: 'TransformListener' object has no attribute 'node'\nTraceback (most recent call last):\n  File \"<string>\", line 7, in <module>\nTypeError: TransformListener.__init__() got an unexpected keyword argument 'tf_topic'\n"
+  }
+}

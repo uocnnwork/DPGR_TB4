@@ -1,0 +1,9 @@
+{
+  "ip": "10.11.57.175",
+  "probe": {
+    "robot_id": "R5",
+    "serial": "100000009477a2e3",
+    "rc": 0,
+    "output": "requester: making request: std_srvs.srv.Trigger_Request()\n\nresponse:\nstd_srvs.srv.Trigger_Response(success=True, message='')\n\n"
+  }
+}

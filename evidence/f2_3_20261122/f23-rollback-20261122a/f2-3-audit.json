@@ -1,0 +1,45 @@
+{
+  "run_id": "f23-rollback-20261122a",
+  "mode": "rollback",
+  "move_proven": [],
+  "requests": 3,
+  "target_denials": 0,
+  "old_go_holds": 2,
+  "client_detaches": 1,
+  "rollback_started": 1,
+  "rollback_complete": 1,
+  "client_group_observed": [
+    [
+      "R2",
+      "13921a720401451cbcec"
+    ],
+    [
+      "R2",
+      "13921a720401451cbcec"
+    ]
+  ],
+  "measurements": {
+    "released": 2,
+    "acked": 0,
+    "ack_bytes": 0,
+    "release_to_ack_s_median": null,
+    "status_rx_at_go_a": 62,
+    "sd_request_scheduled": {
+      "R2": 8,
+      "R1": 9
+    },
+    "group_interfaces": {
+      "R2": [
+        "p2p-wlan0-0"
+      ],
+      "R1": [
+        "p2p-wlan0-0"
+      ],
+      "R5": [
+        "p2p-wlan0-0",
+        "p2p-wlan0-1"
+      ]
+    }
+  },
+  "pass": true
+}

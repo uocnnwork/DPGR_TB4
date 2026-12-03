@@ -1,0 +1,24 @@
+{
+  "run_id": "t32-main-radio-r1r2-20261128b",
+  "robots": {
+    "R1": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "de753e5fe7e8834130f8cbbd390172f363b32e351a364add0461963c51c39b94",
+        "manifest.json": "4b2740f2aaaef8fd2eee9deb02408bbac8170cf473f69d7962061dd11501e56b",
+        "metrics.jsonl": "53a2bab6cff00dc13be715d1483efe48642014a32c19ab70f402293d11da64d2"
+      }
+    },
+    "R2": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "6efa8cbd3a5d533a40e7b595c4007e91ae0bb36f08a022b06f358bd3aa8bcdff",
+        "manifest.json": "e8947bf6959d89d69def8ff381d9e1ee085658c64db37fc59198e42b9aa90cfe",
+        "metrics.jsonl": "270b8b806060e6e480318c4d4c75970d7874c4716f125ba060dfe756250b3ffc"
+      }
+    }
+  },
+  "complete": true
+}

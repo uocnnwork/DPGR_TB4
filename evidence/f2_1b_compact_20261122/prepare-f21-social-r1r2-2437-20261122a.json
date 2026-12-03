@@ -1,0 +1,15 @@
+{
+  "run_id": "f21-social-r1r2-2437-20261122a",
+  "runtime_sha256": "d8dcfc08f6dead6c55c0f5e44175d5f6a41d2857e7fafec9b30d54fcd0943519",
+  "code_sha256": "88d174c5f9cd449cd49265e657576e4b8d8d423f5842c4bd1988c8a559604b5b",
+  "robots": {
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/f21-social-r1r2-2437-20261122a.yaml\", \"runtime_sha256\": \"d8dcfc08f6dead6c55c0f5e44175d5f6a41d2857e7fafec9b30d54fcd0943519\", \"code_sha256\": \"88d174c5f9cd449cd49265e657576e4b8d8d423f5842c4bd1988c8a559604b5b\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f21-social-r1r2-2437-20261122a-R1.json\"}\r\n"
+    },
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/f21-social-r1r2-2437-20261122a.yaml\", \"runtime_sha256\": \"d8dcfc08f6dead6c55c0f5e44175d5f6a41d2857e7fafec9b30d54fcd0943519\", \"code_sha256\": \"88d174c5f9cd449cd49265e657576e4b8d8d423f5842c4bd1988c8a559604b5b\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f21-social-r1r2-2437-20261122a-R2.json\"}\r\n"
+    }
+  }
+}

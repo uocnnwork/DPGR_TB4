@@ -1,0 +1,48 @@
+{
+  "private_active": false,
+  "profiles": {
+    "R1-R1.conf": {
+      "mode": "0o600",
+      "network_count": 1,
+      "sha256": "c1827ae90cd4b6de3c2bbcfd50524a0d63548b8c7e7ce975e2cc36ca8f70e2d1"
+    },
+    "R1-R2.conf": {
+      "mode": "0o600",
+      "network_count": 1,
+      "sha256": "df8335785b22e67174753c094e830565f8c0bf837ce0dba1d2460ca36ebef7ac"
+    },
+    "R1-R3.conf": {
+      "mode": "0o600",
+      "network_count": 1,
+      "sha256": "d682dc1c24dba175613c52044e5e8b1e333c1aa749811fb8cfa4de6bc054b4b2"
+    },
+    "R1-R4.conf": {
+      "mode": "0o600",
+      "network_count": 1,
+      "sha256": "ffea68087f5bebbaf2715f8c53404abb8822c6434a91d255d15a8de64b1dd935"
+    },
+    "R1-R5.conf": {
+      "mode": "0o600",
+      "network_count": 1,
+      "sha256": "8c0bbd34520f433240ce3d15b547048752e6a10dfb366b84e8ad5be70a021213"
+    }
+  },
+  "restore": {
+    "hw-invite-r1r2-20261202a": {
+      "present": true,
+      "verified": true
+    },
+    "hw-invite-r1r2-20261202b": {
+      "present": true,
+      "verified": true
+    },
+    "hw-pbc-r1r2-20261202a": {
+      "present": true,
+      "verified": true
+    },
+    "hw-pbc-r1r2-20261202b": {
+      "present": true,
+      "verified": true
+    }
+  }
+}

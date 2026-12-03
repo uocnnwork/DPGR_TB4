@@ -1,0 +1,12 @@
+{
+  "R2": {
+    "verified": false,
+    "reason": "log_access_failed",
+    "detail": "ssh: connect to host 10.11.57.172 port 22: No route to host\r\r\n"
+  },
+  "R1": {
+    "verified": false,
+    "reason": "log_access_failed",
+    "detail": "ssh: connect to host 10.11.57.171 port 22: Connection timed out\r\r\n"
+  }
+}

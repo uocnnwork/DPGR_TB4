@@ -1,0 +1,3 @@
+{"mode":"F1_INFRASTRUCTURE","initial_role":"GO","schema_version":1,"run_id":"f41-static-20261122a","robot_id":"R2","seq":1,"utc_ns":1795344151158373487,"monotonic_ns":1823939949428,"event":"AGENT_STARTED"}
+{"configured_s":65,"schema_version":1,"run_id":"f41-static-20261122a","robot_id":"R2","seq":28,"utc_ns":1795344216221210194,"monotonic_ns":1889002784913,"event":"RUN_DURATION_ELAPSED"}
+{"schema_version":1,"run_id":"f41-static-20261122a","robot_id":"R2","seq":29,"utc_ns":1795344216221575337,"monotonic_ns":1889003150186,"event":"AGENT_STOPPED"}

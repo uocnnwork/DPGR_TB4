@@ -1,0 +1,28 @@
+[INFO] [1795781032.893967028] [robot2.amcl]: 
+	amcl lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1795781032.897245836] [robot2.amcl]: Creating
+[INFO] [1795781034.277790066] [robot2.amcl]: Configuring
+[INFO] [1795781034.278008693] [robot2.amcl]: initTransforms
+[INFO] [1795781034.357661809] [robot2.amcl]: initPubSub
+[INFO] [1795781034.398057758] [robot2.amcl]: Subscribed to map topic.
+[INFO] [1795781034.426762384] [robot2.amcl]: Received a 374 X 561 map @ 0.050 m/pix
+[INFO] [1795781034.552730609] [robot2.amcl]: Activating
+[INFO] [1795781034.552914070] [robot2.amcl]: Creating bond (amcl) to lifecycle manager.
+[INFO] [1795781034.624709997] [robot2.amcl]: createLaserObject
+[INFO] [1795781045.088636967] [robot2.amcl]: initialPoseReceived
+[INFO] [1795781045.088816909] [robot2.amcl]: Setting pose (0.000000): -3.500 4.000 1.983
+[INFO] [1795781045.389637414] [robot2.amcl]: initialPoseReceived
+[INFO] [1795781045.389860059] [robot2.amcl]: Setting pose (0.000000): -3.500 4.000 1.983
+[INFO] [1795781045.690716341] [robot2.amcl]: initialPoseReceived
+[INFO] [1795781045.690956079] [robot2.amcl]: Setting pose (0.000000): -3.500 4.000 1.983
+[INFO] [1795781097.390137653] [robot2.amcl]: Requesting no-motion update
+[INFO] [1795781315.338484794] [robot2.amcl]: Requesting no-motion update
+[INFO] [1795781336.987858328] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781336.990249611] [robot2.amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[INFO] [1795781336.990474219] [robot2.amcl]: Deactivating
+[INFO] [1795781336.990562217] [robot2.amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [1795781337.110615949] [robot2.amcl]: Cleaning up
+[INFO] [1795781337.179761783] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781337.529791820] [robot2.amcl]: Destroying bond (amcl) to lifecycle manager.

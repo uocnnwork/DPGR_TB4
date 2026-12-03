@@ -1,0 +1,18 @@
+{
+  "ip": "10.11.57.175",
+  "probe": {
+    "rc": 0,
+    "frame": {
+      "start": {
+        "error": "service_unavailable"
+      },
+      "frame": {
+        "error": "camera_start_failed"
+      },
+      "restore_stop": {
+        "error": "service_unavailable"
+      }
+    },
+    "stderr": ""
+  }
+}

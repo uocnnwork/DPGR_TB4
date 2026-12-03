@@ -1,0 +1,7 @@
+{
+  "ip": "10.11.57.172",
+  "archive_sha256": "da52106ba5b262d6a8ff59965ee8a5e81bd5687c48d1e5c18a6d1fde95e89998",
+  "deployed": true,
+  "remote_root": "~/DPGR_TB4/src/DPGR_TB4",
+  "detail": "da52106ba5b262d6a8ff59965ee8a5e81bd5687c48d1e5c18a6d1fde95e89998  /home/ubuntu/DPGR_TB4/tmp/source-da52106ba5b2.tar.gz"
+}

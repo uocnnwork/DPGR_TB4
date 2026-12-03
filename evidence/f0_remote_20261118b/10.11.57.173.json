@@ -1,0 +1,73 @@
+{
+  "ip": "10.11.57.173",
+  "probe": {
+    "utc_s": 1794978856.4112973,
+    "hostname": "turtlebot4",
+    "kernel": "6.8.0-1068-raspi",
+    "os_release": "PRETTY_NAME=\"Ubuntu 24.04.1 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.1 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo",
+    "model": "Raspberry Pi 4 Model B Rev 1.5\u0000",
+    "serial": "100000001e29ae6f\u0000",
+    "project_dir": "/home/ubuntu/DPGR_TB4",
+    "project_dir_exists": true,
+    "radio": {
+      "ip_json": {
+        "rc": 0,
+        "out": "[{\"ifindex\":1,\"ifname\":\"lo\",\"flags\":[\"LOOPBACK\",\"UP\",\"LOWER_UP\"],\"mtu\":65536,\"qdisc\":\"noqueue\",\"operstate\":\"UNKNOWN\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"loopback\",\"address\":\"00:00:00:00:00:00\",\"broadcast\":\"00:00:00:00:00:00\",\"addr_info\":[{\"family\":\"inet\",\"local\":\"127.0.0.1\",\"prefixlen\":8,\"scope\":\"host\",\"label\":\"lo\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295},{\"family\":\"inet6\",\"local\":\"::1\",\"prefixlen\":128,\"scope\":\"host\",\"noprefixroute\":true,\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]},{\"ifindex\":2,\"ifname\":\"eth0\",\"flags\":[\"NO-CARRIER\",\"BROADCAST\",\"MULTICAST\",\"UP\"],\"mtu\":1500,\"qdisc\":\"mq\",\"operstate\":\"DOWN\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"ether\",\"address\":\"d8:3a:dd:71:ce:0d\",\"broadcast\":\"ff:ff:ff:ff:ff:ff\",\"addr_info\":[]},{\"ifindex\":3,\"ifname\":\"usb0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"fq_codel\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"ether\",\"address\":\"82:be:51:9e:c5:6c\",\"broadcast\":\"ff:ff:ff:ff:ff:ff\",\"addr_info\":[{\"family\":\"inet\",\"local\":\"192.168.186.3\",\"prefixlen\":24,\"broadcast\":\"192.168.186.255\",\"scope\":\"global\",\"noprefixroute\":true,\"label\":\"usb0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295},{\"family\":\"inet6\",\"local\":\"fe80::80be:51ff:fe9e:c56c\",\"prefixlen\":64,\"scope\":\"link\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]},{\"ifindex\":4,\"ifname\":\"wlan0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"fq_codel\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"ether\",\"address\":\"d8:3a:dd:71:ce:0e\",\"broadcast\":\"ff:ff:ff:ff:ff:ff\",\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.11.57.173\",\"prefixlen\":20,\"broadcast\":\"10.11.63.255\",\"scope\":\"global\",\"noprefixroute\":true,\"label\":\"wlan0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295},{\"family\":\"inet6\",\"local\":\"fe80::da3a:ddff:fe71:ce0e\",\"prefixlen\":64,\"scope\":\"link\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]},{\"ifindex\":5,\"ifname\":\"tailscale0\",\"flags\":[\"POINTOPOINT\",\"MULTICAST\",\"NOARP\",\"UP\",\"LOWER_UP\"],\"mtu\":1280,\"qdisc\":\"fq_codel\",\"operstate\":\"UNKNOWN\",\"group\":\"default\",\"txqlen\":500,\"link_type\":\"none\",\"addr_info\":[{\"family\":\"inet\",\"local\":\"100.86.175.6\",\"prefixlen\":32,\"scope\":\"global\",\"label\":\"tailscale0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295},{\"family\":\"inet6\",\"local\":\"fd7a:115c:a1e0::1028:af07\",\"prefixlen\":128,\"scope\":\"global\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295},{\"family\":\"inet6\",\"local\":\"fe80::fc6:8cb4:7c85:38ca\",\"prefixlen\":64,\"scope\":\"link\",\"stable-privacy\":true,\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]}]\n"
+      },
+      "nmcli_devices": {
+        "rc": 0,
+        "out": "wlan0:wifi:connected:netplan-wlan0-UET-Wifi-Office-Free 5Ghz\nusb0:ethernet:connected:netplan-usb0\ntailscale0:tun:connected (externally):tailscale0\nlo:loopback:connected (externally):lo\np2p-dev-wlan0:wifi-p2p:disconnected:\neth0:ethernet:unavailable:\n"
+      },
+      "wlan_uuid": {
+        "rc": 0,
+        "out": "17a49e49-dcf5-3ed7-b087-7ea3318689e4\n"
+      },
+      "iw_dev": {
+        "rc": 0,
+        "out": "phy#0\n\tUnnamed/non-netdev interface\n\t\twdev 0x2\n\t\taddr da:3a:dd:71:ce:0e\n\t\ttype P2P-device\n\t\ttxpower 31.00 dBm\n\tInterface wlan0\n\t\tifindex 4\n\t\twdev 0x1\n\t\taddr d8:3a:dd:71:ce:0e\n\t\tssid UET-Wifi-Office-Free 5Ghz\n\t\ttype managed\n\t\tchannel 40 (5200 MHz), width: 80 MHz, center1: 5210 MHz\n\t\ttxpower 31.00 dBm\n"
+      },
+      "iw_phy": {
+        "rc": 0,
+        "out": "Wiphy phy0\n\twiphy index: 0\n\tmax # scan SSIDs: 10\n\tmax scan IEs length: 2048 bytes\n\tmax # sched scan SSIDs: 16\n\tmax # match sets: 16\n\tRetry short limit: 7\n\tRetry long limit: 4\n\tCoverage class: 0 (up to 0m)\n\tDevice supports roaming.\n\tSupported Ciphers:\n\t\t* WEP40 (00-0f-ac:1)\n\t\t* WEP104 (00-0f-ac:5)\n\t\t* TKIP (00-0f-ac:2)\n\t\t* CCMP-128 (00-0f-ac:4)\n\t\t* CMAC (00-0f-ac:6)\n\tAvailable Antennas: TX 0 RX 0\n\tSupported interface modes:\n\t\t * IBSS\n\t\t * managed\n\t\t * AP\n\t\t * P2P-client\n\t\t * P2P-GO\n\t\t * P2P-device\n\tBand 1:\n\t\tCapabilities: 0x1022\n\t\t\tHT20/HT40\n\t\t\tStatic SM Power Save\n\t\t\tRX HT20 SGI\n\t\t\tNo RX STBC\n\t\t\tMax AMSDU length: 3839 bytes\n\t\t\tDSSS/CCK HT40\n\t\tMaximum RX AMPDU length 65535 bytes (exponent: 0x003)\n\t\tMinimum RX AMPDU time spacing: 16 usec (0x07)\n\t\tHT TX/RX MCS rate indexes supported: 0-7\n\t\tBitrates (non-HT):\n\t\t\t* 1.0 Mbps\n\t\t\t* 2.0 Mbps (short preamble supported)\n\t\t\t* 5.5 Mbps (short preamble supported)\n\t\t\t* 11.0 Mbps (short preamble supported)\n\t\t\t* 6.0 Mbps\n\t\t\t* 9.0 Mbps\n\t\t\t* 12.0 Mbps\n\t\t\t* 18.0 Mbps\n\t\t\t* 24.0 Mbps\n\t\t\t* 36.0 Mbps\n\t\t\t* 48.0 Mbps\n\t\t\t* 54.0 Mbps\n\t\tFrequencies:\n\t\t\t* 2412.0 MHz [1] (20.0 dBm)\n\t\t\t* 2417.0 MHz [2] (20.0 dBm)\n\t\t\t* 2422.0 MHz [3] (20.0 dBm)\n\t\t\t* 2427.0 MHz [4] (20.0 dBm)\n\t\t\t* 2432.0 MHz [5] (20.0 dBm)\n\t\t\t* 2437.0 MHz [6] (20.0 dBm)\n\t\t\t* 2442.0 MHz [7] (20.0 dBm)\n\t\t\t* 2447.0 MHz [8] (20.0 dBm)\n\t\t\t* 2452.0 MHz [9] (20.0 dBm)\n\t\t\t* 2457.0 MHz [10] (20.0 dBm)\n\t\t\t* 2462.0 MHz [11] (20.0 dBm)\n\t\t\t* 2467.0 MHz [12] (20.0 dBm)\n\t\t\t* 2472.0 MHz [13] (20.0 dBm)\n\t\t\t* 2484.0 MHz [14] (disabled)\n\tBand 2:\n\t\tCapabilities: 0x1062\n\t\t\tHT20/HT40\n\t\t\tStatic SM Power Save\n\t\t\tRX HT20 SGI\n\t\t\tRX HT40 SGI\n\t\t\tNo RX STBC\n\t\t\tMax AMSDU length: 3839 bytes\n\t\t\tDSSS/CCK HT40\n\t\tMaximum RX AMPDU length 65535 bytes (exponent: 0x003)\n\t\tMinimum RX AMPDU time spacing: 16 usec (0x07)\n\t\tHT TX/RX MCS rate indexes supported: 0-7\n\t\tVHT Capabilities (0x00001020):\n\t\t\tMax MPDU length: 3895\n\t\t\tSupported Channel Width: neither 160 nor 80+80\n\t\t\tshort GI (80 MHz)\n\t\t\tSU Beamformee\n\t\tVHT RX MCS set:\n\t\t\t1 streams: MCS 0-9\n\t\t\t2 streams: not supported\n\t\t\t3 streams: not supported\n\t\t\t4 streams: not supported\n\t\t\t5 streams: not supported\n\t\t\t6 streams: not supported\n\t\t\t7 streams: not supported\n\t\t\t8 streams: not supported\n\t\tVHT RX highest supported: 0 Mbps\n\t\tVHT TX MCS set:\n\t\t\t1 streams: MCS 0-9\n\t\t\t2 streams: not supported\n\t\t\t3 streams: not supported\n\t\t\t4 streams: not supported\n\t\t\t5 streams: not supported\n\t\t\t6 streams: not supported\n\t\t\t7 streams: not supported\n\t\t\t8 streams: not supported\n\t\tVHT TX highest supported: 0 Mbps\n\t\tVHT extended NSS: not supported\n\t\tBitrates (non-HT):\n\t\t\t* 6.0 Mbps\n\t\t\t* 9.0 Mbps\n\t\t\t* 12.0 Mbps\n\t\t\t* 18.0 Mbps\n\t\t\t* 24.0 Mbps\n\t\t\t* 36.0 Mbps\n\t\t\t* 48.0 Mbps\n\t\t\t* 54.0 Mbps\n\t\tFrequencies:\n\t\t\t* 5170.0 MHz [34] (20.0 dBm)\n\t\t\t* 5180.0 MHz [36] (20.0 dBm)\n\t\t\t* 5190.0 MHz [38] (20.0 dBm)\n\t\t\t* 5200.0 MHz [40] (20.0 dBm)\n\t\t\t* 5210.0 MHz [42] (20.0 dBm)\n\t\t\t* 5220.0 MHz [44] (20.0 dBm)\n\t\t\t* 5230.0 MHz [46] (20.0 dBm)\n\t\t\t* 5240.0 MHz [48] (20.0 dBm)\n\t\t\t* 5260.0 MHz [52] (20.0 dBm) (radar detection)\n\t\t\t* 5280.0 MHz [56] (20.0 dBm) (radar detection)\n\t\t\t* 5300.0 MHz [60] (20.0 dBm) (radar detection)\n\t\t\t* 5320.0 MHz [64] (20.0 dBm) (radar detection)\n\t\t\t* 5500.0 MHz [100] (20.0 dBm) (radar detection)\n\t\t\t* 5520.0 MHz [104] (20.0 dBm) (radar detection)\n\t\t\t* 5540.0 MHz [108] (20.0 dBm) (radar detection)\n\t\t\t* 5560.0 MHz [112] (20.0 dBm) (radar detection)\n\t\t\t* 5580.0 MHz [116] (20.0 dBm) (radar detection)\n\t\t\t* 5600.0 MHz [120] (20.0 dBm) (radar detection)\n\t\t\t* 5620.0 MHz [124] (20.0 dBm) (radar detection)\n\t\t\t* 5640.0 MHz [128] (20.0 dBm) (radar detection)\n\t\t\t* 5660.0 MHz [132] (20.0 dBm) (radar detection)\n\t\t\t* 5680.0 MHz [136] (20.0 dBm) (radar detection)\n\t\t\t* 5700.0 MHz [140] (20.0 dBm) (radar detection)\n\t\t\t* 5720.0 MHz [144] (20.0 dBm) (radar detection)\n\t\t\t* 5745.0 MHz [149] (20.0 dBm)\n\t\t\t* 5765.0 MHz [153] (20.0 dBm)\n\t\t\t* 5785.0 MHz [157] (20.0 dBm)\n\t\t\t* 5805.0 MHz [161] (20.0 dBm)\n\t\t\t* 5825.0 MHz [165] (20.0 dBm)\n\tSupported commands:\n\t\t * new_interface\n\t\t * set_interface\n\t\t * new_key\n\t\t * start_ap\n\t\t * join_ibss\n\t\t * set_pmksa\n\t\t * del_pmksa\n\t\t * flush_pmksa\n\t\t * remain_on_channel\n\t\t * frame\n\t\t * set_wiphy_netns\n\t\t * set_channel\n\t\t * start_sched_scan\n\t\t * start_p2p_device\n\t\t * connect\n\t\t * disconnect\n\t\t * crit_protocol_start\n\t\t * crit_protocol_stop\n\t\t * update_connect_params\n\tsoftware interface modes (can always be added):\n\tvalid interface combinations:\n\t\t * #{ managed } <= 2, #{ P2P-device } <= 1, #{ P2P-client, P2P-GO } <= 1,\n\t\t   total <= 3, #channels <= 2\n\t\t * #{ managed } <= 1, #{ AP } <= 1, #{ P2P-client } <= 1, #{ P2P-device } <= 1,\n\t\t   total <= 4, #channels <= 1\n\tDevice supports scan flush.\n\tDevice supports randomizing MAC-addr in sched scans.\n\tmax # scan plans: 1\n\tmax scan plan interval: 508\n\tmax scan plan iterations: 0\n\tSupported TX frame types:\n\t\t * managed: 0x00 0x10 0x20 0x30 0x40 0x50 0x60 0x70 0x80 0x90 0xa0 0xb0 0xc0 0xd0 0xe0 0xf0\n\t\t * AP: 0x00 0x10 0x20 0x30 0x40 0x50 0x60 0x70 0x80 0x90 0xa0 0xb0 0xc0 0xd0 0xe0 0xf0\n\t\t * P2P-client: 0x00 0x10 0x20 0x30 0x40 0x50 0x60 0x70 0x80 0x90 0xa0 0xb0 0xc0 0xd0 0xe0 0xf0\n\t\t * P2P-GO: 0x00 0x10 0x20 0x30 0x40 0x50 0x60 0x70 0x80 0x90 0xa0 0xb0 0xc0 0xd0 0xe0 0xf0\n\t\t * P2P-device: 0x00 0x10 0x20 0x30 0x40 0x50 0x60 0x70 0x80 0x90 0xa0 0xb0 0xc0 0xd0 0xe0 0xf0\n\tSupported RX frame types:\n\t\t * managed: 0x40 0xb0 0xd0\n\t\t * AP: 0x00 0x20 0x40 0xa0 0xb0 0xc0 0xd0\n\t\t * P2P-client: 0x40 0xd0\n\t\t * P2P-GO: 0x00 0x20 0x40 0xa0 0xb0 0xc0 0xd0\n\t\t * P2P-device: 0x40 0xd0\n\tSupported extended features:\n\t\t* [ CQM_RSSI_LIST ]: multiple CQM_RSSI_THOLD records\n\t\t* [ 4WAY_HANDSHAKE_STA_PSK ]: 4-way handshake with PSK in station mode\n\t\t* [ 4WAY_HANDSHAKE_STA_1X ]: 4-way handshake with 802.1X in station mode\n\t\t* [ DFS_OFFLOAD ]: DFS offload\n\t\t* [ SAE_OFFLOAD ]: SAE offload support\n\t\t* [ 4WAY_HANDSHAKE_AP_PSK ]: AP mode PSK offload support\n\t\t* [ SAE_OFFLOAD_AP ]: AP mode SAE authentication offload support\n"
+      },
+      "iw_reg": {
+        "rc": 0,
+        "out": "global\ncountry VN: DFS-FCC\n\t(2400 - 2483 @ 40), (N/A, 23), (N/A)\n\t(5150 - 5250 @ 80), (N/A, 23), (N/A), NO-OUTDOOR, AUTO-BW\n\t(5250 - 5350 @ 80), (N/A, 20), (0 ms), DFS, AUTO-BW\n\t(5470 - 5725 @ 160), (N/A, 26), (0 ms), DFS, AUTO-BW\n\t(5725 - 5850 @ 80), (N/A, 30), (N/A), AUTO-BW\n\t(5925 - 6425 @ 320), (N/A, 23), (N/A), NO-OUTDOOR, AUTO-BW\n\t(57000 - 66000 @ 2160), (N/A, 40), (N/A), NO-OUTDOOR\n\nphy#0\ncountry 99: DFS-UNSET\n\t(2402 - 2482 @ 40), (6, 20), (N/A)\n\t(2474 - 2494 @ 20), (6, 20), (N/A)\n\t(5140 - 5360 @ 160), (6, 20), (N/A)\n\t(5460 - 5860 @ 160), (6, 20), (N/A)\n\n"
+      },
+      "wlan_driver": {
+        "rc": 0,
+        "out": "/sys/bus/sdio/drivers/brcmfmac\n"
+      },
+      "disk": {
+        "rc": 0,
+        "out": "Filesystem     1024-blocks    Used Available Capacity Mounted on\n/dev/mmcblk0p2    30090628 7876456  20969576      28% /\n"
+      },
+      "memory": {
+        "rc": 0,
+        "out": "               total        used        free      shared  buff/cache   available\nMem:            3784         926        2171          12         865        2857\nSwap:              0           0           0\n"
+      },
+      "cpu": {
+        "rc": 0,
+        "out": "processor\t: 0\nBogoMIPS\t: 108.00\nFeatures\t: fp asimd evtstrm crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd08\nCPU revision\t: 3\n\nprocessor\t: 1\nBogoMIPS\t: 108.00\nFeatures\t: fp asimd evtstrm crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd08\nCPU revision\t: 3\n\nprocessor\t: 2\nBogoMIPS\t: 108.00\nFeatures\t: fp asimd evtstrm crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd08\nCPU revision\t: 3\n\nprocessor\t: 3\nBogoMIPS\t: 108.00\nFeatures\t: fp asimd evtstrm crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd08\nCPU revision\t: 3\n\nRevision\t: c03115\nSerial\t\t: 100000001e29ae6f\nModel\t\t: Raspberry Pi 4 Model B Rev 1.5\n"
+      },
+      "wpa_sockets": {
+        "rc": 0,
+        "out": "total 0\ndrwxr-x---  2 root netdev   80 Oct 12 14:38 .\ndrwxr-xr-x 36 root root   1040 Nov 18 12:14 ..\nsrwxrwx---  1 root netdev    0 Oct 12 14:38 p2p-dev-wlan0\nsrwxrwx---  1 root netdev    0 Oct 12 14:38 wlan0\n"
+      }
+    },
+    "ros": {
+      "env": {
+        "rc": 1,
+        "out": "jazzy\nrmw_fastrtps_cpp\n32\n/etc/turtlebot4/cyclonedds_rpi.xml\n/etc/turtlebot4/fastdds_rpi.xml\n"
+      },
+      "topics": {
+        "rc": 0,
+        "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/rosout [rcl_interfaces/msg/Log]\n"
+      },
+      "actions": {
+        "rc": 0,
+        "out": ""
+      }
+    }
+  }
+}

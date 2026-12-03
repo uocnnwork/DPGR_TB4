@@ -1,0 +1,33 @@
+{
+  "run_id": "wfd-s1-r3-20261128b",
+  "scenario": 1,
+  "passed": true,
+  "checks": {
+    "destinations": true,
+    "go_relay": true,
+    "two_confirmed_turns": true,
+    "distinct_frames": true,
+    "no_spin_failure": true,
+    "spin_between_frames": true
+  },
+  "frames": [
+    {
+      "job_id": "2dda4febcabca8308893d863",
+      "destination": "R1",
+      "sha256": "4eb25b0f5201285b6be4ad6de3bb31e9abd622eb627d77111430e9cb4637ab1e",
+      "bytes": 11897
+    },
+    {
+      "job_id": "f92c23a7281be8daafacb881",
+      "destination": "R1",
+      "sha256": "a542d16dbb1c3ee527384a33d8282f8e1b2f0ca969cecf755130bd564504f4db",
+      "bytes": 11898
+    },
+    {
+      "job_id": "b2d37d34500cc0a88906c420",
+      "destination": "R1",
+      "sha256": "61b5a3867118b268122d31e6281f0d92935a6fcd2729765d87ce7d6ca2b5b63e",
+      "bytes": 10258
+    }
+  ]
+}

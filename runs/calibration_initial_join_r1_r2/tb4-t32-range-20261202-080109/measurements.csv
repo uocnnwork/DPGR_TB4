@@ -1,0 +1,3 @@
+run_id,robot,role,status,restore_verified,attempt_to_join_request_s,attempt_to_udp_stable_s,go_create_to_group_s,go_create_to_ip_s,go_create_to_udp_stable_s,group_to_ip_s,ip_to_udp_stable_s,join_request_to_group_s,join_request_to_ip_s,join_request_to_udp_stable_s
+tb4-t32-range-20261202-080109,R1,GO,passed,True,,,0.206,0.341,29.1,,,,,
+tb4-t32-range-20261202-080109,R2,Client,passed,True,0.24,28.341,,,,0.406,1.189,26.505,26.911,28.101

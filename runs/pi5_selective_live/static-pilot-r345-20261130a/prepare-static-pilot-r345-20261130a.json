@@ -1,0 +1,24 @@
+{
+  "run_id": "static-pilot-r345-20261130a",
+  "mode": "pi5_selective_live",
+  "code_sha256": "222e73f753339924736f99ff1a0c3de59ca646821ef45259fd999da44423873c",
+  "runtime_sha256": {
+    "R3": "b5e17cfcadccd1a74824e43ebc48de3b108fc52b7f277314b29da5f1478dc1b3",
+    "R4": "b5e17cfcadccd1a74824e43ebc48de3b108fc52b7f277314b29da5f1478dc1b3",
+    "R5": "b5e17cfcadccd1a74824e43ebc48de3b108fc52b7f277314b29da5f1478dc1b3"
+  },
+  "robots": {
+    "R3": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.173's  \r\n{\"robot_id\": \"R3\", \"code_sha256\": \"222e73f753339924736f99ff1a0c3de59ca646821ef45259fd999da44423873c\", \"runtime_sha256\": \"b5e17cfcadccd1a74824e43ebc48de3b108fc52b7f277314b29da5f1478dc1b3\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/static-pilot-r345-20261130a-R3.json\"}\r\n"
+    },
+    "R4": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.174's  \r\n{\"robot_id\": \"R4\", \"code_sha256\": \"222e73f753339924736f99ff1a0c3de59ca646821ef45259fd999da44423873c\", \"runtime_sha256\": \"b5e17cfcadccd1a74824e43ebc48de3b108fc52b7f277314b29da5f1478dc1b3\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/static-pilot-r345-20261130a-R4.json\"}\r\n"
+    },
+    "R5": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot_id\": \"R5\", \"code_sha256\": \"222e73f753339924736f99ff1a0c3de59ca646821ef45259fd999da44423873c\", \"runtime_sha256\": \"b5e17cfcadccd1a74824e43ebc48de3b108fc52b7f277314b29da5f1478dc1b3\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/static-pilot-r345-20261130a-R5.json\"}\r\n"
+    }
+  }
+}

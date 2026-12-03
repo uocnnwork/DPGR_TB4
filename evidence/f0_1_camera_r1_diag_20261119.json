@@ -1,0 +1,30 @@
+{
+  "ip": "10.11.57.171",
+  "probe": {
+    "serial": "1000000034433c48",
+    "clock": {
+      "rc": 0,
+      "out": "2026-11-19T08:38:58Z\n"
+    },
+    "camera_log": {
+      "rc": 0,
+      "out": ""
+    },
+    "node_info": {
+      "rc": 1,
+      "out": "Unable to find node '/robot1/oakd'\n"
+    },
+    "service_type": {
+      "rc": 0,
+      "out": "std_srvs/srv/Trigger\n"
+    },
+    "camera_info": {
+      "rc": 0,
+      "out": "Type: sensor_msgs/msg/Image\n\nPublisher count: 0\n\nSubscription count: 1\n\nNode name: _NODE_NAME_UNKNOWN_\nNode namespace: _NODE_NAMESPACE_UNKNOWN_\nTopic type: sensor_msgs/msg/Image\nTopic type hash: RIHS01_d31d41a9a4c4bc8eae9be757b0beed306564f7526c88ea6a4588fb9582527d47\nEndpoint type: SUBSCRIPTION\nGID: 01.0f.e9.7b.79.05.d6.72.00.00.00.00.00.00.18.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): UNKNOWN\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\n"
+    },
+    "process": {
+      "rc": 0,
+      "out": "ubuntu      1332    1326  0 09:13 ?        00:00:36 /opt/ros/jazzy/bin/fast-discovery-server -i 1 -p 11811\nubuntu      1562    1355  8 09:14 ?        00:31:48 /opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=oakd_container -r __ns:=/robot1\n"
+    }
+  }
+}

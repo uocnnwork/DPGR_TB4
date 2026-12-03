@@ -1,0 +1,39 @@
+{
+  "run_id": "pi-f1-20261116c",
+  "complete": true,
+  "robots": {
+    "P1": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "manifest.json": "0635f101ae48897f99056f55ef3a822901290c501f3fe48404a6f5b1c170b3a1",
+        "events.jsonl": "d71f2097f5a37459b098431286a2ae2aeb0046aeb8dd3a1232090fc6f24ad761",
+        "metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reason": ""
+    },
+    "P2": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "manifest.json": "90aec1dfbe787fbe024c686085173c813417b519948b198718a369fd7a924a74",
+        "events.jsonl": "c4a4d2937dd82e316bed18709ce3d8fd1356f4e25b861fd1bbb52d03cbfa1102",
+        "metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reason": ""
+    },
+    "P3": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "manifest.json": "71651a5ef4fb3e1350b80b3d0ff26221e9e821e24dee9aaa0475078fbdd5a5cd",
+        "events.jsonl": "c8a07eff4b60042959f0447c8fd27a2150bd985884c3dd081b101abc48058d2f",
+        "metrics.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reason": ""
+    }
+  },
+  "version_consistent": true,
+  "source_sha256": "37c266a9844ebf7d79baf50e19aa3effdd23aa5354dece0cf0c31f8f274a135f",
+  "config_sha256": "5b92923c877107e4ad0bb9e6b3a824bcadb3a48cdd3f9321ac20084e02e02c97"
+}

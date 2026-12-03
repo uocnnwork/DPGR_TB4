@@ -1,0 +1,38 @@
+{
+  "run_id": "main-sd-r4r5-final-20261202d",
+  "go_a": "R4",
+  "go_b": "R5",
+  "sd_directions": [
+    {
+      "source": "R4",
+      "target": "R5",
+      "scheduled": 6,
+      "peer_request_received": 6,
+      "response_received_and_matched": 3,
+      "matched_via_mirror": 0,
+      "timeout": 2,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.4,
+      "loss_denominator_completed_attempts": 5,
+      "rtt_ms_median": 14726.127173998975,
+      "rtt_ms_max": 15838.812033001886
+    },
+    {
+      "source": "R5",
+      "target": "R4",
+      "scheduled": 6,
+      "peer_request_received": 5,
+      "response_received_and_matched": 2,
+      "matched_via_mirror": 0,
+      "timeout": 3,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.6,
+      "loss_denominator_completed_attempts": 5,
+      "rtt_ms_median": 15696.47095899927,
+      "rtt_ms_max": 16817.907623000792
+    }
+  ],
+  "client": null,
+  "f2_1_evidence_complete": true,
+  "issues": []
+}

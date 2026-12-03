@@ -1,0 +1,12 @@
+{
+  "robot_id": "R5",
+  "files": {
+    "dpgr_tb4/agent.py": "02c2a44049dec9333f43652da4bd3ddd1bbef76bb1ef1566005981544eceebd1",
+    "dpgr_tb4/telemetry.py": "a9b238a933bb35ad8bb7c08817547cb39cde25937221441d73b7b87d5a30ac29"
+  },
+  "build": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.175's  \r\n{\"rc\": 0, \"tail\": \"Starting >>> dpgr_tb4\\nFinished <<< dpgr_tb4 [6.03s]\\n\\nSummary: 1 package finished [7.27s]\\n[0.619s] ERROR:colcon.colcon_core.package_identification:Exception in package identification extension 'ros' in '/home/ubuntu/DPGR_TB4/src/DPGR_TB4': No module named 'catkin_pkg.package'\\nTraceback (most recent call last):\\n  File \\\"/usr/lib/python3/dist-packages/colcon_core/package_identification/__init__.py\\\", line 144, in _identify\\n    retval = extension.identify(_reused_descriptor_instance)\\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/usr/lib/python3/dist-packages/colcon_ros/package_identification/ros.py\\\", line 55, in identify\\n    pkg, build_type = get_package_with_build_type(str(desc.path))\\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/usr/lib/python3/dist-packages/colcon_ros/package_identification/ros.py\\\", line 166, in get_package_with_build_type\\n    pkg = _get_package(path)\\n          ^^^^^^^^^^^^^^^^^^\\n  File \\\"/usr/lib/python3/dist-packages/colcon_ros/package_identification/ros.py\\\", line 174, in _get_package\\n    from catkin_pkg.package import has_ros_schema_reference\\nModuleNotFoundError: No module named 'catkin_pkg.package'\\n\\n\"}\r\n"
+  },
+  "passed": true
+}

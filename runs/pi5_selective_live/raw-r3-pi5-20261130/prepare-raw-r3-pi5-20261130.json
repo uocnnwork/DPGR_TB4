@@ -1,0 +1,14 @@
+{
+  "run_id": "raw-r3-pi5-20261130",
+  "mode": "pi5_selective_live",
+  "code_sha256": "6688d280074a19195732c68e83be0aec08c4458a080b956bf8831f3646462e29",
+  "runtime_sha256": {
+    "R3": "2747bb24cbb7000bc9228e0d611510fce9198dfb17d0eca5cf7d7d061d8d55b7"
+  },
+  "robots": {
+    "R3": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.173's  \r\n{\"robot_id\": \"R3\", \"code_sha256\": \"6688d280074a19195732c68e83be0aec08c4458a080b956bf8831f3646462e29\", \"runtime_sha256\": \"2747bb24cbb7000bc9228e0d611510fce9198dfb17d0eca5cf7d7d061d8d55b7\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/raw-r3-pi5-20261130-R3.json\"}\r\n"
+    }
+  }
+}

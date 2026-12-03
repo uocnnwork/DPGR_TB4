@@ -1,0 +1,36 @@
+{
+  "run_id": "f21-bidirectional-20261121a",
+  "go_a": "R1",
+  "go_b": "R5",
+  "sd_directions": [
+    {
+      "source": "R1",
+      "target": "R5",
+      "scheduled": 5,
+      "peer_request_received": 4,
+      "response_received_and_matched": 2,
+      "timeout": 2,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.5,
+      "loss_denominator_completed_attempts": 4,
+      "rtt_ms_median": 14160.318115500104,
+      "rtt_ms_max": 16745.068760999857
+    },
+    {
+      "source": "R5",
+      "target": "R1",
+      "scheduled": 5,
+      "peer_request_received": 4,
+      "response_received_and_matched": 2,
+      "timeout": 2,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.5,
+      "loss_denominator_completed_attempts": 4,
+      "rtt_ms_median": 8613.538525999957,
+      "rtt_ms_max": 12523.800983000001
+    }
+  ],
+  "client": null,
+  "f2_1_evidence_complete": true,
+  "issues": []
+}

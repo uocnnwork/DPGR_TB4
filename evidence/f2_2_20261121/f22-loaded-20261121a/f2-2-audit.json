@@ -1,0 +1,68 @@
+{
+  "run_id": "f22-loaded-20261121a",
+  "go_a": "R2",
+  "go_b": "R1",
+  "sd_directions": [
+    {
+      "source": "R2",
+      "target": "R1",
+      "scheduled": 5,
+      "peer_request_received": 5,
+      "response_received_and_matched": 2,
+      "timeout": 2,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.5,
+      "loss_denominator_completed_attempts": 4,
+      "rtt_ms_median": 24848.44278500168,
+      "rtt_ms_max": 39342.52985200146
+    },
+    {
+      "source": "R1",
+      "target": "R2",
+      "scheduled": 6,
+      "peer_request_received": 5,
+      "response_received_and_matched": 4,
+      "timeout": 1,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.2,
+      "loss_denominator_completed_attempts": 5,
+      "rtt_ms_median": 12262.237692501003,
+      "rtt_ms_max": 15537.786010998389
+    }
+  ],
+  "client": "R5",
+  "f2_1_evidence_complete": true,
+  "issues": [],
+  "load": {
+    "status_rx": 57,
+    "image_ack": 33,
+    "image_rx_verified_at_go": 33,
+    "image_sd_overlap_intervals": 3,
+    "image_goodput_kbps_median": 1387.5708986366465,
+    "wfd_socket_events": 180,
+    "wfd_socket_provenance_ok": true
+  },
+  "f2_2_evidence_complete": true,
+  "measurements": {
+    "released": 34,
+    "acked": 33,
+    "ack_bytes": 176029,
+    "release_to_ack_s_median": 1.44083203,
+    "status_rx_at_go_a": 57,
+    "sd_request_scheduled": {
+      "R2": 5,
+      "R1": 6
+    },
+    "group_interfaces": {
+      "R2": [
+        "p2p-wlan0-0"
+      ],
+      "R1": [
+        "p2p-wlan0-0"
+      ],
+      "R5": [
+        "p2p-wlan0-0"
+      ]
+    }
+  }
+}

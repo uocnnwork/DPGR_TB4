@@ -1,0 +1,29 @@
+schema_version: 1
+frame_id: map
+map_yaml: maps/map_r1.yaml
+polygon_m:
+- - -3.5
+  - -1.0
+- - 0.25
+  - 0.0
+- - -5.25
+  - 12.0
+- - -9.0
+  - 10.5
+forbidden_polygons_m: []
+robot_radius_m: 0.175
+safety_margin_m: 0.15
+max_linear_speed_mps: 0.05
+waypoint_min_step_m: 0.3
+waypoint_max_step_m: 0.35
+waypoint_timeout_s: 55
+rest_interval_s: 60
+pose_max_age_s: 2
+pose_max_covariance_xy_m2: 0.5
+initial_pose:
+  R1: null
+  R2: null
+  R3: null
+  R4: null
+  R5: null
+requires_operator_estop: true

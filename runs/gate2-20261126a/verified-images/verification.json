@@ -1,0 +1,9 @@
+{
+  "run_id": "gate2-short-20261126a",
+  "robot_id": "R2",
+  "job_id": "7a8511349ce6b8a6377b3d42",
+  "size_bytes": 10213,
+  "sha256": "0ef654f8e1deb22b3d26f111a3a4ceba4b4a3bec79031e3dfc7b7f39644bddd8",
+  "matches_receiver_log": true,
+  "local_path": "/home/nguyenngocuoc/turtlebot4_ws/src/DPGR_TB4/runs/gate2-20261126a/verified-images/7a8511349ce6b8a6377b3d42.jpg"
+}

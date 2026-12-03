@@ -1,0 +1,7 @@
+{
+  "ip": "10.11.57.172",
+  "probe": {
+    "rc": 0,
+    "out": "Starting >>> dpgr_tb4\nFinished <<< dpgr_tb4 [10.2s]\n\nSummary: 1 package finished [10.7s]\n  1 package had stderr output: dpgr_tb4\n--- stderr: dpgr_tb4\n/usr/lib/python3/dist-packages/setuptools/command/develop.py:40: EasyInstallDeprecationWarning: easy_install command is deprecated.\n!!\n\n        ********************************************************************************\n        Please avoid running ``setup.py`` and ``easy_install``.\n        Instead, use pypa/build, pypa/installer or other\n        standards-based tools.\n\n        See https://github.com/pypa/setuptools/issues/917 for details.\n        ********************************************************************************\n\n!!\n  easy_install.initialize_options(self)\n/usr/lib/python3/dist-packages/setuptools/command/easy_install.py:363: UserWarning: Unbuilt egg for pytest-repeat [unknown version] (/usr/lib/python3/dist-packages)\n  self.local_index = Environment(self.shadow_path + sys.path)\n---\n"
+  }
+}

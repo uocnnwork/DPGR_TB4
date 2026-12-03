@@ -1,0 +1,25 @@
+schema_version: 1
+frame_id: map
+map_yaml: maps/map_r1.yaml # canonical map for the current experiment; resolve from project root
+polygon_m: # operator-selected mobility boundary, ordered counterclockwise in map frame
+  - [-3.5, -1.0]
+  - [0.25, 0.0]
+  - [-5.25, 12.0]
+  - [-9.0, 10.5]
+forbidden_polygons_m: [] # occupied/unknown map cells are rejected independently
+robot_radius_m: 0.175 # circular Nav2 footprint used in the verified short-goal profiles
+safety_margin_m: 0.15 # additional boundary/map-cell clearance; conservative provisional value
+max_linear_speed_mps: 0.1 # full experiment; load matching per-robot Nav2 profile before movement
+waypoint_min_step_m: 0.3 # avoid goals already within Nav2's arrival tolerance
+waypoint_max_step_m: 1.0 # local moves leave time for multiple decisions in one run
+waypoint_timeout_s: 300 # provisional for full random-waypoint runs; R2 0.35 m goal took 9.48 s
+rest_interval_s: 5 # provisional pause between waypoints
+pose_max_age_s: 2 # conservative freshness gate for motion; test on stationary AMCL
+pose_max_covariance_xy_m2: 0.5 # provisional sum of x/y variances; validate on real poses
+initial_pose:
+  R1: null # must be measured again at the start of the next run
+  R2: null
+  R3: null
+  R4: null
+  R5: null
+requires_operator_estop: true

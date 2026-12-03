@@ -1,0 +1,37 @@
+{
+  "run_id": "f1-job-20261119a",
+  "complete": true,
+  "collection_verified": true,
+  "robots": {
+    "R1": {
+      "valid": true,
+      "rows": 19,
+      "max_sequence": 19,
+      "issues": []
+    },
+    "R2": {
+      "valid": true,
+      "rows": 20,
+      "max_sequence": 20,
+      "issues": []
+    },
+    "R3": {
+      "valid": true,
+      "rows": 18,
+      "max_sequence": 18,
+      "issues": []
+    },
+    "R4": {
+      "valid": true,
+      "rows": 18,
+      "max_sequence": 18,
+      "issues": []
+    },
+    "R5": {
+      "valid": true,
+      "rows": 15,
+      "max_sequence": 15,
+      "issues": []
+    }
+  }
+}

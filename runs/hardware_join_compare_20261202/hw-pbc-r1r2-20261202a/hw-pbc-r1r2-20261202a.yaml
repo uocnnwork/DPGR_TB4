@@ -1,0 +1,65 @@
+schema_version: 1
+log_root: ~/DPGR_TB4/logs
+spool_root: ~/DPGR_TB4/spool
+run_duration_s: 90
+heartbeat_period_s: 5
+job:
+  enabled: false
+  mean_interval_s: 45
+  deadline_s: 180
+  jpeg_quality: 80
+  max_frame_age_s: 0.5
+  max_image_bytes: 5000000
+transport:
+  enabled: true
+  tcp_port: 42371
+  bind_interface: auto
+  bind_address: auto
+  max_payload_bytes: 5000000
+  socket_timeout_s: 15
+live:
+  enabled: false
+  raw_transport: false
+  native_jpeg: false
+  token_file: ~/DPGR_TB4/state/pi5-live-token
+  port: 42372
+  pi5_wfd_ip: 10.77.1.100
+  pi5_port: 8088
+  fps: 2
+  width: 480
+  jpeg_quality: 65
+radio:
+  enabled: true
+  auto_form_initial_group: true
+  mode: private
+  control_directory: /run/wpa_supplicant
+  p2p_device: p2p-dev-wlan0
+  frequency_mhz: 5200
+  link_min_rssi_dbm: null
+  link_rssi_period_s: 2
+  link_retry_cooldown_s: 45
+  discovery_mode: channel_hint
+  invitation_rejoin_enabled: false
+  cross_run_profile_enabled: false
+  cross_run_no_pbc: false
+  sd_max_payload_bytes: 768
+  sd_timeout_s: 35
+  sd_find_period_s: 15
+  sd_short_hello_ack: false
+  sd_mirror_response: false
+  go_sd_holdoff_s: 160
+features:
+  mobility: false
+  move: false
+  role_change: false
+  relay: false
+relay:
+  radio_range_m: 6
+  safety_margin_m: 0.5
+  min_time_budget_s: 45
+  position_max_age_s: 5
+  trial_force_case4: false
+safety:
+  restore_audit_path: ~/DPGR_TB4/state/f2-1-restore-audit.json
+  motion_verified: false
+trial: {}

@@ -1,0 +1,27 @@
+{
+  "ip": "10.11.57.175",
+  "probe": {
+    "serial": "100000009477a2e3",
+    "rid": 5,
+    "env": {
+      "rc": 0,
+      "out": "\nTrue\nrmw_cyclonedds_cpp\n0\n"
+    },
+    "topics_super": {
+      "rc": 0,
+      "out": "mi/buttons [turtlebot4_msgs/msg/UserButton]\n/robot5/hmi/display [turtlebot4_msgs/msg/UserDisplay]\n/robot5/hmi/display/message [std_msgs/msg/String]\n/robot5/hmi/led [turtlebot4_msgs/msg/UserLed]\n/robot5/imu [sensor_msgs/msg/Imu]\n/robot5/interface_buttons [irobot_create_msgs/msg/InterfaceButtons]\n/robot5/ip [std_msgs/msg/String]\n/robot5/joint_states [sensor_msgs/msg/JointState]\n/robot5/joy [sensor_msgs/msg/Joy]\n/robot5/joy/set_feedback [sensor_msgs/msg/JoyFeedbackArray]\n/robot5/mouse [irobot_create_msgs/msg/Mouse]\n/robot5/oakd/imu/data [sensor_msgs/msg/Imu]\n/robot5/oakd/rgb/preview/camera_info [sensor_msgs/msg/CameraInfo]\n/robot5/oakd/rgb/preview/image_raw [sensor_msgs/msg/Image]\n/robot5/oakd/rgb/preview/image_raw/compressed [sensor_msgs/msg/CompressedImage]\n/robot5/oakd/rgb/preview/image_raw/compressedDepth [sensor_msgs/msg/CompressedImage]\n/robot5/oakd/rgb/preview/image_raw/theora [theora_image_transport/msg/Packet]\n/robot5/oakd/rgb/preview/image_raw/zstd [sensor_msgs/msg/CompressedImage]\n/robot5/odom [nav_msgs/msg/Odometry]\n/robot5/robot_description [std_msgs/msg/String]\n/robot5/scan [sensor_msgs/msg/LaserScan]\n/robot5/tf [tf2_msgs/msg/TFMessage]\n/robot5/tf_static [tf2_msgs/msg/TFMessage]\n/robot5/wheel_status [irobot_create_msgs/msg/WheelStatus]\n/rosout [rcl_interfaces/msg/Log]\n"
+    },
+    "odom": {
+      "rc": 0,
+      "out": "0.0\n---\n"
+    },
+    "battery": {
+      "rc": 0,
+      "out": "0.9399999976158142\n---\n"
+    },
+    "scan": {
+      "rc": 0,
+      "out": "stamp:\n  sec: 1794985880\n  nanosec: 357414195\nframe_id: rplidar_link\n---\n"
+    }
+  }
+}

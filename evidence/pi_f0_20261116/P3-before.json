@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "robot_id": "P3",
+  "observed_hostname": "raspberrypi",
+  "configured_hostname": "raspberrypi",
+  "hostname_mismatch": false,
+  "utc_unix_s": 1794815907.090854,
+  "monotonic_s": 237567.608373509,
+  "kernel": "6.8.0-1068-raspi",
+  "commands": {
+    "os_release": {
+      "available": true,
+      "returncode": 0,
+      "output": "PRETTY_NAME=\"Ubuntu 24.04.4 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.4 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo"
+    },
+    "ros_distro": {
+      "value": null
+    },
+    "ros_version": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "radio_driver": {
+      "available": true,
+      "returncode": 0,
+      "output": "/sys/bus/sdio/drivers/brcmfmac"
+    },
+    "radio_interface": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "active_connection_uuid": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "iw_interfaces": {
+      "available": true,
+      "returncode": 0,
+      "output": "phy#0\n\tUnnamed/non-netdev interface\n\t\twdev 0xad\n\t\taddr 2e:cf:67:2d:70:1e\n\t\ttype P2P-device\n\t\ttxpower 31.00 dBm\n\tInterface wlan0\n\t\tifindex 3\n\t\twdev 0x1\n\t\taddr 2c:cf:67:2d:70:1e\n\t\tssid UET-Wifi-Office-Free 5Ghz\n\t\ttype managed\n\t\tchannel 132 (5660 MHz), width: 80 MHz, center1: 5690 MHz\n\t\ttxpower 31.00 dBm"
+    },
+    "camera_topics": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "camera_qos": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "nav2_actions": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "tf_topics": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "pose_sample": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "battery_topic": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "battery_sample": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "disk": {
+      "available": true,
+      "returncode": 0,
+      "output": "Filesystem     1024-blocks     Used Available Capacity Mounted on\n/dev/mmcblk0p2    30092480 25064264   3756948      87% /"
+    },
+    "memory": {
+      "available": true,
+      "returncode": 0,
+      "output": "total        used        free      shared  buff/cache   available\nMem:            3983         361        2437           3        1276        3622\nSwap:              0           0           0"
+    },
+    "cpu_model": {
+      "available": true,
+      "returncode": 0,
+      "output": "Raspberry Pi 5 Model B Rev 1.0\u0000"
+    }
+  },
+  "ready_for_radio_trial": false
+}

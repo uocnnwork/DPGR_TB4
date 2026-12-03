@@ -1,0 +1,5 @@
+run_id,method,frequency_mhz,loaded_profile_go,loaded_profile_client,pbc_arms,invite_status,request_to_invite_result_s,request_to_group_s,request_to_first_status_tx_s,go_received_status,go_group_removed_early,success,logs_hash_verified,restore_verified
+hw-invite-r1r2-20261202a,INVITATION,5200,True,True,0,0,3.934,12.101,13.885,True,False,True,True,True
+hw-invite-r1r2-20261202b,INVITATION,5200,True,True,0,0,3.925,,,False,True,False,True,True
+hw-pbc-r1r2-20261202a,PBC,5200,False,False,2,,,25.879,28.972,True,False,True,True,True
+hw-pbc-r1r2-20261202b,PBC,5200,False,False,2,,,25.894,28.859,True,False,True,True,True

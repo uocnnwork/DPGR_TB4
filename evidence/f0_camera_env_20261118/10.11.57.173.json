@@ -1,0 +1,68 @@
+{
+  "ip": "10.11.57.173",
+  "probe": {
+    "utc_s": 1794981002.1955929,
+    "hostname": "turtlebot4",
+    "serial": "100000001e29ae6f",
+    "ros": {
+      "env": {
+        "rc": 0,
+        "out": "jazzy\nrmw_fastrtps_cpp\n32\n"
+      },
+      "topics": {
+        "rc": 0,
+        "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/rosout [rcl_interfaces/msg/Log]\n"
+      },
+      "actions": {
+        "rc": 0,
+        "out": ""
+      },
+      "nodes": {
+        "rc": 0,
+        "out": "/launch_ros_1472\n/robot3/_do_not_use/_internal/composite_hazard\n/robot3/_do_not_use/_internal/kinematics_engine\n/robot3/_do_not_use/_internal/mobility\n/robot3/_do_not_use/_internal/stasis\n/robot3/_do_not_use/mobility_monitor\n/robot3/_do_not_use/motion_control\n/robot3/_do_not_use/robot_state\n/robot3/_do_not_use/static_transform\n/robot3/_do_not_use/system_health\n/robot3/_do_not_use/ui_mgr\n/robot3/analyzers\n/robot3/create3_repub\n/robot3/joint_state_publisher\n/robot3/joy_linux_node\n/robot3/oakd\n/robot3/oakd_container\n/robot3/robot_state_publisher\n/robot3/rplidar_composition\n/robot3/teleop_twist_joy_node\n/robot3/turtlebot4_base_node\n/robot3/turtlebot4_diagnostics\n/robot3/turtlebot4_node\n"
+      },
+      "services": {
+        "rc": 0,
+        "out": ""
+      },
+      "processes": {
+        "rc": 0,
+        "out": "   1472 /usr/bin/python3 /opt/ros/jazzy/bin/ros2 launch /tmp/turtlebot4.launch.py\n   1510 /opt/ros/jazzy/lib/create3_republisher/create3_republisher --ros-args -r __ns:=/robot3 --params-file /opt/ros/jazzy/share/turtlebot4_bringup/config/republisher.yaml --params-file /tmp/launch_params_5j5f2huv -r cmd_vel:=cmd_vel_unstamped -r cmd_vel_stamped:=cmd_vel\n   1514 /opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args -r __node:=robot_state_publisher -r __ns:=/robot3 --params-file /tmp/launch_params_cwqcg4ge --params-file /tmp/launch_params_c_zm1if9 -r /tf:=tf -r /tf_static:=tf_static\n   1680 /opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=oakd_container -r __ns:=/robot3\n"
+      },
+      "units": {
+        "rc": 0,
+        "out": "turtlebot4.service          loaded active running \"bringup turtlebot4\"\nwebserver.service           loaded active running Create 3 Webserver forwarding service\n"
+      },
+      "usb": {
+        "rc": 0,
+        "out": "Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub\nBus 001 Device 002: ID 2109:3431 VIA Labs, Inc. Hub\nBus 001 Device 004: ID 0424:2134 Microchip Technology, Inc. (formerly SMSC) Hub\nBus 001 Device 005: ID 10c4:ea60 Silicon Labs CP210x UART Bridge\nBus 001 Device 006: ID 03e7:2485 Intel Movidius MyriadX\nBus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub\nBus 002 Device 002: ID 0424:5534 Microchip Technology, Inc. (formerly SMSC) Hub\n"
+      },
+      "video_devices": {
+        "rc": 0,
+        "out": "crw-rw-r-- 1 root root  189,   0 Oct 12 14:38 /dev/bus/usb/001/001\ncrw-rw-r-- 1 root root  189,   1 Nov 18 12:02 /dev/bus/usb/001/002\ncrw-rw-r-- 1 root root  189,   3 Nov 18 12:02 /dev/bus/usb/001/004\ncrw-rw-r-- 1 root root  189,   4 Oct 12 14:38 /dev/bus/usb/001/005\ncrw-rw-rw- 1 root root  189,   5 Nov 18 11:31 /dev/bus/usb/001/006\ncrw-rw-r-- 1 root root  189, 128 Nov 18 12:02 /dev/bus/usb/002/001\ncrw-rw-r-- 1 root root  189, 129 Nov 18 12:02 /dev/bus/usb/002/002\ncrw-rw---- 1 root video  81,   1 Oct 12 14:38 /dev/video10\ncrw-rw---- 1 root video  81,   6 Oct 12 14:38 /dev/video11\ncrw-rw---- 1 root video  81,   7 Oct 12 14:38 /dev/video12\ncrw-rw---- 1 root video  81,   0 Oct 12 14:38 /dev/video13\ncrw-rw---- 1 root video  81,   3 Oct 12 14:38 /dev/video14\ncrw-rw---- 1 root video  81,   4 Oct 12 14:38 /dev/video15\ncrw-rw---- 1 root video  81,   5 Oct 12 14:38 /dev/video16\ncrw-rw---- 1 root video  81,  10 Oct 12 14:38 /dev/video18\ncrw-rw---- 1 root video  81,   2 Oct 12 14:38 /dev/video19\ncrw-rw---- 1 root video  81,   8 Oct 12 14:38 /dev/video20\ncrw-rw---- 1 root video  81,   9 Oct 12 14:38 /dev/video21\ncrw-rw---- 1 root video  81,  11 Oct 12 14:38 /dev/video22\ncrw-rw---- 1 root video  81,  12 Oct 12 14:38 /dev/video23\ncrw-rw---- 1 root video  81,  13 Oct 12 14:38 /dev/video31\n"
+      },
+      "bringup_log": {
+        "rc": 0,
+        "out": ""
+      },
+      "process_env": {
+        "rc": 0,
+        "out": "9777 bash -lc source /etc/turtlebot4/setup.bash >/dev/null 2>&1 || source /opt/ros/jazzy/setup.bash >/dev/null 2>&1; python3 - <<'PY'\ni {'ROS_DOMAIN_ID': None, 'RMW_IMPLEMENTATION': None, 'ROS_LOCALHOST_ONLY': None, 'ROS_AUTOMATIC_DISCOVERY_RANGE': None, 'CYCLONEDDS_URI': None, 'FASTRTPS_DEFAULT_PROFILES_FILE': None, 'FASTDDS_DEFAULT_PROFILES_FILE': None}\n"
+      },
+      "robot_namespace": "robot3",
+      "camera_direct_info": {
+        "rc": 1,
+        "out": "Unknown topic '/robot3/oakd/rgb/preview/image_raw'\n"
+      },
+      "camera_direct_frame": {
+        "rc": 1,
+        "out": "WARNING: topic [/robot3/oakd/rgb/preview/image_raw] does not appear to be published yet\nCould not determine the type for the passed topic\n"
+      },
+      "oakd_node_info": {
+        "rc": 0,
+        "out": "/robot3/oakd\n  Subscribers:\n    /parameter_events: rcl_interfaces/msg/ParameterEvent\n  Publishers:\n\n  Service Servers:\n\n  Service Clients:\n\n  Action Servers:\n\n  Action Clients:\n\n"
+      },
+      "camera_topic": null
+    }
+  }
+}

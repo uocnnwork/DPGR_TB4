@@ -1,0 +1,79 @@
+[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/t32_r2_20261128/2026-11-28-13-59-54-720310-turtlebot4-31284
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [map_server-1]: process started with pid [31287]
+[INFO] [amcl-2]: process started with pid [31288]
+[INFO] [lifecycle_manager-3]: process started with pid [31289]
+[lifecycle_manager-3] [INFO] [1795849195.669672344] [robot2.lifecycle_manager_localization]: Creating
+[amcl-2] [INFO] [1795849195.721844667] [robot2.amcl]: 
+[amcl-2] 	amcl lifecycle node launched. 
+[amcl-2] 	Waiting on external lifecycle transitions to activate
+[amcl-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-2] [INFO] [1795849195.732501318] [robot2.amcl]: Creating
+[lifecycle_manager-3] [INFO] [1795849195.739591332] [robot2.lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[map_server-1] [INFO] [1795849195.849318200] [robot2.map_server]: 
+[map_server-1] 	map_server lifecycle node launched. 
+[map_server-1] 	Waiting on external lifecycle transitions to activate
+[map_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-1] [INFO] [1795849195.849691898] [robot2.map_server]: Creating
+[lifecycle_manager-3] [INFO] [1795849197.746713041] [robot2.lifecycle_manager_localization]: Waiting for service map_server/get_state...
+[lifecycle_manager-3] [INFO] [1795849198.179072381] [robot2.lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-3] [INFO] [1795849198.179295008] [robot2.lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[map_server-1] [INFO] [1795849198.183316694] [robot2.map_server]: Configuring
+[map_server-1] [INFO] [map_io]: Loading yaml file: /home/ubuntu/DPGR_TB4/maps/map_r1.yaml
+[map_server-1] [DEBUG] [map_io]: resolution: 0.05
+[map_server-1] [DEBUG] [map_io]: origin[0]: -10.1
+[map_server-1] [DEBUG] [map_io]: origin[1]: -14.6
+[map_server-1] [DEBUG] [map_io]: origin[2]: 0
+[map_server-1] [DEBUG] [map_io]: free_thresh: 0.25
+[map_server-1] [DEBUG] [map_io]: occupied_thresh: 0.65
+[map_server-1] [DEBUG] [map_io]: mode: trinary
+[map_server-1] [DEBUG] [map_io]: negate: 0
+[map_server-1] [INFO] [map_io]: Loading image_file: /home/ubuntu/DPGR_TB4/maps/map_r1.pgm
+[map_server-1] [DEBUG] [map_io]: Read map /home/ubuntu/DPGR_TB4/maps/map_r1.pgm: 374 X 561 map @ 0.05 m/cell
+[lifecycle_manager-3] [INFO] [1795849198.345965263] [robot2.lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[amcl-2] [INFO] [1795849198.347350744] [robot2.amcl]: Configuring
+[amcl-2] [INFO] [1795849198.347618833] [robot2.amcl]: initTransforms
+[amcl-2] [INFO] [1795849198.446292742] [robot2.amcl]: initPubSub
+[amcl-2] [INFO] [1795849198.530795770] [robot2.amcl]: Subscribed to map topic.
+[lifecycle_manager-3] [INFO] [1795849198.564497568] [robot2.lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[map_server-1] [INFO] [1795849198.565513406] [robot2.map_server]: Activating
+[map_server-1] [INFO] [1795849198.568013427] [robot2.map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-2] [INFO] [1795849198.569979975] [robot2.amcl]: Received a 374 X 561 map @ 0.050 m/pix
+[lifecycle_manager-3] [INFO] [1795849198.699471591] [robot2.lifecycle_manager_localization]: Server map_server connected with bond.
+[lifecycle_manager-3] [INFO] [1795849198.699622922] [robot2.lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[amcl-2] [INFO] [1795849198.700862016] [robot2.amcl]: Activating
+[amcl-2] [INFO] [1795849198.701010125] [robot2.amcl]: Creating bond (amcl) to lifecycle manager.
+[amcl-2] [INFO] [1795849198.769559724] [robot2.amcl]: createLaserObject
+[lifecycle_manager-3] [INFO] [1795849198.823648261] [robot2.lifecycle_manager_localization]: Server amcl connected with bond.
+[lifecycle_manager-3] [INFO] [1795849198.823834333] [robot2.lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-3] [INFO] [1795849198.823879610] [robot2.lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[amcl-2] [INFO] [1795849203.602143958] [robot2.amcl]: initialPoseReceived
+[amcl-2] [INFO] [1795849203.602377214] [robot2.amcl]: Setting pose (0.000000): -3.200 4.000 2.014
+[amcl-2] [INFO] [1795849203.903507611] [robot2.amcl]: initialPoseReceived
+[amcl-2] [INFO] [1795849203.903788107] [robot2.amcl]: Setting pose (0.000000): -3.200 4.000 2.014
+[amcl-2] [INFO] [1795849241.610641907] [robot2.amcl]: Requesting no-motion update
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [lifecycle_manager-3]: sending signal 'SIGINT' to process[lifecycle_manager-3]
+[INFO] [amcl-2]: sending signal 'SIGINT' to process[amcl-2]
+[INFO] [map_server-1]: sending signal 'SIGINT' to process[map_server-1]
+[lifecycle_manager-3] [INFO] [1795849647.157620171] [rclcpp]: signal_handler(signum=2)
+[lifecycle_manager-3] [INFO] [1795849647.159615903] [robot2.lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[lifecycle_manager-3] [INFO] [1795849647.159791808] [robot2.lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m
+[amcl-2] [INFO] [1795849647.163558645] [rclcpp]: signal_handler(signum=2)
+[amcl-2] [INFO] [1795849647.167965881] [robot2.amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[amcl-2] [INFO] [1795849647.168302229] [robot2.amcl]: Deactivating
+[amcl-2] [INFO] [1795849647.168428430] [robot2.amcl]: Destroying bond (amcl) to lifecycle manager.
+[map_server-1] [INFO] [1795849647.169105329] [rclcpp]: signal_handler(signum=2)
+[map_server-1] [INFO] [1795849647.174698567] [robot2.map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[map_server-1] [INFO] [1795849647.175016359] [robot2.map_server]: Deactivating
+[map_server-1] [INFO] [1795849647.175097006] [robot2.map_server]: Destroying bond (map_server) to lifecycle manager.
+[amcl-2] [INFO] [1795849647.212804878] [robot2.amcl]: Cleaning up
+[map_server-1] [INFO] [1795849647.219119495] [robot2.map_server]: Cleaning up
+[map_server-1] [INFO] [1795849647.219447379] [robot2.map_server]: Destroying bond (map_server) to lifecycle manager.
+[map_server-1] [INFO] [1795849648.117548440] [robot2.map_server]: Destroying
+[lifecycle_manager-3] [INFO] [1795849648.348056133] [robot2.lifecycle_manager_localization]: Destroying lifecycle_manager_localization
+[amcl-2] [INFO] [1795849648.585140253] [robot2.amcl]: Destroying bond (amcl) to lifecycle manager.
+[INFO] [lifecycle_manager-3]: process has finished cleanly [pid 31289]
+[INFO] [map_server-1]: process has finished cleanly [pid 31287]
+[amcl-2] [INFO] [1795849649.309580954] [robot2.amcl]: Destroying
+[INFO] [amcl-2]: process has finished cleanly [pid 31288]

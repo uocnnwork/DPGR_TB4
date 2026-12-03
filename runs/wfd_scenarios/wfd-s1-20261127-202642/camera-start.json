@@ -1,0 +1,4 @@
+{
+  "rc": 124,
+  "out": "\rubuntu@10.11.57.175's  \r\nwaiting for service to become available...\r\nfailed to check service availability: rcl node's context is invalid, at ./src/rcl/node.c:404\r\n"
+}

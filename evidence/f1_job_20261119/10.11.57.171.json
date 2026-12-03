@@ -1,0 +1,32 @@
+{
+  "ip": "10.11.57.171",
+  "probe": {
+    "robot_id": "R1",
+    "run_id": "f1-job-20261119a",
+    "launch": {
+      "rc": 0,
+      "out": "[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/f1/2026-11-19-16-12-06-024947-turtlebot4-3846\n[INFO] [launch]: Default logging verbosity is set to INFO\n[INFO] [dpgr_agent-1]: process started with pid [3849]\n[dpgr_agent-1] Traceback (most recent call last):\n[dpgr_agent-1]   File \"/home/ubuntu/DPGR_TB4/install/dpgr_tb4/lib/dpgr_tb4/dpgr_agent\", line 33, in <module>\n[dpgr_agent-1]     sys.exit(load_entry_point('dpgr-tb4==0.1.0', 'console_scripts', 'dpgr_agent')())\n[dpgr_agent-1]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n[dpgr_agent-1]   File \"/home/ubuntu/DPGR_TB4/install/dpgr_tb4/lib/python3.12/site-packages/dpgr_tb4/agent.py\", line 623, in main\n[dpgr_agent-1]     rclpy.shutdown()\n[dpgr_agent-1]   File \"/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py\", line 134, in shutdown\n[dpgr_agent-1]     _shutdown(context=context)\n[dpgr_agent-1]   File \"/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/utilities.py\", line 82, in shutdown\n[dpgr_agent-1]     context.shutdown()\n[dpgr_agent-1]   File \"/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/context.py\", line 127, in shutdown\n[dpgr_agent-1]     raise RuntimeError('Context must be initialized before it can be shutdown')\n[dpgr_agent-1] RuntimeError: Context must be initialized before it can be shutdown\n[ERROR] [dpgr_agent-1]: process has died [pid 3849, exit code 1, cmd '/home/ubuntu/DPGR_TB4/install/dpgr_tb4/lib/dpgr_tb4/dpgr_agent --ros-args -r __node:=dpgr_agent --params-file /tmp/launch_params_nw7n4zi5'].\n"
+    },
+    "events": {
+      "AGENT_STARTED": 1,
+      "JOB_DEMAND_TRIGGER": 1,
+      "JOB_RELEASED": 1,
+      "JOB_DECISION": 1,
+      "RUN_DURATION_ELAPSED": 1,
+      "AGENT_STOPPED": 1,
+      "BATTERY": 7,
+      "HEARTBEAT": 6
+    },
+    "manifest_exists": true,
+    "jobs": [
+      {
+        "job_id": "6d9fccbdebd38fcfad1273c6",
+        "destination": "R2",
+        "capture_utc_ns": 1795079532521341904,
+        "release_utc_ns": 1795079532642881826,
+        "bytes": 7658,
+        "hash_ok": true
+      }
+    ]
+  }
+}

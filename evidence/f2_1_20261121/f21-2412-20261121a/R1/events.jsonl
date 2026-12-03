@@ -1,0 +1,27 @@
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":1,"utc_ns":1795257403643155298,"monotonic_ns":11666382574024,"event":"AGENT_STARTED","mode":"F1_INFRASTRUCTURE","initial_role":"GO"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":2,"utc_ns":1795257404007291281,"monotonic_ns":11666746709527,"event":"WFD_PRIVATE_RESTORE_ARMED","after_s":200.0,"unit":"dpgr-wfd-29400edc40"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":3,"utc_ns":1795257404498040897,"monotonic_ns":11667237458735,"event":"WFD_PRIVATE_SUPPLICANT_READY","pid":18566,"frequency_mhz":2412}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":4,"utc_ns":1795257404498361782,"monotonic_ns":11667237778768,"event":"WFD_PRIVATE_CONTROL_SELECTED","directory":"/run/dpgr-3b8a390958"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":5,"utc_ns":1795257404505209573,"monotonic_ns":11667244627411,"event":"RADIO_CONTROL_READY","p2p_device":"p2p-dev-wlan0","membership":"unverified_until_group_event"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":6,"utc_ns":1795257404559211950,"monotonic_ns":11667298630418,"event":"WFD_GROUP_CREATE_REQUESTED","frequency_mhz":2412,"group_observed":false}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":7,"utc_ns":1795257404764645524,"monotonic_ns":11667504063344,"event":"GROUP_MONITOR_READY","interface":"p2p-wlan0-0"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":8,"utc_ns":1795257404786497587,"monotonic_ns":11667525915481,"event":"WFD_WPS_PBC_ARMED","interface":"p2p-wlan0-0"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":9,"utc_ns":1795257404805243519,"monotonic_ns":11667544660912,"event":"WFD_IP_READY","role":"GO","interface":"p2p-wlan0-0","address":"10.77.1.1"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":10,"utc_ns":1795257404806384469,"monotonic_ns":11667545802029,"event":"WFD_GROUP_STARTED","role":"GO","group_interface":"p2p-wlan0-0","go_mac":"da:3a:dd:71:cf:d6","frequency_mhz":2412}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":11,"utc_ns":1795257405061755911,"monotonic_ns":11667801174286,"event":"GROUP_OBSERVED","role":"GO","group_id":"3a13f35b0bc0df7b89d9","go_id":"R1","interface":"p2p-wlan0-0","ip_transport":false}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":13,"utc_ns":1795257409817699185,"monotonic_ns":11672557116912,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":17,"utc_ns":1795257426086495771,"monotonic_ns":11688825914424,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":21,"utc_ns":1795257442350481765,"monotonic_ns":11705089900769,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":25,"utc_ns":1795257458100785944,"monotonic_ns":11720840204745,"event":"SD_FIND_REPLY_TIMEOUT"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":26,"utc_ns":1795257458107314924,"monotonic_ns":11720846732799,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":30,"utc_ns":1795257473274755681,"monotonic_ns":11736014174667,"event":"SD_FIND_REPLY_TIMEOUT"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":31,"utc_ns":1795257473277503038,"monotonic_ns":11736016920839,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":35,"utc_ns":1795257488455648523,"monotonic_ns":11751195067731,"event":"SD_FIND_REPLY_TIMEOUT"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":36,"utc_ns":1795257488459235482,"monotonic_ns":11751198654319,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":40,"utc_ns":1795257503535137331,"monotonic_ns":11766274556447,"event":"SD_FIND_REPLY_TIMEOUT"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":41,"utc_ns":1795257503537624488,"monotonic_ns":11766277042363,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":45,"utc_ns":1795257515683948806,"monotonic_ns":11778423366533,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":49,"utc_ns":1795257532079507855,"monotonic_ns":11794818925786,"event":"SD_FIND_STARTED"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":53,"utc_ns":1795257544564392471,"monotonic_ns":11807303809753,"event":"RUN_DURATION_ELAPSED","configured_s":140}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":54,"utc_ns":1795257547647108569,"monotonic_ns":11810386527407,"event":"RADIO_STOP_CONTROL_ERROR","reason":"timed out"}
+{"schema_version":1,"run_id":"f21-2412-20261121a","robot_id":"R1","seq":55,"utc_ns":1795257562250271280,"monotonic_ns":11824989688692,"event":"AGENT_STOPPED"}

@@ -1,0 +1,14 @@
+{
+  "run_id": "f21-r1-to-r5-20261121a",
+  "runtime_sha256": "78cd4c2c6ed3d0a824b426575cf256e6fcbd94a9d49a439c3f96b793526f1b1b",
+  "robots": {
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/f21-r1-to-r5-20261121a.yaml\", \"runtime_sha256\": \"78cd4c2c6ed3d0a824b426575cf256e6fcbd94a9d49a439c3f96b793526f1b1b\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f21-r1-to-r5-20261121a-R1.json\"}\r\n"
+    },
+    "R5": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot_id\": \"R5\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/f21-r1-to-r5-20261121a.yaml\", \"runtime_sha256\": \"78cd4c2c6ed3d0a824b426575cf256e6fcbd94a9d49a439c3f96b793526f1b1b\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f21-r1-to-r5-20261121a-R5.json\"}\r\n"
+    }
+  }
+}

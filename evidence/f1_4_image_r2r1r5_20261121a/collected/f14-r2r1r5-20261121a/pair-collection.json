@@ -1,0 +1,17 @@
+{
+  "R2": {
+    "verified": false,
+    "reason": "log_access_failed",
+    "detail": "\rubuntu@10.11.57.172's  \r\nSUDO_chown: cannot access '/home/ubuntu/DPGR_TB4/logs/f14-r2r1r5-20261121a/R2': No such file or directory\r\n"
+  },
+  "R1": {
+    "verified": false,
+    "reason": "log_access_failed",
+    "detail": "\rubuntu@10.11.57.171's  \r\nSUDO_chown: cannot access '/home/ubuntu/DPGR_TB4/logs/f14-r2r1r5-20261121a/R1': No such file or directory\r\n"
+  },
+  "R5": {
+    "verified": false,
+    "reason": "log_access_failed",
+    "detail": "\rubuntu@10.11.57.175's  \r\nSUDO_chown: cannot access '/home/ubuntu/DPGR_TB4/logs/f14-r2r1r5-20261121a/R5': No such file or directory\r\n"
+  }
+}

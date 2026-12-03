@@ -1,0 +1,56 @@
+{
+  "run_id": "f41-static-20261122a",
+  "robots": {
+    "R1": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "1d6ffd53340fd8b2e01ef5ac2154c18985185ca0e93da97c2e70ea9c4bb2ebc0",
+        "manifest.json": "19c391a852d50ba7b3bc663aae62d06f588e35d90ffa3c88817e9b922d4d7e97",
+        "metrics.jsonl": "69d2298560c6bccf7c4f2420f6ca17c822da661c586fc0471c8f61a37a4966a2"
+      },
+      "reason": ""
+    },
+    "R2": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "444d9b4868ae1d602536ee0dbcac54b6e186ecd7963651e62de2863eec1221b6",
+        "manifest.json": "5796ca0e877d2e141a1e840769268ec224c4788b25d18cfd47ef956c8bc19c10",
+        "metrics.jsonl": "5268f5affc4b5a13ac764051d4519a31b38ad0f9032548f6708109513d45d866"
+      },
+      "reason": ""
+    },
+    "R3": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "2c9623f2c08d6dba0ca0f891adc6bb2ac430d32d3170c946ed3d3859d2d12917",
+        "manifest.json": "f12dcd2deae79f21844465c184cdd2bfb9b799c8e18cdcb1cbc920d009af6ea2",
+        "metrics.jsonl": "59ca072ec4f58f19c66f89e77013c179962ea6cd1dfb2ec2ed210726a73f1fb0"
+      },
+      "reason": ""
+    },
+    "R4": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "6b609fb5c9b350972509464dee4581c20844616be1fa2524eba4206c5f3a07c6",
+        "manifest.json": "df265cf68fa99566365264f9f3e037325bfb327d6f99b0d311c9af3d79d51ed2",
+        "metrics.jsonl": "1a495fd6d0b48ada358111b7c36470fcccaffb74444ae609359113bb96235c0d"
+      },
+      "reason": ""
+    },
+    "R5": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "58d1a6b9a52136f131317edccdd3b7ee8232607c1cc28340f57c2a43d83219c6",
+        "manifest.json": "341a12bee425343e08670e9404599904845912f432470433589c23c6c6a035e9",
+        "metrics.jsonl": "f4729fbb3cf7cd129f71f02edcc11ded188e6b4404ab5d1a45bcbcf1be05f7e0"
+      },
+      "reason": ""
+    }
+  },
+  "complete": true
+}

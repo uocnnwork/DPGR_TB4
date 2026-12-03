@@ -1,0 +1,4 @@
+{
+  "rc": 0,
+  "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/f2-go-pair-20261120d-R1.yaml\", \"robots\": \"/home/ubuntu/DPGR_TB4/config/f2-go-pair-20261120d-robots.yaml\", \"proof\": \"/home/ubuntu/DPGR_TB4/runs/pi_wfd_verify/tb4-pi-parity-20261119-114030/r1-go\", \"camera_jobs\": false, \"roles\": \"GO-GO\"}\r\n"
+}

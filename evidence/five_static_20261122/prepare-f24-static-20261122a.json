@@ -1,0 +1,34 @@
+{
+  "run_id": "f24-static-20261122a",
+  "mode": "move",
+  "code_sha256": "cf0e920ee11c103ba6ef5a9abeaf626c656623e3954d631b095aa036b2a6c309",
+  "runtime_sha256": {
+    "R1": "27c700487684b460183b262184e486fcc0e34362b7de49413e22ad19c04cebf5",
+    "R2": "27c700487684b460183b262184e486fcc0e34362b7de49413e22ad19c04cebf5",
+    "R3": "27c700487684b460183b262184e486fcc0e34362b7de49413e22ad19c04cebf5",
+    "R4": "27c700487684b460183b262184e486fcc0e34362b7de49413e22ad19c04cebf5",
+    "R5": "27c700487684b460183b262184e486fcc0e34362b7de49413e22ad19c04cebf5"
+  },
+  "robots": {
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"code_sha256\": \"cf0e920ee11c103ba6ef5a9abeaf626c656623e3954d631b095aa036b2a6c309\", \"runtime_sha256\": \"27c700487684b460183b262184e486fcc0e34362b7de49413e22ad19c04cebf5\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f24-static-20261122a-R1.json\"}\r\n"
+    },
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"code_sha256\": \"cf0e920ee11c103ba6ef5a9abeaf626c656623e3954d631b095aa036b2a6c309\", \"runtime_sha256\": \"27c700487684b460183b262184e486fcc0e34362b7de49413e22ad19c04cebf5\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f24-static-20261122a-R2.json\"}\r\n"
+    },
+    "R3": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.173's  \r\n{\"robot_id\": \"R3\", \"code_sha256\": \"cf0e920ee11c103ba6ef5a9abeaf626c656623e3954d631b095aa036b2a6c309\", \"runtime_sha256\": \"27c700487684b460183b262184e486fcc0e34362b7de49413e22ad19c04cebf5\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f24-static-20261122a-R3.json\"}\r\n"
+    },
+    "R4": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.174's  \r\n{\"robot_id\": \"R4\", \"code_sha256\": \"cf0e920ee11c103ba6ef5a9abeaf626c656623e3954d631b095aa036b2a6c309\", \"runtime_sha256\": \"27c700487684b460183b262184e486fcc0e34362b7de49413e22ad19c04cebf5\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f24-static-20261122a-R4.json\"}\r\n"
+    },
+    "R5": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot_id\": \"R5\", \"code_sha256\": \"cf0e920ee11c103ba6ef5a9abeaf626c656623e3954d631b095aa036b2a6c309\", \"runtime_sha256\": \"27c700487684b460183b262184e486fcc0e34362b7de49413e22ad19c04cebf5\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f24-static-20261122a-R5.json\"}\r\n"
+    }
+  }
+}

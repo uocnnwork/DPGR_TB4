@@ -1,0 +1,36 @@
+{
+  "run_id": "f21-r2r5-handlelease-20261121a",
+  "go_a": "R2",
+  "go_b": "R5",
+  "sd_directions": [
+    {
+      "source": "R2",
+      "target": "R5",
+      "scheduled": 4,
+      "peer_request_received": 4,
+      "response_received_and_matched": 1,
+      "timeout": 2,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.6666666666666666,
+      "loss_denominator_completed_attempts": 3,
+      "rtt_ms_median": 15579.403890998947,
+      "rtt_ms_max": 15579.403890998947
+    },
+    {
+      "source": "R5",
+      "target": "R2",
+      "scheduled": 7,
+      "peer_request_received": 6,
+      "response_received_and_matched": 6,
+      "timeout": 0,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.0,
+      "loss_denominator_completed_attempts": 6,
+      "rtt_ms_median": 17744.59994099925,
+      "rtt_ms_max": 22257.908181998573
+    }
+  ],
+  "client": null,
+  "f2_1_evidence_complete": true,
+  "issues": []
+}

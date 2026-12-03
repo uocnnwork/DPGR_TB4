@@ -1,0 +1,46 @@
+{
+  "run_id": "f32-contention-20261122c",
+  "passed": true,
+  "issues": [],
+  "candidates": [
+    {
+      "transaction_id": "2c85bace2504b560",
+      "contention_job_id": "ceac14de5d079152a49d5dd7",
+      "checks": {
+        "old_group_image_verified": true,
+        "transfer_active_at_slot_check": true,
+        "ack_before_quiescent_and_permit": true,
+        "lease_live_at_quiescent": true,
+        "client_detach_after_commit": true,
+        "target_app_verified_then_demand_acked": true,
+        "controlled_ack_delay_observed": true
+      },
+      "wait_drain_events": 3,
+      "drain_wait_s": 9.022827414,
+      "old_group_image_bytes": 15399
+    }
+  ],
+  "protocol_passed": true,
+  "protocol_summary": {
+    "sd": {
+      "accepted_requests": 14,
+      "paired_rx": 22,
+      "accepted_responses": 8,
+      "response_matched": 6
+    },
+    "images": {
+      "released": 4,
+      "ack_claimed": 2,
+      "ack_proven": 2,
+      "expired": 1,
+      "pending_or_censored": 1
+    },
+    "moves": {
+      "requests": 2,
+      "denied": 1,
+      "hold_without_detach": 1,
+      "detached": 1,
+      "move_image_proven": 1
+    }
+  }
+}

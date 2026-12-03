@@ -1,0 +1,4 @@
+{
+  "rc": 0,
+  "out": "\rubuntu@10.11.57.173's  \r\nwaiting for service to become available...\r\nrequester: making request: std_srvs.srv.Trigger_Request()\r\n\r\nresponse:\r\nstd_srvs.srv.Trigger_Response(success=True, message='')\r\n\r\n"
+}

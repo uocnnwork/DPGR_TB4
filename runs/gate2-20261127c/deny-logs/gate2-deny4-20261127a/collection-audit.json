@@ -1,0 +1,40 @@
+{
+  "run_id": "gate2-deny4-20261127a",
+  "robots": {
+    "R2": {
+      "verified": true,
+      "restored": true,
+      "hashes": {
+        "metrics.jsonl": "7f6f1e91dc3d2fb9b855715398ed5d397401857e32fc9681289456d8a8ca0589",
+        "events.jsonl": "89a117d3ffd9cbb1b540bad1f499944719f06d5c5b35944d00177bef9fa8f903",
+        "manifest.json": "845facf97863c8e1fbdb4100bfb17d0e0cd852bc74a96843c8e777d4c06f1a61"
+      }
+    },
+    "R1": {
+      "verified": true,
+      "restored": true,
+      "hashes": {
+        "metrics.jsonl": "1365c0bb6194345c6ab755a567ea0d891cc735c8f93fbc0a05b65557d4d44695",
+        "events.jsonl": "089f958b5aca839aec428328b02fc4d2895772296d3282d54dd520c4e7915177",
+        "manifest.json": "28257e98cb2705fd3825c6c81a8c5d681a9db8fe5debe25797b4e83dc9753fd5"
+      }
+    },
+    "R5": {
+      "verified": false,
+      "pull": {
+        "rc": 23,
+        "out": "\rubuntu@10.11.57.175's  \r\nrsync: [sender] change_dir \"/home/ubuntu/DPGR_TB4/logs/gate2-deny4-20261127a/R5\" failed: Permission denied (13)\r\nrsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1887) [Receiver=3.2.7]\r\nrsync: [Receiver] write error: Broken pipe (32)\r\n"
+      }
+    },
+    "R4": {
+      "verified": true,
+      "restored": true,
+      "hashes": {
+        "metrics.jsonl": "c51fd6351e1c20bf53a54525e9aba2291d9ecb7f837f79d3ef2855850bd6dd14",
+        "events.jsonl": "5ea54a1af09fd233835630269c32afcd5c5352ad8cf545ff842562fa52af2841",
+        "manifest.json": "8d5230321a4e1622888c11c3d61f0c9f2507bbddce78b2d2f95cc3ee117705dc"
+      }
+    }
+  },
+  "complete": false
+}

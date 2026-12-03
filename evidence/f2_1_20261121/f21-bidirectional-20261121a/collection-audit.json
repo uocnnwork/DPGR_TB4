@@ -1,0 +1,24 @@
+{
+  "run_id": "f21-bidirectional-20261121a",
+  "robots": {
+    "R1": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "f9a9f59c2f0a7f9a0ebae7a38cdf59f98f9be4e7bd0cf922b9cc872364733b5a",
+        "manifest.json": "8439647dc26da30ea0c96ab13ca1b833cbb88d58283035ac8c6e611b4d2e11d7",
+        "metrics.jsonl": "da7b0947a4467016cae520c9d0be7458c306d5a55f6f6c61965c07a7c2c31db5"
+      }
+    },
+    "R5": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "73f5075799d5c8e69dfc8f428ee27db70dd9d3645c54bb29ec0fd104915f5fa0",
+        "manifest.json": "c0d6eec5353615cefbf36c1e4040c78185a201e576b94fdc9753ce400f508c21",
+        "metrics.jsonl": "b4d9b4072d0f7cba622dda27d7d5b5c3947f53f2f3e7bba347e4b079f77ec4a8"
+      }
+    }
+  },
+  "complete": true
+}

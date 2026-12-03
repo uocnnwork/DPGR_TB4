@@ -1,0 +1,5 @@
+{
+  "ip": "10.11.57.171",
+  "exit": 0,
+  "output": " \r\nROS_SUPER_CLIENT=True\r\n32\r\nrmw_fastrtps_cpp\r\n;127.0.0.1:11811;\r\n/parameter_events [rcl_interfaces/msg/ParameterEvent]\r\n/rosout [rcl_interfaces/msg/Log]\r\nConnection to 10.11.57.171 closed.\r\r\n"
+}

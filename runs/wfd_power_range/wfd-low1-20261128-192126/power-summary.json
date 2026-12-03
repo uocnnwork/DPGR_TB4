@@ -1,0 +1,14 @@
+{
+  "run_id": "wfd-low1-20261128-192126",
+  "requested_power_dbm": 1,
+  "distance_m": null,
+  "robots": {
+    "R2": {
+      "events_missing": true
+    },
+    "R1": {
+      "events_missing": true
+    }
+  },
+  "link_sample": "\nubuntu@10.11.57.171's  \nlo               UNKNOWN        127.0.0.1/8 ::1/128 \neth0             DOWN           \nusb0             UP             192.168.186.3/24 fe80::80be:51ff:fe9e:c56c/64 \nwlan0            UP             10.11.57.171/20 fe80::da3a:ddff:fe71:cfd6/64 \ncommand failed: No such device (-19)\ncommand failed: No such device (-19)\nping: SO_BINDTODEVICE p2p-wlan0-0: No such device\n"
+}

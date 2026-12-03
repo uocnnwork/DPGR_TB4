@@ -1,0 +1,33 @@
+{
+  "run_id": "f12-wire-20261121a",
+  "robots": {
+    "R2": {
+      "verified": true,
+      "restored": true,
+      "hashes": {
+        "metrics.jsonl": "58b18feff5d85a00b1766bc657a46d152d41c5e6cecb416e4e2bcad5c4fb3578",
+        "events.jsonl": "5022d48e0531be6967c0bdb7f49dfea1c5d9e957b10751e4bccfa4571a04ee75",
+        "manifest.json": "79718d831751128e66b460c1b25f2b1be2997c80cf18b1fbeebdbfc09fb53ff8"
+      }
+    },
+    "R1": {
+      "verified": true,
+      "restored": true,
+      "hashes": {
+        "metrics.jsonl": "f8afd6d6246cd52260d9ecb4b3fa8de698a3c22dbdbb5f53309c0690b4a2b09a",
+        "events.jsonl": "724ea0fb4beaaea4cca8ae45b1b546d87694db1ddf0b9a42b4e9cbd9ce231241",
+        "manifest.json": "5e2e5a59981905ff9bb292abcbde1e35554225abf8691653375a91ee1bd1e380"
+      }
+    },
+    "R5": {
+      "verified": true,
+      "restored": true,
+      "hashes": {
+        "metrics.jsonl": "9d5e2d4b9c956aa521c839a24a2760447b6d1cb2c2a5bb85a3e6b9a5176a7cb5",
+        "events.jsonl": "263b12416acb4a0220874daa4580f2faab032032d02d8afedd3b7bf44e3eca8a",
+        "manifest.json": "50253e5cd4fe9f1e0cc9a7849818309c795a5a91ba46a4b8d9176d03c9c9acab"
+      }
+    }
+  },
+  "complete": true
+}

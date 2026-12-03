@@ -1,0 +1,18 @@
+{
+  "ip": "10.11.57.173",
+  "probe": {
+    "serial": "100000001e29ae6f",
+    "isolated": true,
+    "alive": true,
+    "configure": {
+      "rc": 1,
+      "out": "Node not found\n"
+    },
+    "node_info": {
+      "rc": 0,
+      "out": "/robot3/velocity_smoother\n  Subscribers:\n    /parameter_events: rcl_interfaces/msg/ParameterEvent\n  Publishers:\n\n  Service Servers:\n\n  Service Clients:\n\n  Action Servers:\n\n  Action Clients:\n\n"
+    },
+    "error": "isolated remaps not verified; no test input sent",
+    "log_tail": "[INFO] [1794999814.804971282] [robot3.velocity_smoother]: \n\tvelocity_smoother lifecycle node launched. \n\tWaiting on external lifecycle transitions to activate\n\tSee https://design.ros2.org/articles/node_lifecycle.html for more information.\n[INFO] [1794999820.980096602] [rclcpp]: signal_handler(signum=2)\n[INFO] [1794999820.981524235] [robot3.velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)\n[INFO] [1794999820.981762269] [robot3.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.\n[INFO] [1794999820.988672142] [robot3.velocity_smoother]: Destroying\n[INFO] [1794999851.941727212] [robot3.velocity_smoother]: \n\tvelocity_smoother lifecycle node launched. \n\tWaiting on external lifecycle transitions to activate\n\tSee https://design.ros2.org/articles/node_lifecycle.html for more information.\n[INFO] [1794999862.987758237] [rclcpp]: signal_handler(signum=2)\n[INFO] [1794999862.988209195] [robot3.velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)\n[INFO] [1794999862.988422156] [robot3.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.\n[INFO] [1794999862.992523076] [robot3.velocity_smoother]: Destroying\n"
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "runs": [
+    "tb4-t32-range-20261202-080109",
+    "tb4-t32-range-20261202-080527",
+    "tb4-t32-range-20261202-081804"
+  ],
+  "R1_GO_passed": 3,
+  "R2_Client_passed": 3,
+  "client_intervals_s": {
+    "join_request_to_group_s": {
+      "n": 3,
+      "mean": 26.253,
+      "median": 26.361,
+      "min": 25.893,
+      "max": 26.505
+    },
+    "join_request_to_ip_s": {
+      "n": 3,
+      "mean": 26.452,
+      "median": 26.458,
+      "min": 25.988,
+      "max": 26.911
+    },
+    "join_request_to_udp_stable_s": {
+      "n": 3,
+      "mean": 27.618,
+      "median": 27.614,
+      "min": 27.138,
+      "max": 28.101
+    },
+    "group_to_ip_s": {
+      "n": 3,
+      "mean": 0.2,
+      "median": 0.097,
+      "min": 0.096,
+      "max": 0.406
+    },
+    "ip_to_udp_stable_s": {
+      "n": 3,
+      "mean": 1.165,
+      "median": 1.157,
+      "min": 1.15,
+      "max": 1.189
+    },
+    "attempt_to_udp_stable_s": {
+      "n": 3,
+      "mean": 27.896,
+      "median": 27.907,
+      "min": 27.44,
+      "max": 28.341
+    }
+  },
+  "notes": "Three cold private-supplicant sessions, GO R1/Client R2, 5200 MHz, 24 dBm. Times are local monotonic host observations; not MAC-level airtime. Distance not measured."
+}

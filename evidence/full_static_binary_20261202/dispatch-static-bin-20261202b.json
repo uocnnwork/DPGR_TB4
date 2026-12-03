@@ -1,0 +1,77 @@
+{
+  "run_id": "static-bin-20261202b",
+  "robots": {
+    "R1": {
+      "restore_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.171's  \r\nSUDO_Running timer as unit: dpgr-f24-r1-restore-61202b.timer\r\nWill run service as unit: dpgr-f24-r1-restore-61202b.service\r\n"
+      },
+      "restore_active": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.171's  \r\nactive\r\n"
+      },
+      "worker_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.171's  \r\nSUDO_Running timer as unit: dpgr-f24-r1-worker-61202b.timer\r\nWill run service as unit: dpgr-f24-r1-worker-61202b.service\r\n"
+      }
+    },
+    "R2": {
+      "restore_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.172's  \r\nSUDO_Running timer as unit: dpgr-f24-r2-restore-61202b.timer\r\nWill run service as unit: dpgr-f24-r2-restore-61202b.service\r\n"
+      },
+      "restore_active": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.172's  \r\nactive\r\n"
+      },
+      "worker_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.172's  \r\nSUDO_Running timer as unit: dpgr-f24-r2-worker-61202b.timer\r\nWill run service as unit: dpgr-f24-r2-worker-61202b.service\r\n"
+      }
+    },
+    "R3": {
+      "restore_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.173's  \r\nSUDO_Running timer as unit: dpgr-f24-r3-restore-61202b.timer\r\nWill run service as unit: dpgr-f24-r3-restore-61202b.service\r\n"
+      },
+      "restore_active": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.173's  \r\nactive\r\n"
+      },
+      "worker_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.173's  \r\nSUDO_Running timer as unit: dpgr-f24-r3-worker-61202b.timer\r\nWill run service as unit: dpgr-f24-r3-worker-61202b.service\r\n"
+      }
+    },
+    "R4": {
+      "restore_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.174's  \r\nSUDO_Running timer as unit: dpgr-f24-r4-restore-61202b.timer\r\nWill run service as unit: dpgr-f24-r4-restore-61202b.service\r\n"
+      },
+      "restore_active": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.174's  \r\nactive\r\n"
+      },
+      "worker_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.174's  \r\nSUDO_Running timer as unit: dpgr-f24-r4-worker-61202b.timer\r\nWill run service as unit: dpgr-f24-r4-worker-61202b.service\r\n"
+      }
+    },
+    "R5": {
+      "restore_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.175's  \r\nSUDO_Running timer as unit: dpgr-f24-r5-restore-61202b.timer\r\nWill run service as unit: dpgr-f24-r5-restore-61202b.service\r\n"
+      },
+      "restore_active": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.175's  \r\nactive\r\n"
+      },
+      "worker_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.175's  \r\nSUDO_Running timer as unit: dpgr-f24-r5-worker-61202b.timer\r\nWill run service as unit: dpgr-f24-r5-worker-61202b.service\r\n"
+      }
+    }
+  },
+  "duration_s": 450,
+  "profile": "five_stationary_dpgr_move"
+}

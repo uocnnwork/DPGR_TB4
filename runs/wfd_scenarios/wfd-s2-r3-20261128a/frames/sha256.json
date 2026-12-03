@@ -1,0 +1,12 @@
+{
+  "R2": {
+    "received/f83de22115579fb80cde11b3.jpg": "e6fbd57618046c78998b73a57e9c8ae373e89a0a826a918ece6b4db589502d6e"
+  },
+  "R1": {
+    "received/ee46f0f0ebdd34e680d93ed3.jpg": "dbeb2012aa1a15f649180960ceec84e9edff282a3d814b0510a49b1e5e88d146"
+  },
+  "R3": {
+    "ee46f0f0ebdd34e680d93ed3.jpg": "dbeb2012aa1a15f649180960ceec84e9edff282a3d814b0510a49b1e5e88d146",
+    "f83de22115579fb80cde11b3.jpg": "e6fbd57618046c78998b73a57e9c8ae373e89a0a826a918ece6b4db589502d6e"
+  }
+}

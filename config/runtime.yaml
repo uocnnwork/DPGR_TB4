@@ -1,0 +1,65 @@
+schema_version: 1
+log_root: ~/DPGR_TB4/logs
+spool_root: ~/DPGR_TB4/spool
+run_duration_s: 900
+heartbeat_period_s: 5
+job:
+  enabled: false # enable after camera/topic and five-robot inventory pass
+  mean_interval_s: 45
+  deadline_s: 180
+  jpeg_quality: 80
+  max_frame_age_s: 0.5
+  max_image_bytes: 5000000
+transport:
+  enabled: false
+  tcp_port: 42371
+  bind_interface: auto # discovered from WFD GROUP_STARTED; never management interface
+  bind_address: auto # verified IPv4 assigned on that group interface
+  max_payload_bytes: 5000000
+  socket_timeout_s: 15
+live:
+  enabled: false # Pi5-selected in-group camera stream; no random job from selected source
+  raw_transport: false # opt-in R3/Pi5 pilot; BGR8 is sent uncompressed over WFD
+  native_jpeg: false # stationary camera pilot can forward OAK-D JPEG unchanged
+  token_file: ~/DPGR_TB4/state/pi5-live-token
+  port: 42372
+  pi5_wfd_ip: 10.77.1.100
+  pi5_port: 8088
+  fps: 2
+  width: 480
+  jpeg_quality: 65
+radio:
+  enabled: false
+  auto_form_initial_group: false # enable only after F0 watchdog/restore audit
+  mode: private # Pi-verified: exclusive supplicant, restore timer, WPS, static WFD IP
+  control_directory: /run/wpa_supplicant
+  p2p_device: null
+  frequency_mhz: 5200
+  tx_power_dbm: 1 # lowest power verified for initial WFD joining at about 5-6 m
+  link_min_rssi_dbm: null # disabled: at ~5 m RSSI was -76..-77, worse than a ~6 m sample
+  link_rssi_period_s: 2
+  link_retry_cooldown_s: 45
+  discovery_mode: channel_hint # P2P_FIND freq=5200; full/social did not discover at 2412
+  invitation_rejoin_enabled: true # only for a GO with a previously formed persistent profile; PBC remains fallback
+  cross_run_profile_enabled: true # reuse verified robot-to-GO profiles from state/profiles
+  cross_run_no_pbc: false # keep a PBC window for Pi5 observer or a new Client without a profile
+  sd_max_payload_bytes: 768
+  sd_timeout_s: 35
+  sd_find_period_s: 15
+  sd_short_hello_ack: false # experimental split-SD path did not repeat reliably at ~11 m
+  sd_mirror_response: false # retain full request/response and HOLD on unconfirmed MOVE
+  go_sd_holdoff_s: 60 # protect first client join; then permit GO-only SD
+features:
+  mobility: false
+  move: false
+  role_change: false
+  relay: false # enable only after custody, direct SD and destination audit smoke
+relay:
+  radio_range_m: 6 # geometry decision budget, not a physical RF radius
+  safety_margin_m: 0.5 # prediction permits at most 5.5 m minus pose uncertainty
+  min_time_budget_s: 45
+  position_max_age_s: 5
+  trial_force_case4: false # stationary protocol smoke only; forbidden in study run
+safety:
+  restore_audit_path: null # output of f0.py audit-restore for this robot
+  motion_verified: false # on-site arena/pose/E-stop audit, never inferred from a Pi

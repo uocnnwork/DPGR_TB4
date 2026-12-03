@@ -1,0 +1,29 @@
+{
+  "run_id": "onegroup-r1235-roam-20261130a",
+  "mode": "pi5_selective_live",
+  "code_sha256": "355fcd6fe1496c521aeb260fc01a3ede83bc2e18c7cd8d46c57ef6f32b8cc2c9",
+  "runtime_sha256": {
+    "R3": "c301f8d9296c52562a94dfda1b677c98cfaed97ca6fc30a5090aa13a340716c8",
+    "R5": "c301f8d9296c52562a94dfda1b677c98cfaed97ca6fc30a5090aa13a340716c8",
+    "R1": "c301f8d9296c52562a94dfda1b677c98cfaed97ca6fc30a5090aa13a340716c8",
+    "R2": "c301f8d9296c52562a94dfda1b677c98cfaed97ca6fc30a5090aa13a340716c8"
+  },
+  "robots": {
+    "R3": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.173's  \r\n{\"robot_id\": \"R3\", \"code_sha256\": \"355fcd6fe1496c521aeb260fc01a3ede83bc2e18c7cd8d46c57ef6f32b8cc2c9\", \"runtime_sha256\": \"c301f8d9296c52562a94dfda1b677c98cfaed97ca6fc30a5090aa13a340716c8\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/onegroup-r1235-roam-20261130a-R3.json\"}\r\n"
+    },
+    "R5": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot_id\": \"R5\", \"code_sha256\": \"355fcd6fe1496c521aeb260fc01a3ede83bc2e18c7cd8d46c57ef6f32b8cc2c9\", \"runtime_sha256\": \"c301f8d9296c52562a94dfda1b677c98cfaed97ca6fc30a5090aa13a340716c8\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/onegroup-r1235-roam-20261130a-R5.json\"}\r\n"
+    },
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"code_sha256\": \"355fcd6fe1496c521aeb260fc01a3ede83bc2e18c7cd8d46c57ef6f32b8cc2c9\", \"runtime_sha256\": \"c301f8d9296c52562a94dfda1b677c98cfaed97ca6fc30a5090aa13a340716c8\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/onegroup-r1235-roam-20261130a-R1.json\"}\r\n"
+    },
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"code_sha256\": \"355fcd6fe1496c521aeb260fc01a3ede83bc2e18c7cd8d46c57ef6f32b8cc2c9\", \"runtime_sha256\": \"c301f8d9296c52562a94dfda1b677c98cfaed97ca6fc30a5090aa13a340716c8\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/onegroup-r1235-roam-20261130a-R2.json\"}\r\n"
+    }
+  }
+}

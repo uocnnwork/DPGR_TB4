@@ -1,0 +1,19 @@
+{
+  "run_id": "live-pi5-20261129d",
+  "scope": "Pi-only WFD and wired live-view pilot; no ROS 2 or robot camera",
+  "topology": "uoc-03 GO -> WFD -> pi5-white Client -> Ethernet -> uoc02 -> Tailscale/SSH tunnel -> laptop browser",
+  "wfd_frequency_mhz": 5200,
+  "go_interface": "p2p-wlan0-0",
+  "client_interface": "p2p-wlan0-3",
+  "go_address": "10.77.1.1",
+  "client_address": "10.77.1.100",
+  "go_p2p_device_mac": "2e:cf:67:63:3c:6c",
+  "wfd_ping": {"sent": 2, "received": 2, "rtt_avg_ms": 7.23},
+  "traffic": {"type": "generated JPEG test frames", "requested_fps": 2, "duration_s": 75, "attempted_frames": 142, "delivered_frames": 142, "receiver_frames": 142, "receiver_bytes": 2538219},
+  "observations": [
+    "Live MJPEG view was visible in the browser during transmission.",
+    "The private GO supplicant must run in an independent systemd unit; launching it as a child of a short-lived systemd-run unit left no discoverable GO beacon.",
+    "After stopping the pilot, uoc-03 management Wi-Fi and Pi5 management Wi-Fi both recovered; no WFD group remained."
+  ],
+  "scope_note": "The fixes to pi3_private_go_live.py and pi5_wfd_gateway.py apply to Pi pilot helpers only; the TurtleBot WFD backend was not changed."
+}

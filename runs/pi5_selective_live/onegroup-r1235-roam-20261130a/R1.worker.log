@@ -1,0 +1,11 @@
+{"started_utc_ns": 1796042220126803388, "robot_id": "R1", "run_id": "onegroup-r1235-roam-20261130a"}
+{
+  "ready": true,
+  "issues": [],
+  "robot_id": "R1",
+  "run_id": "onegroup-r1235-roam-20261130a"
+}
+[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/f1_4_ros/2026-11-30-19-37-10-882166-turtlebot4-4057
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [dpgr_agent-1]: process started with pid [4151]
+[INFO] [dpgr_agent-1]: process has finished cleanly [pid 4151]

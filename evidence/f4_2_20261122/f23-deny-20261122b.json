@@ -1,0 +1,55 @@
+{
+  "run_id": "f23-deny-20261122b",
+  "robots": [
+    "R1",
+    "R2",
+    "R5"
+  ],
+  "passed": true,
+  "issues": [],
+  "sd": {
+    "accepted_requests": 7,
+    "paired_rx": 11,
+    "accepted_responses": 4,
+    "response_matched": 4
+  },
+  "images": {
+    "released": 1,
+    "pending_or_censored": 1
+  },
+  "moves": {
+    "requests": 2,
+    "denied": 2,
+    "hold_without_detach": 2
+  },
+  "error_categories": {
+    "camera": {},
+    "pose": {},
+    "nav2": {},
+    "sd": {
+      "SD_REQUEST_REPLY_TIMEOUT": 3,
+      "SD_TIMEOUT": 3
+    },
+    "join": {},
+    "app": {
+      "STATUS_SEND_FAILED": 4
+    },
+    "logging": {},
+    "policy": {
+      "MOVE_DENIED": 3,
+      "MOVE_HOLD": 4,
+      "JOB_DECISION": 3
+    }
+  },
+  "coverage": {
+    "sd": "observed",
+    "images": "observed",
+    "move": "observed",
+    "rollback": "not_exercised"
+  },
+  "limits": [
+    "STATUS has no message_id; exact STATUS TX/RX pairing is unavailable",
+    "Protocol checks require original logs from every participating robot",
+    "Cross-robot ordering relies on IDs and local sequence, not raw UTC"
+  ]
+}

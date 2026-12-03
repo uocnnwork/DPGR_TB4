@@ -1,0 +1,13 @@
+{
+  "run_id": "jpeg-r3-pi5-20261130",
+  "robots": [
+    "R3"
+  ],
+  "pi5_go": "R3",
+  "duration_s": 0,
+  "token_staged": true,
+  "restore_armed": true,
+  "stationary": true,
+  "pilot": true,
+  "manual_stop": true
+}

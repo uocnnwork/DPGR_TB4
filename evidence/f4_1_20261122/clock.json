@@ -1,0 +1,205 @@
+{
+  "method": "remote UTC sampled between local send/receive; offset uncertainty bounded by half SSH round trip",
+  "robots": {
+    "R1": {
+      "best": {
+        "local_send_ns": 1795344407597064354,
+        "local_receive_ns": 1795344408857964399,
+        "remote_utc_ns": 1795344408756852238,
+        "remote_mono_ns": 2183389902162,
+        "offset_ns": 529337862,
+        "uncertainty_ns": 630450022,
+        "ntp": "NTPSynchronized=yes"
+      },
+      "samples": [
+        {
+          "local_send_ns": 1795344403706171352,
+          "local_receive_ns": 1795344406294696202,
+          "remote_utc_ns": 1795344406192569229,
+          "remote_mono_ns": 2180825619301,
+          "offset_ns": 1192135452,
+          "uncertainty_ns": 1294262425,
+          "ntp": "NTPSynchronized=yes"
+        },
+        {
+          "local_send_ns": 1795344406294780168,
+          "local_receive_ns": 1795344407596970918,
+          "remote_utc_ns": 1795344407494813732,
+          "remote_mono_ns": 2182127863156,
+          "offset_ns": 548938189,
+          "uncertainty_ns": 651095375,
+          "ntp": "NTPSynchronized=yes"
+        },
+        {
+          "local_send_ns": 1795344407597064354,
+          "local_receive_ns": 1795344408857964399,
+          "remote_utc_ns": 1795344408756852238,
+          "remote_mono_ns": 2183389902162,
+          "offset_ns": 529337862,
+          "uncertainty_ns": 630450022,
+          "ntp": "NTPSynchronized=yes"
+        }
+      ]
+    },
+    "R2": {
+      "best": {
+        "local_send_ns": 1795344411651334324,
+        "local_receive_ns": 1795344412998688421,
+        "remote_utc_ns": 1795344412890699293,
+        "remote_mono_ns": 2085672275252,
+        "offset_ns": 565687921,
+        "uncertainty_ns": 673677048,
+        "ntp": "NTPSynchronized=yes"
+      },
+      "samples": [
+        {
+          "local_send_ns": 1795344408858338603,
+          "local_receive_ns": 1795344411651298148,
+          "remote_utc_ns": 1795344411543564556,
+          "remote_mono_ns": 2084325140645,
+          "offset_ns": 1288746181,
+          "uncertainty_ns": 1396479772,
+          "ntp": "NTPSynchronized=yes"
+        },
+        {
+          "local_send_ns": 1795344411651334324,
+          "local_receive_ns": 1795344412998688421,
+          "remote_utc_ns": 1795344412890699293,
+          "remote_mono_ns": 2085672275252,
+          "offset_ns": 565687921,
+          "uncertainty_ns": 673677048,
+          "ntp": "NTPSynchronized=yes"
+        },
+        {
+          "local_send_ns": 1795344412998718404,
+          "local_receive_ns": 1795344414358107725,
+          "remote_utc_ns": 1795344414249925303,
+          "remote_mono_ns": 2087031501930,
+          "offset_ns": 571512239,
+          "uncertainty_ns": 679694660,
+          "ntp": "NTPSynchronized=yes"
+        }
+      ]
+    },
+    "R3": {
+      "best": {
+        "local_send_ns": 1795344418518150959,
+        "local_receive_ns": 1795344419880240900,
+        "remote_utc_ns": 1795344419772816434,
+        "remote_mono_ns": 1987702618711,
+        "offset_ns": 573620505,
+        "uncertainty_ns": 681044970,
+        "ntp": "NTPSynchronized=yes"
+      },
+      "samples": [
+        {
+          "local_send_ns": 1795344414358280995,
+          "local_receive_ns": 1795344417101387226,
+          "remote_utc_ns": 1795344416996266247,
+          "remote_mono_ns": 1984926068376,
+          "offset_ns": 1266432137,
+          "uncertainty_ns": 1371553115,
+          "ntp": "NTPSynchronized=yes"
+        },
+        {
+          "local_send_ns": 1795344417101454636,
+          "local_receive_ns": 1795344418518059787,
+          "remote_utc_ns": 1795344418413711594,
+          "remote_mono_ns": 1986343513853,
+          "offset_ns": 603954383,
+          "uncertainty_ns": 708302575,
+          "ntp": "NTPSynchronized=yes"
+        },
+        {
+          "local_send_ns": 1795344418518150959,
+          "local_receive_ns": 1795344419880240900,
+          "remote_utc_ns": 1795344419772816434,
+          "remote_mono_ns": 1987702618711,
+          "offset_ns": 573620505,
+          "uncertainty_ns": 681044970,
+          "ntp": "NTPSynchronized=yes"
+        }
+      ]
+    },
+    "R4": {
+      "best": {
+        "local_send_ns": 1795344423789072145,
+        "local_receive_ns": 1795344425061974451,
+        "remote_utc_ns": 1753820071667667728,
+        "remote_mono_ns": 1892133966095,
+        "offset_ns": -41524352757855570,
+        "uncertainty_ns": 636451153,
+        "ntp": "NTPSynchronized=no"
+      },
+      "samples": [
+        {
+          "local_send_ns": 1795344419880487054,
+          "local_receive_ns": 1795344422457752581,
+          "remote_utc_ns": 1753820069064352572,
+          "remote_mono_ns": 1889530651772,
+          "offset_ns": -41524352104767245,
+          "uncertainty_ns": 1288632763,
+          "ntp": "NTPSynchronized=no"
+        },
+        {
+          "local_send_ns": 1795344422457795754,
+          "local_receive_ns": 1795344423789007105,
+          "remote_utc_ns": 1753820070380656889,
+          "remote_mono_ns": 1890846955738,
+          "offset_ns": -41524352742744540,
+          "uncertainty_ns": 665605675,
+          "ntp": "NTPSynchronized=no"
+        },
+        {
+          "local_send_ns": 1795344423789072145,
+          "local_receive_ns": 1795344425061974451,
+          "remote_utc_ns": 1753820071667667728,
+          "remote_mono_ns": 1892133966095,
+          "offset_ns": -41524352757855570,
+          "uncertainty_ns": 636451153,
+          "ntp": "NTPSynchronized=no"
+        }
+      ]
+    },
+    "R5": {
+      "best": {
+        "local_send_ns": 1795344428929738721,
+        "local_receive_ns": 1795344430206183296,
+        "remote_utc_ns": 1795344430104450199,
+        "remote_mono_ns": 1784167025373,
+        "offset_ns": 536489191,
+        "uncertainty_ns": 638222287,
+        "ntp": "NTPSynchronized=yes"
+      },
+      "samples": [
+        {
+          "local_send_ns": 1795344425062191730,
+          "local_receive_ns": 1795344427600368788,
+          "remote_utc_ns": 1795344427497592422,
+          "remote_mono_ns": 1781560167041,
+          "offset_ns": 1166312163,
+          "uncertainty_ns": 1269088529,
+          "ntp": "NTPSynchronized=yes"
+        },
+        {
+          "local_send_ns": 1795344427600410914,
+          "local_receive_ns": 1795344428929652285,
+          "remote_utc_ns": 1795344428829358079,
+          "remote_mono_ns": 1782891932550,
+          "offset_ns": 564326480,
+          "uncertainty_ns": 664620685,
+          "ntp": "NTPSynchronized=yes"
+        },
+        {
+          "local_send_ns": 1795344428929738721,
+          "local_receive_ns": 1795344430206183296,
+          "remote_utc_ns": 1795344430104450199,
+          "remote_mono_ns": 1784167025373,
+          "offset_ns": 536489191,
+          "uncertainty_ns": 638222287,
+          "ntp": "NTPSynchronized=yes"
+        }
+      ]
+    }
+  }
+}

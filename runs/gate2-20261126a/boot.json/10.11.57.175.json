@@ -1,0 +1,26 @@
+{
+  "ip": "10.11.57.175",
+  "probe": {
+    "serial": "100000009477a2e3",
+    "boot_id": {
+      "rc": 0,
+      "out": "83d05db0-4f1d-4a16-80ed-c60029359be2\n"
+    },
+    "uptime_s": {
+      "rc": 0,
+      "out": "30006.77\n"
+    },
+    "date": {
+      "rc": 0,
+      "out": "2026-11-26T10:37:30+00:00\n"
+    },
+    "service": {
+      "rc": 0,
+      "out": "active\n"
+    },
+    "topics": {
+      "rc": 0,
+      "out": "sensor_msgs/msg/BatteryState]\n/robot5/cmd_audio [irobot_create_msgs/msg/AudioNoteVector]\n/robot5/cmd_lightring [irobot_create_msgs/msg/LightringLeds]\n/robot5/cmd_vel [geometry_msgs/msg/TwistStamped]\n/robot5/cmd_vel_unstamped [geometry_msgs/msg/Twist]\n/robot5/diagnostics [diagnostic_msgs/msg/DiagnosticArray]\n/robot5/diagnostics_agg [diagnostic_msgs/msg/DiagnosticArray]\n/robot5/diagnostics_toplevel_state [diagnostic_msgs/msg/DiagnosticStatus]\n/robot5/dock_status [irobot_create_msgs/msg/DockStatus]\n/robot5/function_calls [std_msgs/msg/String]\n/robot5/hazard_detection [irobot_create_msgs/msg/HazardDetectionVector]\n/robot5/hmi/buttons [turtlebot4_msgs/msg/UserButton]\n/robot5/hmi/display [turtlebot4_msgs/msg/UserDisplay]\n/robot5/hmi/display/message [std_msgs/msg/String]\n/robot5/hmi/led [turtlebot4_msgs/msg/UserLed]\n/robot5/imu [sensor_msgs/msg/Imu]\n/robot5/interface_buttons [irobot_create_msgs/msg/InterfaceButtons]\n/robot5/ip [std_msgs/msg/String]\n/robot5/joint_states [sensor_msgs/msg/JointState]\n/robot5/joy [sensor_msgs/msg/Joy]\n/robot5/joy/set_feedback [sensor_msgs/msg/JoyFeedbackArray]\n/robot5/mouse [irobot_create_msgs/msg/Mouse]\n/robot5/oakd/rgb/preview/image_raw [sensor_msgs/msg/Image]\n/robot5/odom [nav_msgs/msg/Odometry]\n/robot5/robot_description [std_msgs/msg/String]\n/robot5/scan [sensor_msgs/msg/LaserScan]\n/robot5/tf [tf2_msgs/msg/TFMessage]\n/robot5/tf_static [tf2_msgs/msg/TFMessage]\n/robot5/wheel_status [irobot_create_msgs/msg/WheelStatus]\n/rosout [rcl_interfaces/msg/Log]\n"
+    }
+  }
+}

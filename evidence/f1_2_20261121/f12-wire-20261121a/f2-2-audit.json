@@ -1,0 +1,70 @@
+{
+  "run_id": "f12-wire-20261121a",
+  "go_a": "R2",
+  "go_b": "R1",
+  "sd_directions": [
+    {
+      "source": "R2",
+      "target": "R1",
+      "scheduled": 4,
+      "peer_request_received": 4,
+      "response_received_and_matched": 1,
+      "timeout": 2,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.6666666666666666,
+      "loss_denominator_completed_attempts": 3,
+      "rtt_ms_median": 10707.028947999788,
+      "rtt_ms_max": 10707.028947999788
+    },
+    {
+      "source": "R1",
+      "target": "R2",
+      "scheduled": 5,
+      "peer_request_received": 5,
+      "response_received_and_matched": 4,
+      "timeout": 0,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.0,
+      "loss_denominator_completed_attempts": 4,
+      "rtt_ms_median": 13822.037050998915,
+      "rtt_ms_max": 18578.794418001053
+    }
+  ],
+  "client": "R5",
+  "f2_1_evidence_complete": true,
+  "issues": [
+    "no GO SD event overlaps a client image receive interval"
+  ],
+  "load": {
+    "status_rx": 43,
+    "image_ack": 18,
+    "image_rx_verified_at_go": 18,
+    "image_sd_overlap_intervals": 0,
+    "image_goodput_kbps_median": 1411.0146137008746,
+    "wfd_socket_events": 124,
+    "wfd_socket_provenance_ok": true
+  },
+  "f2_2_evidence_complete": false,
+  "measurements": {
+    "released": 19,
+    "acked": 18,
+    "ack_bytes": 96049,
+    "release_to_ack_s_median": 1.5332635154999998,
+    "status_rx_at_go_a": 43,
+    "sd_request_scheduled": {
+      "R2": 4,
+      "R1": 5
+    },
+    "group_interfaces": {
+      "R2": [
+        "p2p-wlan0-0"
+      ],
+      "R1": [
+        "p2p-wlan0-0"
+      ],
+      "R5": [
+        "p2p-wlan0-0"
+      ]
+    }
+  }
+}

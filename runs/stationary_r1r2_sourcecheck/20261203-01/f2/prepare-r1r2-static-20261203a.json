@@ -1,0 +1,15 @@
+{
+  "run_id": "r1r2-static-20261203a",
+  "runtime_sha256": "81e366e8af460475394992abba6a931c8d16f5fbac365247fd85aa3389cfb291",
+  "code_sha256": "3f81d7a227d47d18bb6cbae1963c19af512312db44a8f75ed86c51632fabf8f3",
+  "robots": {
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/r1r2-static-20261203a.yaml\", \"runtime_sha256\": \"81e366e8af460475394992abba6a931c8d16f5fbac365247fd85aa3389cfb291\", \"code_sha256\": \"3f81d7a227d47d18bb6cbae1963c19af512312db44a8f75ed86c51632fabf8f3\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/r1r2-static-20261203a-R1.json\"}\r\n"
+    },
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/r1r2-static-20261203a.yaml\", \"runtime_sha256\": \"81e366e8af460475394992abba6a931c8d16f5fbac365247fd85aa3389cfb291\", \"code_sha256\": \"3f81d7a227d47d18bb6cbae1963c19af512312db44a8f75ed86c51632fabf8f3\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/r1r2-static-20261203a-R2.json\"}\r\n"
+    }
+  }
+}

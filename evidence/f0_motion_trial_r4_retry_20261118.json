@@ -1,0 +1,9 @@
+{
+  "ip": "10.11.57.174",
+  "probe": {
+    "serial": "100000006fcd8c34",
+    "rc": 1,
+    "stdout": "",
+    "stderr": "Traceback (most recent call last):\n  File \"/home/ubuntu/DPGR_TB4/tools/f0_motion_smoke.py\", line 68, in <module>\n    main()\n  File \"/home/ubuntu/DPGR_TB4/tools/f0_motion_smoke.py\", line 42, in main\n    raise RuntimeError('No live odometry; motion was not started')\nRuntimeError: No live odometry; motion was not started\n"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "run_id": "wfd-low1-20261128-194057",
+  "requested_power_dbm": 1,
+  "distance_m": 6.0,
+  "robots": {
+    "R2": {
+      "power": {
+        "requested_dbm": 1,
+        "observed_dbm": 1.0
+      },
+      "group_power": {
+        "requested_dbm": 1,
+        "observed_dbm": 1.0
+      },
+      "group_started": true,
+      "join_to_group_s": null,
+      "status_rx": 14,
+      "status_tx": 0,
+      "errors": []
+    },
+    "R1": {
+      "power": {
+        "requested_dbm": 1,
+        "observed_dbm": 1.0
+      },
+      "group_power": {
+        "requested_dbm": 1,
+        "observed_dbm": 1.0
+      },
+      "group_started": true,
+      "join_to_group_s": 26.14,
+      "status_rx": 0,
+      "status_tx": 14,
+      "errors": []
+    }
+  },
+  "link_sample": "\nubuntu@10.11.57.171's  \nlo               UNKNOWN        127.0.0.1/8 ::1/128 \neth0             DOWN           \nusb0             UP             192.168.186.3/24 fe80::80be:51ff:fe9e:c56c/64 \nwlan0            DORMANT        10.11.57.171/20 fe80::da3a:ddff:fe71:cfd6/64 \np2p-wlan0-0      UP             10.77.1.2/24 fe80::d83a:ddff:fe71:4fd6/64 \nInterface p2p-wlan0-0\n\tifindex 8\n\twdev 0xd\n\taddr da:3a:dd:71:4f:d6\n\tssid DIRECT-zT\n\ttype P2P-client\n\twiphy 0\n\tchannel 40 (5200 MHz), width: 20 MHz, center1: 5200 MHz\n\ttxpower 0.00 dBm\nConnected to da:3a:dd:71:4e:6d (on p2p-wlan0-0)\n\tSSID: DIRECT-zT\n\tfreq: 5200.0\n\tRX: 5264 bytes (47 packets)\n\tTX: 8508 bytes (78 packets)\n\tsignal: -71 dBm\n\trx bitrate: 72.2 MBit/s\n\ttx bitrate: 78.0 MBit/s\n\tbss flags: \n\tdtim period: 2\n\tbeacon int: 100\nPING 10.77.1.1 (10.77.1.1) from 10.77.1.2 p2p-wlan0-0: 56(84) bytes of data.\n64 bytes from 10.77.1.1: icmp_seq=1 ttl=64 time=4.92 ms\n64 bytes from 10.77.1.1: icmp_seq=2 ttl=64 time=8.60 ms\n64 bytes from 10.77.1.1: icmp_seq=3 ttl=64 time=7.48 ms\n64 bytes from 10.77.1.1: icmp_seq=4 ttl=64 time=7.73 ms\n64 bytes from 10.77.1.1: icmp_seq=5 ttl=64 time=10.6 ms\n64 bytes from 10.77.1.1: icmp_seq=6 ttl=64 time=4.96 ms\n64 bytes from 10.77.1.1: icmp_seq=7 ttl=64 time=7.93 ms\n64 bytes from 10.77.1.1: icmp_seq=8 ttl=64 time=4.68 ms\n64 bytes from 10.77.1.1: icmp_seq=9 ttl=64 time=7.61 ms\n64 bytes from 10.77.1.1: icmp_seq=10 ttl=64 time=5.88 ms\n\n--- 10.77.1.1 ping statistics ---\n10 packets transmitted, 10 received, 0% packet loss, time 2708ms\nrtt min/avg/max/mdev = 4.681/7.038/10.583/1.803 ms\n"
+}

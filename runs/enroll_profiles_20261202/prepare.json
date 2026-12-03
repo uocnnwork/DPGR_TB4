@@ -1,0 +1,15 @@
+{
+  "run_id": "enroll-r3r2-20261202a",
+  "code_sha256": "c58bfd5e052968450beb5676e4addf759eb873f9730b9b5e0aaa40318f0f6294",
+  "runtime_sha256": "898d9da987a306e6e267654ec9cd14b91c42b03b7b7e5b46de8db172e0e45b67",
+  "robots": {
+    "R3": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.173's  \r\n{\"robot_id\": \"R3\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/enroll-r3r2-20261202a-R3.json\", \"code_sha256\": \"c58bfd5e052968450beb5676e4addf759eb873f9730b9b5e0aaa40318f0f6294\"}\r\n"
+    },
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/enroll-r3r2-20261202a-R2.json\", \"code_sha256\": \"c58bfd5e052968450beb5676e4addf759eb873f9730b9b5e0aaa40318f0f6294\"}\r\n"
+    }
+  }
+}

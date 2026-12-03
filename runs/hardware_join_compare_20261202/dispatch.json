@@ -1,0 +1,25 @@
+{
+  "run_id": "hw-invite-r1r2-20261202b",
+  "robots": {
+    "R1": {
+      "restore": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.171's  \r\nSUDO_Running timer as unit: dpgr-rejoin-restore-r1-96eae0d7.timer\r\nWill run service as unit: dpgr-rejoin-restore-r1-96eae0d7.service\r\n"
+      },
+      "worker": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.171's  \r\nSUDO_Running timer as unit: dpgr-rejoin-worker-r1-96eae0d7.timer\r\nWill run service as unit: dpgr-rejoin-worker-r1-96eae0d7.service\r\n"
+      }
+    },
+    "R2": {
+      "restore": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.172's  \r\nSUDO_Running timer as unit: dpgr-rejoin-restore-r2-96eae0d7.timer\r\nWill run service as unit: dpgr-rejoin-restore-r2-96eae0d7.service\r\n"
+      },
+      "worker": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.172's  \r\nSUDO_Running timer as unit: dpgr-rejoin-worker-r2-96eae0d7.timer\r\nWill run service as unit: dpgr-rejoin-worker-r2-96eae0d7.service\r\n"
+      }
+    }
+  }
+}

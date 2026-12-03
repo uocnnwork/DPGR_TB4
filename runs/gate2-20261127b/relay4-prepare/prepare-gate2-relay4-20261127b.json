@@ -1,0 +1,29 @@
+{
+  "run_id": "gate2-relay4-20261127b",
+  "mode": "relay",
+  "code_sha256": "d3380374ed17744f9485e6ac17233f2f51670ebaed97cba95fba4fbbfa4cc893",
+  "runtime_sha256": {
+    "R2": "24d8f10ac4893d3dd32edf606f2fc7e5e576b818bbce32b35d822c7e60a1592f",
+    "R1": "24d8f10ac4893d3dd32edf606f2fc7e5e576b818bbce32b35d822c7e60a1592f",
+    "R5": "0dbff92abe7428b801b4ae7754c13028c33be636cfffaa62d83cb452946a1be8",
+    "R4": "24d8f10ac4893d3dd32edf606f2fc7e5e576b818bbce32b35d822c7e60a1592f"
+  },
+  "robots": {
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"code_sha256\": \"d3380374ed17744f9485e6ac17233f2f51670ebaed97cba95fba4fbbfa4cc893\", \"runtime_sha256\": \"24d8f10ac4893d3dd32edf606f2fc7e5e576b818bbce32b35d822c7e60a1592f\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/gate2-relay4-20261127b-R2.json\"}\r\n"
+    },
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"code_sha256\": \"d3380374ed17744f9485e6ac17233f2f51670ebaed97cba95fba4fbbfa4cc893\", \"runtime_sha256\": \"24d8f10ac4893d3dd32edf606f2fc7e5e576b818bbce32b35d822c7e60a1592f\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/gate2-relay4-20261127b-R1.json\"}\r\n"
+    },
+    "R5": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot_id\": \"R5\", \"code_sha256\": \"d3380374ed17744f9485e6ac17233f2f51670ebaed97cba95fba4fbbfa4cc893\", \"runtime_sha256\": \"0dbff92abe7428b801b4ae7754c13028c33be636cfffaa62d83cb452946a1be8\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/gate2-relay4-20261127b-R5.json\"}\r\n"
+    },
+    "R4": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.174's  \r\n{\"robot_id\": \"R4\", \"code_sha256\": \"d3380374ed17744f9485e6ac17233f2f51670ebaed97cba95fba4fbbfa4cc893\", \"runtime_sha256\": \"24d8f10ac4893d3dd32edf606f2fc7e5e576b818bbce32b35d822c7e60a1592f\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/gate2-relay4-20261127b-R4.json\"}\r\n"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "ip": "10.11.57.174",
+  "probe": {
+    "utc_s": 1753819783.7862785,
+    "date": {
+      "rc": 0,
+      "out": "2025-07-29T20:09:44+00:00\n"
+    },
+    "cmd_subscribers": {
+      "rc": 0,
+      "out": "Type: geometry_msgs/msg/Twist\n\nPublisher count: 1\n\nNode name: zenoh_bridge_ros2dds\nNode namespace: /\nTopic type: geometry_msgs/msg/Twist\nTopic type hash: RIHS01_9c45bf16fe0983d80e3cfe750d6835843d265a9a6c46bd2e609fcddde6fb8d2a\nEndpoint type: PUBLISHER\nGID: 01.10.6e.ba.82.e6.7e.7a.2a.d7.a0.f0.00.01.39.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (1)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nSubscription count: 1\n\nNode name: create3_repub\nNode namespace: /robot4\nTopic type: geometry_msgs/msg/Twist\nTopic type hash: RIHS01_9c45bf16fe0983d80e3cfe750d6835843d265a9a6c46bd2e609fcddde6fb8d2a\nEndpoint type: SUBSCRIPTION\nGID: 01.10.fa.2f.1a.21.d6.46.6d.01.2d.db.00.00.2c.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): KEEP_LAST (1)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\n"
+    },
+    "odom_info": {
+      "rc": 0,
+      "out": "Type: nav_msgs/msg/Odometry\n\nPublisher count: 1\n\nNode name: create3_repub\nNode namespace: /robot4\nTopic type: nav_msgs/msg/Odometry\nTopic type hash: RIHS01_3cc97dc7fb7502f8714462c526d369e35b603cfc34d946e3f2eda2766dfec6e0\nEndpoint type: PUBLISHER\nGID: 01.10.fa.2f.1a.21.d6.46.6d.01.2d.db.00.00.1f.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (1)\n  Durability: TRANSIENT_LOCAL\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nSubscription count: 0\n\n"
+    },
+    "odom_sample": {
+      "rc": 0,
+      "out": "stamp:\n  sec: 1753821580\n  nanosec: 832242558\nframe_id: odom\n---\n"
+    },
+    "odom_live": {
+      "rc": 124,
+      "out": ""
+    },
+    "dock_sample": {
+      "error": "TimeoutExpired"
+    },
+    "hazard_sample": {
+      "error": "TimeoutExpired"
+    },
+    "nav_actions": {
+      "rc": 0,
+      "out": "/robot4/_do_not_use/audio_note_sequence [irobot_create_msgs/action/AudioNoteSequence]\n/robot4/_do_not_use/dock [irobot_create_msgs/action/Dock]\n/robot4/_do_not_use/drive_arc [irobot_create_msgs/action/DriveArc]\n/robot4/_do_not_use/drive_distance [irobot_create_msgs/action/DriveDistance]\n/robot4/_do_not_use/led_animation [irobot_create_msgs/action/LedAnimation]\n/robot4/_do_not_use/navigate_to_position [irobot_create_msgs/action/NavigateToPosition]\n/robot4/_do_not_use/rotate_angle [irobot_create_msgs/action/RotateAngle]\n/robot4/_do_not_use/undock [irobot_create_msgs/action/Undock]\n/robot4/_do_not_use/wall_follow [irobot_create_msgs/action/WallFollow]\n/robot4/audio_note_sequence [irobot_create_msgs/action/AudioNoteSequence]\n/robot4/dock [irobot_create_msgs/action/Dock]\n/robot4/drive_arc [irobot_create_msgs/action/DriveArc]\n/robot4/drive_distance [irobot_create_msgs/action/DriveDistance]\n/robot4/led_animation [irobot_create_msgs/action/LedAnimation]\n/robot4/navigate_to_position [irobot_create_msgs/action/NavigateToPosition]\n/robot4/rotate_angle [irobot_create_msgs/action/RotateAngle]\n/robot4/undock [irobot_create_msgs/action/Undock]\n/robot4/wall_follow [irobot_create_msgs/action/WallFollow]\n"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "ip": "10.11.57.175",
+  "probe": {
+    "serial": "100000009477a2e3",
+    "rc": 0,
+    "stdout": "{\"now\": 1794987351.1645446, \"scans\": [{\"stamp\": 1794987345.2149556, \"ok\": true, \"tf_stamp\": 1794987345.2149556}, {\"stamp\": 1794987345.337831, \"ok\": true, \"tf_stamp\": 1794987345.337831}, {\"stamp\": 1794987345.472763, \"ok\": true, \"tf_stamp\": 1794987345.472763}, {\"stamp\": 1794987345.5955853, \"ok\": true, \"tf_stamp\": 1794987345.5955853}, {\"stamp\": 1794987345.718886, \"ok\": true, \"tf_stamp\": 1794987345.718886}]}\n",
+    "stderr": "Exception in thread Thread-1 (run_func):\nTraceback (most recent call last):\n  File \"/usr/lib/python3.12/threading.py\", line 1073, in _bootstrap_inner\n    self.run()\n  File \"/usr/lib/python3.12/threading.py\", line 1010, in run\n    self._target(*self._args, **self._kwargs)\n  File \"/opt/ros/jazzy/lib/python3.12/site-packages/tf2_ros/transform_listener.py\", line 95, in run_func\n    self.executor.spin()\n  File \"/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py\", line 308, in spin\n    self.spin_once()\n  File \"/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py\", line 839, in spin_once\n    self._spin_once_impl(timeout_sec)\n  File \"/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py\", line 823, in _spin_once_impl\n    handler, entity, node = self.wait_for_ready_callbacks(\n                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py\", line 793, in wait_for_ready_callbacks\n    return next(self._cb_iter)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py\", line 701, in _wait_for_ready_callbacks\n    raise ExternalShutdownException()\nrclpy.executors.ExternalShutdownException\n"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "run_id": "wfd-low1-20261128-195302",
+  "duration_s": 85,
+  "sample_path": "/home/ubuntu/DPGR_TB4/logs/wfd-low1-20261128-195302/wfd-link-sample.txt",
+  "robots": [
+    "R2",
+    "R1"
+  ]
+}

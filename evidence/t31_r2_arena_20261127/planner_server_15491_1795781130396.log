@@ -1,0 +1,44 @@
+[INFO] [1795781131.509083596] [robot2.planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1795781131.537516115] [robot2.planner_server]: Creating
+[INFO] [1795781132.648546062] [robot2.global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1795781132.653272571] [robot2.global_costmap.global_costmap]: Creating Costmap
+[INFO] [1795781136.586618624] [robot2.planner_server]: Configuring
+[INFO] [1795781136.586785492] [robot2.global_costmap.global_costmap]: Configuring
+[INFO] [1795781136.672832725] [robot2.global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1795781136.704272999] [robot2.global_costmap.global_costmap]: Subscribing to the map topic (/robot2/map) with transient local durability
+[INFO] [1795781136.719631197] [robot2.global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1795781136.719763288] [robot2.global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1795781136.726849858] [robot2.global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1795781136.780695901] [robot2.global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1795781136.781273448] [robot2.global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1795781136.813693802] [robot2.global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1795781137.045891873] [robot2.global_costmap.global_costmap]: StaticLayer: Resizing costmap to 374 X 561 at 0.050000 m/pix
+[INFO] [1795781137.052585708] [robot2.planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[INFO] [1795781137.052777798] [robot2.planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1795781137.094326564] [robot2.planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1795781143.093409087] [robot2.planner_server]: Activating
+[INFO] [1795781143.093695806] [robot2.global_costmap.global_costmap]: Activating
+[INFO] [1795781143.093757657] [robot2.global_costmap.global_costmap]: Checking transform
+[INFO] [1795781143.094427944] [robot2.global_costmap.global_costmap]: start
+[INFO] [1795781144.314734121] [robot2.planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1795781144.428150536] [robot2.planner_server]: Creating bond (planner_server) to lifecycle manager.
+[INFO] [1795781155.402806811] [robot2.global_costmap.global_costmap]: Message Filter dropping message: frame 'rplidar_link' at time 1795781155.070 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[WARN] [1795781245.407888642] [robot2.planner_server]: No planners specified in action call. Server will use only plugin GridBased  in server. This warning will appear once.
+[INFO] [1795781336.987561295] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781336.987688627] [robot2.planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1795781336.987916920] [robot2.planner_server]: Deactivating
+[INFO] [1795781336.988025974] [robot2.global_costmap.global_costmap]: Deactivating
+[INFO] [1795781337.096175887] [robot2.planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1795781337.096387828] [robot2.planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1795781337.246988440] [robot2.planner_server]: Cleaning up
+[INFO] [1795781337.877513518] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781338.424868177] [robot2.global_costmap.global_costmap]: Cleaning up
+[INFO] [1795781338.907081447] [robot2.planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1795781338.917163291] [robot2.planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[INFO] [1795781339.659095756] [robot2.planner_server]: Destroying bond (planner_server) to lifecycle manager.

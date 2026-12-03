@@ -1,0 +1,197 @@
+{"utc":"2026-12-02T08:01:37.198667+00:00","mono_ns":1936792206706,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"PREFLIGHT","interface":"wlan0","original_uuid":"17a49e49-dcf5-3ed7-b087-7ea3318689e4","frequency_mhz":5200}
+{"utc":"2026-12-02T08:01:37.249342+00:00","mono_ns":1936842875728,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"RESTORE_ARMED","after_s":132.5997862815857,"unit":"tcv-8a05c342-restore.timer"}
+{"utc":"2026-12-02T08:02:19.699727+00:00","mono_ns":1979293277931,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"EXPERIMENT_START","role":"client"}
+{"utc":"2026-12-02T08:02:20.563322+00:00","mono_ns":1980156861616,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"P2P_DEVICE_UNMANAGED","interface":"p2p-dev-wlan0"}
+{"utc":"2026-12-02T08:02:20.688115+00:00","mono_ns":1980281655391,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"WLAN_UNMANAGED","interface":"wlan0"}
+{"utc":"2026-12-02T08:02:20.865890+00:00","mono_ns":1980459431603,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SHARED_SUPPLICANT_STOPPED"}
+{"utc":"2026-12-02T08:02:20.923704+00:00","mono_ns":1980517247143,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"TX_POWER_APPLIED","requested_dbm":24.0,"observed_dbm":24.0}
+{"utc":"2026-12-02T08:02:20.962275+00:00","mono_ns":1980555809138,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"Successfully initialized wpa_supplicant"}
+{"utc":"2026-12-02T08:02:21.150610+00:00","mono_ns":1980744153341,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"PRIVATE_SUPPLICANT_READY","pid":7026}
+{"utc":"2026-12-02T08:02:21.169947+00:00","mono_ns":1980763486903,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"F2_COLD_PROFILE_VERIFIED","interfaces":["wlan0","p2p-dev-wlan0"]}
+{"utc":"2026-12-02T08:02:21.175118+00:00","mono_ns":1980768667317,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"F2_COLD_PEER_CACHE_VERIFIED","interface":"p2p-dev-wlan0"}
+{"utc":"2026-12-02T08:02:21.183654+00:00","mono_ns":1980777188298,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"F2_ATTEMPT_START","index":0,"route":"cold_supplicant_no_profile","strategy":{"addressing":"static","attempt_timeout_s":55.0,"attempts":1,"coordination":"scheduled","credentials":"wps_pbc","discovery":"channel_hint","failure_trigger":"client_group_remove","group_lifecycle":"go_stays","schema_version":2,"search_delay_ms":500,"slot_s":65.0},"slot_s":0.0}
+{"utc":"2026-12-02T08:02:21.196428+00:00","mono_ns":1980789965927,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"F2_DISCOVERY_START","index":0,"mode":"channel_hint","discovery_path":"channel_hint"}
+{"utc":"2026-12-02T08:02:21.405872+00:00","mono_ns":1980999416409,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"P2P-DEVICE-FOUND da:3a:dd:71:4f:d6 p2p_dev_addr=da:3a:dd:71:cf:d6 pri_dev_type=1-0050F204-1 name='TCV-6f2d822b-e34793d5' config_methods=0x1108 dev_capab=0x25 group_capab=0x9 vendor_elems=1 new=1"}
+{"utc":"2026-12-02T08:02:21.409609+00:00","mono_ns":1981003143787,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"RADIO_OBSERVED","name":"P2P-DEVICE-FOUND","detail":"P2P-DEVICE-FOUND da:3a:dd:71:4f:d6 p2p_dev_addr=da:3a:dd:71:cf:d6 pri_dev_type=1-0050F204-1 name='TCV-6f2d822b-e34793d5' config_methods=0x1108 dev_capab=0x25 group_capab=0x9 vendor_elems=1 new=1","source":"f2_monitor_or_stdout"}
+{"utc":"2026-12-02T08:02:21.423645+00:00","mono_ns":1981017181603,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"F2_JOIN_REQUESTED","index":0,"peer":"da:3a:dd:71:cf:d6"}
+{"utc":"2026-12-02T08:02:24.438678+00:00","mono_ns":1984032222107,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"F2_JOIN_REPLY_TIMEOUT","index":0}
+{"utc":"2026-12-02T08:02:24.456277+00:00","mono_ns":1984049809637,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"F2_CONTROL_SOCKET_REOPENED","interface":"wlan0"}
+{"utc":"2026-12-02T08:02:24.464309+00:00","mono_ns":1984057859124,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"RADIO_OBSERVED","name":"P2P-DEVICE-FOUND","detail":"P2P-DEVICE-FOUND da:3a:dd:71:4f:d6 p2p_dev_addr=da:3a:dd:71:cf:d6 pri_dev_type=1-0050F204-1 name='TCV-6f2d822b-e34793d5' config_methods=0x1108 dev_capab=0x25 group_capab=0x9 vendor_elems=1 new=1","source":"f2_monitor_or_stdout"}
+{"utc":"2026-12-02T08:02:25.267494+00:00","mono_ns":1984861074969,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"P2P-FIND-STOPPED"}
+{"utc":"2026-12-02T08:02:39.640225+00:00","mono_ns":1999233762014,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: WPS-PBC-ACTIVE"}
+{"utc":"2026-12-02T08:02:47.357081+00:00","mono_ns":2006950634625,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: Trying to associate with da:3a:dd:71:4f:d6 (SSID='DIRECT-8O' freq=5200 MHz)"}
+{"utc":"2026-12-02T08:02:47.714994+00:00","mono_ns":2007308535850,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"RADIO_OBSERVED","name":"P2P-GROUP-STARTED","detail":"P2P-GROUP-STARTED p2p-wlan0-0 client ssid=\"DIRECT-8O\" freq=5200 psk=<redacted> go_dev_addr=da:3a:dd:71:cf:d6","source":"f2_monitor_or_stdout"}
+{"utc":"2026-12-02T08:02:47.914339+00:00","mono_ns":2007507889891,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: Associated with da:3a:dd:71:4f:d6"}
+{"utc":"2026-12-02T08:02:47.919845+00:00","mono_ns":2007513411059,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: CTRL-EVENT-EAP-STARTED EAP authentication started"}
+{"utc":"2026-12-02T08:02:47.926242+00:00","mono_ns":2007519791217,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0"}
+{"utc":"2026-12-02T08:02:47.928758+00:00","mono_ns":2007522379627,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"GROUP_STARTED","interface":"p2p-wlan0-0","role":"client","ifindex":6}
+{"utc":"2026-12-02T08:02:47.935440+00:00","mono_ns":2007528998429,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"wlan0: CTRL-EVENT-REGDOM-CHANGE init=COUNTRY_IE type=COUNTRY alpha2=US"}
+{"utc":"2026-12-02T08:02:47.950854+00:00","mono_ns":2007544393858,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: CTRL-EVENT-EAP-PROPOSED-METHOD vendor=14122 method=1"}
+{"utc":"2026-12-02T08:02:47.959961+00:00","mono_ns":2007553506905,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: CTRL-EVENT-EAP-METHOD EAP vendor 14122 method 1 (WSC) selected"}
+{"utc":"2026-12-02T08:02:47.965088+00:00","mono_ns":2007558635283,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"GROUP_CONTROL_READY","interface":"p2p-wlan0-0"}
+{"utc":"2026-12-02T08:02:47.967319+00:00","mono_ns":2007560869050,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: WPS-CRED-RECEIVED"}
+{"utc":"2026-12-02T08:02:47.980183+00:00","mono_ns":2007573720419,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: WPS-SUCCESS"}
+{"utc":"2026-12-02T08:02:47.986613+00:00","mono_ns":2007580160038,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"P2P-GROUP-FORMATION-SUCCESS"}
+{"utc":"2026-12-02T08:02:47.991749+00:00","mono_ns":2007585289360,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: CTRL-EVENT-EAP-FAILURE EAP authentication failed"}
+{"utc":"2026-12-02T08:02:48.008667+00:00","mono_ns":2007602214750,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"ADDRESS_STATIC_APPLIED","interface":"p2p-wlan0-0","address":"10.77.1.2"}
+{"utc":"2026-12-02T08:02:48.153074+00:00","mono_ns":2007746629101,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: CTRL-EVENT-DISCONNECTED bssid=da:3a:dd:71:4f:d6 reason=3 locally_generated=1"}
+{"utc":"2026-12-02T08:02:48.296978+00:00","mono_ns":2007890521552,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: CTRL-EVENT-DSCP-POLICY clear_all"}
+{"utc":"2026-12-02T08:02:48.312029+00:00","mono_ns":2007905588688,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"wlan0: CTRL-EVENT-REGDOM-CHANGE init=CORE type=WORLD"}
+{"utc":"2026-12-02T08:02:48.313140+00:00","mono_ns":2007906698192,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"RADIO_OBSERVED","name":"WPS-SUCCESS","detail":"WPS-SUCCESS","source":"f2_monitor_or_stdout"}
+{"utc":"2026-12-02T08:02:48.332582+00:00","mono_ns":2007926201271,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: Trying to associate with SSID 'DIRECT-8O'"}
+{"utc":"2026-12-02T08:02:48.334827+00:00","mono_ns":2007928366891,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"IP_READY","address":"10.77.1.2","interface":"p2p-wlan0-0"}
+{"utc":"2026-12-02T08:02:48.341100+00:00","mono_ns":2007934637642,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: Associated with da:3a:dd:71:4f:d6"}
+{"utc":"2026-12-02T08:02:48.349937+00:00","mono_ns":2007943480341,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":1,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:48.351655+00:00","mono_ns":2007945197152,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: CTRL-EVENT-CONNECTED - Connection to da:3a:dd:71:4f:d6 completed [id=0 id_str=]"}
+{"utc":"2026-12-02T08:02:48.362889+00:00","mono_ns":2007956429153,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"P2P-GROUP-STARTED p2p-wlan0-0 client ssid=\"DIRECT-8O\" freq=5200 go_dev_addr=da:3a:dd:71:cf:d6"}
+{"utc":"2026-12-02T08:02:48.369117+00:00","mono_ns":2007962657220,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: CTRL-EVENT-SUBNET-STATUS-UPDATE status=0"}
+{"utc":"2026-12-02T08:02:48.374974+00:00","mono_ns":2007968521939,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"wlan0: CTRL-EVENT-REGDOM-CHANGE init=COUNTRY_IE type=COUNTRY alpha2=US"}
+{"utc":"2026-12-02T08:02:48.413449+00:00","mono_ns":2008006987899,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"RADIO_OBSERVED","name":"P2P-GROUP-STARTED","detail":"P2P-GROUP-STARTED p2p-wlan0-0 client ssid=\"DIRECT-8O\" freq=5200 go_dev_addr=da:3a:dd:71:cf:d6","source":"f2_monitor_or_stdout"}
+{"utc":"2026-12-02T08:02:48.432678+00:00","mono_ns":2008026245906,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"GROUP_STARTED","interface":"p2p-wlan0-0","role":"client","ifindex":6}
+{"utc":"2026-12-02T08:02:48.445318+00:00","mono_ns":2008038856871,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":1}
+{"utc":"2026-12-02T08:02:48.857390+00:00","mono_ns":2008450931184,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":2,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:48.926327+00:00","mono_ns":2008519867727,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":2}
+{"utc":"2026-12-02T08:02:49.395561+00:00","mono_ns":2008989108978,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":3,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:49.512335+00:00","mono_ns":2009105879043,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":3}
+{"utc":"2026-12-02T08:02:49.524140+00:00","mono_ns":2009117689351,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_STABLE","role":"client","delivered":3}
+{"utc":"2026-12-02T08:02:49.589481+00:00","mono_ns":2009183048200,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"F2_ATTEMPT_END","index":0,"route":"cold_supplicant_no_profile","status":"passed","elapsed_s":28.393581,"group":"p2p-wlan0-0","address":"10.77.1.2","addressing":"static","discovery_path":"channel_hint"}
+{"utc":"2026-12-02T08:02:49.601450+00:00","mono_ns":2009194984525,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"F2_POST_ATTEMPT_HOLD","until_slot_s":65.0}
+{"utc":"2026-12-02T08:02:49.911027+00:00","mono_ns":2009504577494,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":4,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:49.975587+00:00","mono_ns":2009569123502,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":4}
+{"utc":"2026-12-02T08:02:50.415760+00:00","mono_ns":2010009296762,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":5,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:50.527009+00:00","mono_ns":2010120557251,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":5}
+{"utc":"2026-12-02T08:02:50.945455+00:00","mono_ns":2010539073203,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":6,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:51.013831+00:00","mono_ns":2010607360550,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":6}
+{"utc":"2026-12-02T08:02:51.480846+00:00","mono_ns":2011074418811,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":7,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:51.548211+00:00","mono_ns":2011141755560,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":7}
+{"utc":"2026-12-02T08:02:52.019060+00:00","mono_ns":2011612597234,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":8,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:52.131469+00:00","mono_ns":2011725145891,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":8}
+{"utc":"2026-12-02T08:02:52.549726+00:00","mono_ns":2012143263811,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":9,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:52.612890+00:00","mono_ns":2012206420022,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":9}
+{"utc":"2026-12-02T08:02:53.078753+00:00","mono_ns":2012672293057,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":10,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:53.139906+00:00","mono_ns":2012733462775,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":10}
+{"utc":"2026-12-02T08:02:53.608731+00:00","mono_ns":2013202271013,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":11,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:53.711956+00:00","mono_ns":2013305492811,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":11}
+{"utc":"2026-12-02T08:02:54.128445+00:00","mono_ns":2013721987937,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":12,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:54.247592+00:00","mono_ns":2013841124286,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":12}
+{"utc":"2026-12-02T08:02:54.663122+00:00","mono_ns":2014256677091,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":13,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:54.727807+00:00","mono_ns":2014321341764,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":13}
+{"utc":"2026-12-02T08:02:55.195823+00:00","mono_ns":2014789362308,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":14,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:55.257564+00:00","mono_ns":2014851092426,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":14}
+{"utc":"2026-12-02T08:02:55.725401+00:00","mono_ns":2015318978306,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":15,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:55.795799+00:00","mono_ns":2015389328552,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":15}
+{"utc":"2026-12-02T08:02:56.264652+00:00","mono_ns":2015858196734,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":16,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:56.328298+00:00","mono_ns":2015921902308,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":16}
+{"utc":"2026-12-02T08:02:56.794055+00:00","mono_ns":2016387625216,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":17,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:56.857230+00:00","mono_ns":2016450759168,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":17}
+{"utc":"2026-12-02T08:02:57.322465+00:00","mono_ns":2016916037748,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":18,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:57.395897+00:00","mono_ns":2016989429584,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":18}
+{"utc":"2026-12-02T08:02:57.865407+00:00","mono_ns":2017458943517,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":19,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:57.928714+00:00","mono_ns":2017522251022,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":19}
+{"utc":"2026-12-02T08:02:58.399570+00:00","mono_ns":2017993104844,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":20,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:58.461893+00:00","mono_ns":2018055423584,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":20}
+{"utc":"2026-12-02T08:02:58.925320+00:00","mono_ns":2018518864596,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":21,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:58.992665+00:00","mono_ns":2018586199123,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":21}
+{"utc":"2026-12-02T08:02:59.462120+00:00","mono_ns":2019055657426,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":22,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:02:59.574485+00:00","mono_ns":2019168073567,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":22}
+{"utc":"2026-12-02T08:02:59.992908+00:00","mono_ns":2019586470742,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":23,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:00.057157+00:00","mono_ns":2019650689550,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":23}
+{"utc":"2026-12-02T08:03:00.524710+00:00","mono_ns":2020118313081,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":24,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:00.592116+00:00","mono_ns":2020185646534,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":24}
+{"utc":"2026-12-02T08:03:01.062119+00:00","mono_ns":2020655659033,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":25,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:01.130934+00:00","mono_ns":2020724465393,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":25}
+{"utc":"2026-12-02T08:03:01.596836+00:00","mono_ns":2021190382594,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":26,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:01.666574+00:00","mono_ns":2021260121978,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":26}
+{"utc":"2026-12-02T08:03:02.132137+00:00","mono_ns":2021725680999,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":27,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:02.249321+00:00","mono_ns":2021842853578,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":27}
+{"utc":"2026-12-02T08:03:02.651681+00:00","mono_ns":2022245224907,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":28,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:02.716037+00:00","mono_ns":2022309579769,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":28}
+{"utc":"2026-12-02T08:03:03.184908+00:00","mono_ns":2022778909389,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":29,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:03.251884+00:00","mono_ns":2022845411741,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":29}
+{"utc":"2026-12-02T08:03:03.719281+00:00","mono_ns":2023312822368,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":30,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:03.789106+00:00","mono_ns":2023382635695,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":30}
+{"utc":"2026-12-02T08:03:04.266451+00:00","mono_ns":2023860028080,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":31,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:04.385857+00:00","mono_ns":2023979393796,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":31}
+{"utc":"2026-12-02T08:03:04.803275+00:00","mono_ns":2024396813836,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":32,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:04.869006+00:00","mono_ns":2024462538958,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":32}
+{"utc":"2026-12-02T08:03:05.337210+00:00","mono_ns":2024930749055,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":33,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:05.400233+00:00","mono_ns":2024993763694,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":33}
+{"utc":"2026-12-02T08:03:05.864339+00:00","mono_ns":2025457887178,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":34,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:05.978577+00:00","mono_ns":2025572107832,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":34}
+{"utc":"2026-12-02T08:03:06.392492+00:00","mono_ns":2025986124953,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":35,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:06.569980+00:00","mono_ns":2026163512966,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":35}
+{"utc":"2026-12-02T08:03:06.936046+00:00","mono_ns":2026529590233,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":36,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:07.001725+00:00","mono_ns":2026595265300,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":36}
+{"utc":"2026-12-02T08:03:07.468061+00:00","mono_ns":2027061597774,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":37,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:07.582952+00:00","mono_ns":2027176488641,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":37}
+{"utc":"2026-12-02T08:03:07.999690+00:00","mono_ns":2027593239320,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":38,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:08.065658+00:00","mono_ns":2027659186920,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":38}
+{"utc":"2026-12-02T08:03:08.536718+00:00","mono_ns":2028130252276,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":39,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:09.348186+00:00","mono_ns":2028941720939,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":39}
+{"utc":"2026-12-02T08:03:09.513152+00:00","mono_ns":2029106692837,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":40,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:09.625052+00:00","mono_ns":2029218589577,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":40}
+{"utc":"2026-12-02T08:03:10.039381+00:00","mono_ns":2029632920342,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":41,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:10.110981+00:00","mono_ns":2029704518591,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":41}
+{"utc":"2026-12-02T08:03:10.579597+00:00","mono_ns":2030173148109,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":42,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:11.421400+00:00","mono_ns":2031014942967,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":42}
+{"utc":"2026-12-02T08:03:12.065051+00:00","mono_ns":2031658594140,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":43,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:13.670459+00:00","mono_ns":2033263988177,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":43}
+{"utc":"2026-12-02T08:03:13.686302+00:00","mono_ns":2033279861229,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":44,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:13.753131+00:00","mono_ns":2033346660633,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":44}
+{"utc":"2026-12-02T08:03:14.222073+00:00","mono_ns":2033815616220,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":45,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:14.335026+00:00","mono_ns":2033928569076,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":45}
+{"utc":"2026-12-02T08:03:14.952746+00:00","mono_ns":2034546303959,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":46,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:15.286379+00:00","mono_ns":2034879912928,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":46}
+{"utc":"2026-12-02T08:03:15.500460+00:00","mono_ns":2035094031960,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":47,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:15.568712+00:00","mono_ns":2035162243272,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":47}
+{"utc":"2026-12-02T08:03:16.034905+00:00","mono_ns":2035628454025,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":48,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:16.100472+00:00","mono_ns":2035694056130,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":48}
+{"utc":"2026-12-02T08:03:17.455270+00:00","mono_ns":2037048820167,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":49,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:17.526685+00:00","mono_ns":2037120282344,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":49}
+{"utc":"2026-12-02T08:03:18.005978+00:00","mono_ns":2037599521982,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":50,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:18.076376+00:00","mono_ns":2037669913895,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":50}
+{"utc":"2026-12-02T08:03:18.549289+00:00","mono_ns":2038142828745,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":51,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:18.615431+00:00","mono_ns":2038208962473,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":51}
+{"utc":"2026-12-02T08:03:19.083942+00:00","mono_ns":2038677476992,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":52,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:19.149922+00:00","mono_ns":2038743453685,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":52}
+{"utc":"2026-12-02T08:03:19.627823+00:00","mono_ns":2039221388229,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":53,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:19.691693+00:00","mono_ns":2039285226839,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":53}
+{"utc":"2026-12-02T08:03:20.143881+00:00","mono_ns":2039737428868,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":54,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:20.255691+00:00","mono_ns":2039849222794,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":54}
+{"utc":"2026-12-02T08:03:20.671576+00:00","mono_ns":2040265119373,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":55,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:20.733290+00:00","mono_ns":2040326820065,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":55}
+{"utc":"2026-12-02T08:03:21.202647+00:00","mono_ns":2040796237629,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":56,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:21.267983+00:00","mono_ns":2040861547145,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":56}
+{"utc":"2026-12-02T08:03:21.744700+00:00","mono_ns":2041338293001,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":57,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:21.818391+00:00","mono_ns":2041412078684,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":57}
+{"utc":"2026-12-02T08:03:22.254578+00:00","mono_ns":2041848211553,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":58,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:22.366266+00:00","mono_ns":2041959887259,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":58}
+{"utc":"2026-12-02T08:03:22.789846+00:00","mono_ns":2042383495180,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":59,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:22.859290+00:00","mono_ns":2042452901661,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":59}
+{"utc":"2026-12-02T08:03:23.337808+00:00","mono_ns":2042931415272,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":60,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:23.455140+00:00","mono_ns":2043048763256,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":60}
+{"utc":"2026-12-02T08:03:23.881916+00:00","mono_ns":2043475563673,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":61,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:23.956197+00:00","mono_ns":2043549788276,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":61}
+{"utc":"2026-12-02T08:03:24.383069+00:00","mono_ns":2043976712599,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_SENT","seq":62,"destination":"10.77.1.1"}
+{"utc":"2026-12-02T08:03:24.450708+00:00","mono_ns":2044044319677,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"UDP_ACK","seq":62}
+{"utc":"2026-12-02T08:03:24.741158+00:00","mono_ns":2044334742193,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: CTRL-EVENT-DISCONNECTED bssid=da:3a:dd:71:4f:d6 reason=3"}
+{"utc":"2026-12-02T08:03:24.749842+00:00","mono_ns":2044343432968,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: CTRL-EVENT-DISCONNECTED bssid=da:3a:dd:71:4f:d6 reason=3 locally_generated=1"}
+{"utc":"2026-12-02T08:03:24.766327+00:00","mono_ns":2044359865198,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: CTRL-EVENT-DSCP-POLICY clear_all"}
+{"utc":"2026-12-02T08:03:24.787789+00:00","mono_ns":2044381420416,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"P2P-GROUP-REMOVED p2p-wlan0-0 client reason=GO_ENDING_SESSION"}
+{"utc":"2026-12-02T08:03:24.793594+00:00","mono_ns":2044387189100,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"EXPERIMENT_END","status":"passed","reason":null}
+{"utc":"2026-12-02T08:03:24.797054+00:00","mono_ns":2044390657425,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: CTRL-EVENT-DSCP-POLICY clear_all"}
+{"utc":"2026-12-02T08:03:24.818015+00:00","mono_ns":2044411590243,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-wlan0-0: CTRL-EVENT-DSCP-POLICY clear_all"}
+{"utc":"2026-12-02T08:03:24.834500+00:00","mono_ns":2044428096750,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"nl80211: deinit ifname=p2p-wlan0-0 disabled_11b_rates=0"}
+{"utc":"2026-12-02T08:03:25.347948+00:00","mono_ns":2044941528996,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-dev-wlan0: CTRL-EVENT-DSCP-POLICY clear_all"}
+{"utc":"2026-12-02T08:03:25.360159+00:00","mono_ns":2044953748040,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"CTRL_IFACE: Detach monitor that cannot receive messages: /run/tcv-ctrl-1dfnh3dp/socket\\x00"}
+{"utc":"2026-12-02T08:03:25.370430+00:00","mono_ns":2044964142164,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-dev-wlan0: CTRL-EVENT-DSCP-POLICY clear_all"}
+{"utc":"2026-12-02T08:03:25.377094+00:00","mono_ns":2044970660708,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"P2P-DEVICE-LOST p2p_dev_addr=da:3a:dd:71:cf:d6"}
+{"utc":"2026-12-02T08:03:25.388181+00:00","mono_ns":2044981750063,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"nl80211: deinit ifname=p2p-dev-wlan0 disabled_11b_rates=0"}
+{"utc":"2026-12-02T08:03:25.397226+00:00","mono_ns":2044990868110,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"p2p-dev-wlan0: CTRL-EVENT-TERMINATING"}
+{"utc":"2026-12-02T08:03:25.413050+00:00","mono_ns":2045006675570,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"wlan0: CTRL-EVENT-DSCP-POLICY clear_all"}
+{"utc":"2026-12-02T08:03:25.422336+00:00","mono_ns":2045015967189,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"CTRL_IFACE: Detach monitor that cannot receive messages: /run/tcv-ctrl-h_xjprsh/socket\\x00"}
+{"utc":"2026-12-02T08:03:25.433569+00:00","mono_ns":2045027154376,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"wlan0: CTRL-EVENT-DSCP-POLICY clear_all"}
+{"utc":"2026-12-02T08:03:25.446471+00:00","mono_ns":2045040142392,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"SUPPLICANT_OUTPUT","text":"nl80211: deinit ifname=wlan0 disabled_11b_rates=0"}
+{"utc":"2026-12-02T08:03:50.455725+00:00","mono_ns":2070049316837,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"RESTORE_BEGIN"}
+{"utc":"2026-12-02T08:04:04.653393+00:00","mono_ns":2084246927525,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"TX_POWER_RESTORED","expected_dbm":31.0,"observed_dbm":31.0}
+{"utc":"2026-12-02T08:04:04.707621+00:00","mono_ns":2084301150927,"run_id":"tb4-t32-range-20261202-080109","node_id":"r2-client","event":"RESTORE_VERIFIED","original_uuid":"17a49e49-dcf5-3ed7-b087-7ea3318689e4"}

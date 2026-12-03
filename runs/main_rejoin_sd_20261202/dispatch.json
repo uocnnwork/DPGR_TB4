@@ -1,0 +1,25 @@
+{
+  "run_id": "main-rejoin-r1r2-final-20261202d",
+  "robots": {
+    "R1": {
+      "restore": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.171's  \r\nSUDO_Running timer as unit: dpgr-rejoin-restore-r1-61202d.timer\r\nWill run service as unit: dpgr-rejoin-restore-r1-61202d.service\r\n"
+      },
+      "worker": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.171's  \r\nSUDO_Running timer as unit: dpgr-rejoin-worker-r1-61202d.timer\r\nWill run service as unit: dpgr-rejoin-worker-r1-61202d.service\r\n"
+      }
+    },
+    "R2": {
+      "restore": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.172's  \r\nSUDO_Running timer as unit: dpgr-rejoin-restore-r2-61202d.timer\r\nWill run service as unit: dpgr-rejoin-restore-r2-61202d.service\r\n"
+      },
+      "worker": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.172's  \r\nSUDO_Running timer as unit: dpgr-rejoin-worker-r2-61202d.timer\r\nWill run service as unit: dpgr-rejoin-worker-r2-61202d.service\r\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+[
+  [
+    1,
+    0,
+    {
+      "rc": 0,
+      "stdout": "{\"robot\": 1, \"ready_for_pose_review\": false, \"issues\": [\"scan_missing\", \"odom_missing\", \"amcl_pose_missing\", \"tf_map_odom_missing\", \"tf_odom_base_link_missing\"], \"observations\": {}}\n",
+      "stderr": ""
+    }
+  ],
+  [
+    2,
+    0,
+    {
+      "rc": 0,
+      "stdout": "{\"robot\": 2, \"ready_for_pose_review\": false, \"issues\": [\"scan_missing\", \"amcl_pose_missing\", \"tf_map_odom_missing\"], \"observations\": {\"odom\": {\"received_wall_s\": 1795169769.905872, \"stamp_s\": 1795169769.8616843, \"frame_id\": \"odom\", \"age_s\": 0.063}, \"tf_odom_base_link\": {\"received_wall_s\": 1795169769.9065309, \"stamp_s\": 1795169769.8616843, \"frame_id\": \"odom\", \"child_frame_id\": \"base_link\", \"age_s\": 0.063}}}\n",
+      "stderr": ""
+    }
+  ],
+  [
+    3,
+    0,
+    {
+      "rc": 0,
+      "stdout": "{\"robot\": 3, \"ready_for_pose_review\": false, \"issues\": [\"scan_missing\", \"amcl_pose_missing\", \"tf_map_odom_missing\"], \"observations\": {\"odom\": {\"received_wall_s\": 1795169770.1486235, \"stamp_s\": 1795169770.116478, \"frame_id\": \"odom\", \"age_s\": 0.05}, \"tf_odom_base_link\": {\"received_wall_s\": 1795169770.1467745, \"stamp_s\": 1795169770.116478, \"frame_id\": \"odom\", \"child_frame_id\": \"base_link\", \"age_s\": 0.05}}}\n",
+      "stderr": ""
+    }
+  ],
+  [
+    4,
+    0,
+    {
+      "rc": 0,
+      "stdout": "{\"robot\": 4, \"ready_for_pose_review\": false, \"issues\": [\"scan_missing\", \"amcl_pose_missing\", \"tf_map_odom_missing\"], \"observations\": {\"odom\": {\"received_wall_s\": 1795169768.1856527, \"stamp_s\": 1795169768.1580179, \"frame_id\": \"odom\", \"age_s\": 0.077}, \"tf_odom_base_link\": {\"received_wall_s\": 1795169768.2349474, \"stamp_s\": 1795169768.191087, \"frame_id\": \"odom\", \"child_frame_id\": \"base_link\", \"age_s\": 0.044}}}\n",
+      "stderr": ""
+    }
+  ],
+  [
+    5,
+    0,
+    {
+      "rc": 0,
+      "stdout": "{\"robot\": 5, \"ready_for_pose_review\": false, \"issues\": [\"scan_missing\", \"amcl_pose_missing\", \"tf_map_odom_missing\"], \"observations\": {\"tf_odom_base_link\": {\"received_wall_s\": 1795169768.5573895, \"stamp_s\": 1795169768.5269947, \"frame_id\": \"odom\", \"child_frame_id\": \"base_link\", \"age_s\": 0.067}, \"odom\": {\"received_wall_s\": 1795169768.5598502, \"stamp_s\": 1795169768.5269947, \"frame_id\": \"odom\", \"age_s\": 0.067}}}\n",
+      "stderr": ""
+    }
+  ]
+]

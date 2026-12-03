@@ -1,0 +1,14 @@
+{
+  "run_id": "jpeg-r3-pi5-noscan-20261130",
+  "mode": "pi5_selective_live",
+  "code_sha256": "355fcd6fe1496c521aeb260fc01a3ede83bc2e18c7cd8d46c57ef6f32b8cc2c9",
+  "runtime_sha256": {
+    "R3": "31193ea0eba231b4cf35c887d9eae8acf05097c91723127953affb73acdf304d"
+  },
+  "robots": {
+    "R3": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.173's  \r\n{\"robot_id\": \"R3\", \"code_sha256\": \"355fcd6fe1496c521aeb260fc01a3ede83bc2e18c7cd8d46c57ef6f32b8cc2c9\", \"runtime_sha256\": \"31193ea0eba231b4cf35c887d9eae8acf05097c91723127953affb73acdf304d\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/jpeg-r3-pi5-noscan-20261130-R3.json\"}\r\n"
+    }
+  }
+}

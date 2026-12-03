@@ -1,0 +1,35 @@
+{
+  "run_id": "f2-go-pair-20261120d",
+  "go_a": "R1",
+  "go_b": "R5",
+  "sd_directions": [
+    {
+      "source": "R1",
+      "target": "R5",
+      "scheduled": 3,
+      "peer_request_received": 2,
+      "response_received_and_matched": 1,
+      "timeout": 1,
+      "loss_fraction": 0.6666666666666666,
+      "rtt_ms_median": 14490.006754000206,
+      "rtt_ms_max": 14490.006754000206
+    },
+    {
+      "source": "R5",
+      "target": "R1",
+      "scheduled": 2,
+      "peer_request_received": 2,
+      "response_received_and_matched": 0,
+      "timeout": 1,
+      "loss_fraction": 1.0,
+      "rtt_ms_median": null,
+      "rtt_ms_max": null
+    }
+  ],
+  "client": null,
+  "f2_1_evidence_complete": false,
+  "issues": [
+    "config_sha256: missing or differs between nodes",
+    "R5->R1: no end-to-end SD exchange"
+  ]
+}

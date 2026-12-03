@@ -1,0 +1,31 @@
+[INFO] [1795781131.821325297] [robot2.lifecycle_manager_navigation]: Creating
+[INFO] [1795781131.873246385] [robot2.lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1795781133.887950718] [robot2.lifecycle_manager_navigation]: Waiting for service controller_server/get_state...
+[INFO] [1795781135.451094012] [robot2.lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1795781135.451416971] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1795781136.366878123] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1795781136.583132745] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1795781137.336246744] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1795781138.381866083] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1795781138.504396447] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[INFO] [1795781139.193693742] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1795781141.212946292] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1795781141.674717618] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring docking_server[0m[0m
+[INFO] [1795781142.267294919] [robot2.lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1795781142.909480672] [robot2.lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1795781142.909853482] [robot2.lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1795781143.087379170] [robot2.lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1795781143.087548390] [robot2.lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1795781144.836501425] [robot2.lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1795781144.836683126] [robot2.lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1795781145.234280421] [robot2.lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1795781145.234561288] [robot2.lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1795781145.791673628] [robot2.lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1795781145.791828922] [robot2.lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[INFO] [1795781147.175387556] [robot2.lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[INFO] [1795781147.175553924] [robot2.lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[ERROR] [1795781156.111910225] [robot2.lifecycle_manager_navigation]: Failed to change state for node: bt_navigator
+[ERROR] [1795781156.112149463] [robot2.lifecycle_manager_navigation]: Failed to bring up all requested nodes. Aborting bringup.
+[INFO] [1795781336.986675919] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781336.986973174] [robot2.lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[INFO] [1795781337.251978890] [rclcpp]: signal_handler(signum=2)

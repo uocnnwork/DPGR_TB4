@@ -1,0 +1,24 @@
+{
+  "run_id": "main-sd-r4r5-final-20261202d",
+  "robots": {
+    "R4": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "048a51795535a53b8e331aa5f79b142a81c8b74f4da398c5c0b45418b42b953a",
+        "manifest.json": "73f1771f5f6695b36e232c1270d11ad11005d96eaf8888979bf469f5f79f2fef",
+        "metrics.jsonl": "5e527fb475868e6260399199b159def21572ac88661d0213e735c16056e01899"
+      }
+    },
+    "R5": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "3397bf09272a45842528bea46e1a698435a1bfec30e6fc87c55a59bde9279057",
+        "manifest.json": "9d7085a4e2ea209dbb1ece35f2d20eb8efeeb0a730b40c2be16f3497a2ba2e55",
+        "metrics.jsonl": "57a19a9b6d46a9cf854fdfb0e340f9864f17e6938c7f48b797b977f154615ea8"
+      }
+    }
+  },
+  "complete": true
+}

@@ -1,0 +1,4 @@
+{
+  "rc": 0,
+  "out": "\rubuntu@10.11.57.172's  \r\n{\"robot\": \"R2\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/f14-r2r1r5-20261121d-R2.yaml\", \"robots\": \"/home/ubuntu/DPGR_TB4/config/f14-r2r1r5-20261121d-robots.yaml\", \"proof\": \"/home/ubuntu/DPGR_TB4/state/f2-1-rehearsal-20261119a-R2.restore.json\", \"camera_job\": false, \"destination\": \"R1\"}\r\n"
+}

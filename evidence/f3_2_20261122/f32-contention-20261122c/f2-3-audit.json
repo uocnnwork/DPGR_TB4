@@ -1,0 +1,51 @@
+{
+  "run_id": "f32-contention-20261122c",
+  "mode": "contention",
+  "move_proven": [
+    {
+      "transaction_id": "2c85bace2504b560",
+      "job_id": "9762d51a75c216347e6138c1",
+      "bytes": 8907
+    }
+  ],
+  "requests": 2,
+  "target_denials": 1,
+  "old_go_holds": 1,
+  "client_detaches": 1,
+  "rollback_started": 0,
+  "rollback_complete": 0,
+  "client_group_observed": [
+    [
+      "R2",
+      "6a80ec05362b4027ce8a"
+    ],
+    [
+      "R1",
+      "157eadd1a29fb019a43f"
+    ]
+  ],
+  "measurements": {
+    "released": 3,
+    "acked": 1,
+    "ack_bytes": 8907,
+    "release_to_ack_s_median": 45.618274057,
+    "status_rx_at_go_a": 85,
+    "sd_request_scheduled": {
+      "R2": 10,
+      "R1": 7
+    },
+    "group_interfaces": {
+      "R2": [
+        "p2p-wlan0-0"
+      ],
+      "R1": [
+        "p2p-wlan0-0"
+      ],
+      "R5": [
+        "p2p-wlan0-0",
+        "p2p-wlan0-1"
+      ]
+    }
+  },
+  "pass": true
+}

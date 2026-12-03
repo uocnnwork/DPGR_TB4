@@ -1,0 +1,38 @@
+{
+  "run_id": "sd-r1r5-listen11-c-20261128",
+  "go_a": "R1",
+  "go_b": "R5",
+  "sd_directions": [
+    {
+      "source": "R1",
+      "target": "R5",
+      "scheduled": 4,
+      "peer_request_received": 4,
+      "response_received_and_matched": 1,
+      "matched_via_mirror": 0,
+      "timeout": 2,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.6666666666666666,
+      "loss_denominator_completed_attempts": 3,
+      "rtt_ms_median": 11613.825364998775,
+      "rtt_ms_max": 11613.825364998775
+    },
+    {
+      "source": "R5",
+      "target": "R1",
+      "scheduled": 5,
+      "peer_request_received": 4,
+      "response_received_and_matched": 2,
+      "matched_via_mirror": 0,
+      "timeout": 2,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.5,
+      "loss_denominator_completed_attempts": 4,
+      "rtt_ms_median": 15862.415607001822,
+      "rtt_ms_max": 17536.12748100204
+    }
+  ],
+  "client": null,
+  "f2_1_evidence_complete": true,
+  "issues": []
+}

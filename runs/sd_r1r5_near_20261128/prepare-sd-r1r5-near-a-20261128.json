@@ -1,0 +1,15 @@
+{
+  "run_id": "sd-r1r5-near-a-20261128",
+  "runtime_sha256": "cf8841d370295ed38d570a95492d848e26e67dc0915aa68626f4b19e7343e035",
+  "code_sha256": "0222b700cc354513bbdf303ba3a8e9b7845ec06392dd28733822fdd73ee37182",
+  "robots": {
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/sd-r1r5-near-a-20261128.yaml\", \"runtime_sha256\": \"cf8841d370295ed38d570a95492d848e26e67dc0915aa68626f4b19e7343e035\", \"code_sha256\": \"0222b700cc354513bbdf303ba3a8e9b7845ec06392dd28733822fdd73ee37182\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/sd-r1r5-near-a-20261128-R1.json\"}\r\n"
+    },
+    "R5": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot_id\": \"R5\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/sd-r1r5-near-a-20261128.yaml\", \"runtime_sha256\": \"cf8841d370295ed38d570a95492d848e26e67dc0915aa68626f4b19e7343e035\", \"code_sha256\": \"0222b700cc354513bbdf303ba3a8e9b7845ec06392dd28733822fdd73ee37182\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/sd-r1r5-near-a-20261128-R5.json\"}\r\n"
+    }
+  }
+}

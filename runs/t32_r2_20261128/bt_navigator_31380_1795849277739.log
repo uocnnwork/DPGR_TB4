@@ -1,0 +1,13 @@
+[INFO] [1795849278.123675894] [robot2.bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1795849278.247485327] [robot2.bt_navigator]: Creating
+[INFO] [1795849303.322137406] [robot2.bt_navigator]: Configuring
+[INFO] [1795849303.425021089] [robot2.bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[INFO] [1795849304.879985276] [robot2.bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[INFO] [1795849308.992907107] [robot2.bt_navigator]: Activating
+[INFO] [1795849311.159291322] [robot2.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[INFO] [1795849558.407500066] [robot2.bt_navigator]: Begin navigating from current location (-3.46, 3.94) to (-3.72, 4.48)
+[INFO] [1795849560.958617656] [robot2.bt_navigator]: Goal canceled
+[WARN] [1795849560.958745283] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.

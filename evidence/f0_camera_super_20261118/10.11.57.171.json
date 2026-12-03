@@ -1,0 +1,96 @@
+{
+  "ip": "10.11.57.171",
+  "probe": {
+    "utc_s": 1794981301.8583887,
+    "hostname": "turtlebot4",
+    "serial": "1000000034433c48",
+    "ros": {
+      "env": {
+        "rc": 0,
+        "out": "jazzy\nrmw_fastrtps_cpp\n32\n"
+      },
+      "topics": {
+        "rc": 0,
+        "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/rosout [rcl_interfaces/msg/Log]\n"
+      },
+      "actions": {
+        "rc": 0,
+        "out": ""
+      },
+      "nodes": {
+        "rc": 0,
+        "out": ""
+      },
+      "services": {
+        "rc": 0,
+        "out": ""
+      },
+      "processes": {
+        "rc": 0,
+        "out": "   1350 /usr/bin/python3 /opt/ros/jazzy/bin/ros2 launch /tmp/turtlebot4.launch.py\n   1413 /opt/ros/jazzy/lib/create3_republisher/create3_republisher --ros-args -r __ns:=/robot1 --params-file /opt/ros/jazzy/share/turtlebot4_bringup/config/republisher.yaml --params-file /tmp/launch_params_ne9caztx -r cmd_vel:=cmd_vel_unstamped -r cmd_vel_stamped:=cmd_vel\n   1425 /opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args -r __node:=robot_state_publisher -r __ns:=/robot1 --params-file /tmp/launch_params_cazzl12t --params-file /tmp/launch_params_dics9fxk -r /tf:=tf -r /tf_static:=tf_static\n   1621 /opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=oakd_container -r __ns:=/robot1\n"
+      },
+      "units": {
+        "rc": 0,
+        "out": "turtlebot4.service          loaded active running \"bringup turtlebot4\"\nwebserver.service           loaded active running Create 3 Webserver forwarding service\n"
+      },
+      "usb": {
+        "rc": 0,
+        "out": "Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub\nBus 001 Device 002: ID 2109:3431 VIA Labs, Inc. Hub\nBus 001 Device 003: ID 0424:2134 Microchip Technology, Inc. (formerly SMSC) Hub\nBus 001 Device 004: ID 10c4:ea60 Silicon Labs CP210x UART Bridge\nBus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub\nBus 002 Device 002: ID 0424:5534 Microchip Technology, Inc. (formerly SMSC) Hub\nBus 002 Device 003: ID 03e7:f63b Intel Myriad VPU [Movidius Neural Compute Stick]\n"
+      },
+      "video_devices": {
+        "rc": 0,
+        "out": "crw-rw-r-- 1 root root  189,   0 Oct 12 14:38 /dev/bus/usb/001/001\ncrw-rw-r-- 1 root root  189,   1 Nov 18 11:55 /dev/bus/usb/001/002\ncrw-rw-r-- 1 root root  189,   2 Nov 18 11:55 /dev/bus/usb/001/003\ncrw-rw-r-- 1 root root  189,   3 Oct 12 14:38 /dev/bus/usb/001/004\ncrw-rw-r-- 1 root root  189, 128 Nov 18 11:55 /dev/bus/usb/002/001\ncrw-rw-r-- 1 root root  189, 129 Nov 18 11:55 /dev/bus/usb/002/002\ncrw-rw-rw- 1 root root  189, 130 Nov 18 12:55 /dev/bus/usb/002/003\ncrw-rw---- 1 root video  81,   2 Oct 12 14:38 /dev/video10\ncrw-rw---- 1 root video  81,   6 Oct 12 14:38 /dev/video11\ncrw-rw---- 1 root video  81,   9 Oct 12 14:38 /dev/video12\ncrw-rw---- 1 root video  81,   1 Oct 12 14:38 /dev/video13\ncrw-rw---- 1 root video  81,   3 Oct 12 14:38 /dev/video14\ncrw-rw---- 1 root video  81,   4 Oct 12 14:38 /dev/video15\ncrw-rw---- 1 root video  81,   5 Oct 12 14:38 /dev/video16\ncrw-rw---- 1 root video  81,  12 Oct 12 14:38 /dev/video18\ncrw-rw---- 1 root video  81,   0 Oct 12 14:38 /dev/video19\ncrw-rw---- 1 root video  81,   7 Oct 12 14:38 /dev/video20\ncrw-rw---- 1 root video  81,   8 Oct 12 14:38 /dev/video21\ncrw-rw---- 1 root video  81,  10 Oct 12 14:38 /dev/video22\ncrw-rw---- 1 root video  81,  11 Oct 12 14:38 /dev/video23\ncrw-rw---- 1 root video  81,  13 Oct 12 14:38 /dev/video31\n"
+      },
+      "bringup_log": {
+        "rc": 0,
+        "out": ""
+      },
+      "process_env": {
+        "rc": 0,
+        "out": "14155 bash -lc source /etc/turtlebot4/setup.bash >/dev/null 2>&1 || source /opt/ros/jazzy/setup.bash >/dev/null 2>&1; python3 - <<'PY'\ni {'ROS_DOMAIN_ID': None, 'RMW_IMPLEMENTATION': None, 'ROS_LOCALHOST_ONLY': None, 'ROS_AUTOMATIC_DISCOVERY_RANGE': None, 'CYCLONEDDS_URI': None, 'FASTRTPS_DEFAULT_PROFILES_FILE': None, 'FASTDDS_DEFAULT_PROFILES_FILE': None}\n"
+      },
+      "service_env": {
+        "rc": 0,
+        "out": "ExecStart={ path=/usr/sbin/turtlebot4-start ; argv[]=/usr/sbin/turtlebot4-start ; ignore_errors=no ; start_time=[Mon 2026-10-12 14:39:13 +07] ; stop_time=[n/a] ; pid=1126 ; code=(null) ; status=0/0 }\nEnvironment=\n"
+      },
+      "startup_settings": {
+        "rc": 0,
+        "out": "/usr/sbin/turtlebot4-start:10:export RMW_IMPLEMENTATION=rmw_fastrtps_cpp\n/usr/sbin/turtlebot4-start:19:    export FASTRTPS_DEFAULT_PROFILES_FILE=$rmw_config\n/usr/sbin/turtlebot4-start:25:    export CYCLONEDDS_URI=$rmw_config\n/usr/sbin/turtlebot4-start:30:source /etc/turtlebot4/setup.bash\n/usr/sbin/turtlebot4-start:49:export ROS_HOSTNAME=$(hostname)\n/usr/sbin/turtlebot4-start:51:export ROS_HOME=${ROS_HOME:=$(echo ~ubuntu)/.ros}\n/usr/sbin/turtlebot4-start:52:export ROS_LOG_DIR=$log_path\n/usr/sbin/turtlebot4-start:54:log info \"turtlebot4: Launching ROS_HOSTNAME=$ROS_HOSTNAME, ROS_IP=$ROS_IP, ROS_MASTER_URI=$ROS_MASTER_URI, ROS_HOME=$ROS_HOME, ROS_LOG_DIR=$log_path\"\n/usr/sbin/turtlebot4-start:71:# Assemble amalgamated launchfile.\n/usr/sbin/turtlebot4-start:72:LAUNCH_FILENAME=$log_path/turtlebot4.launch.py\n/usr/sbin/turtlebot4-start:73:ros2 run robot_upstart mklaunch $JOB_FOLDER > $LAUNCH_FILENAME\n/usr/sbin/turtlebot4-start:75:  log err \"turtlebot4: Unable to generate amalgamated launchfile. $JOB_FOLDER $LAUNCH_FILENAME\"\n/usr/sbin/turtlebot4-start:78:log info \"turtlebot4: Generated launchfile: $LAUNCH_FILENAME\"\n/usr/sbin/turtlebot4-start:83:  log err \"turtlebot4: Can't launch as unprivileged user without setpriv. Please install the setpriv package.\"\n/usr/sbin/turtlebot4-start:88:setpriv --reuid ubuntu ros2 launch $LAUNCH_FILENAME &\n/usr/sbin/turtlebot4-start:91:log info \"turtlebot4: Started ros2 launch as background process, PID $PID, ROS_LOG_DIR=$ROS_LOG_DIR\"\n/etc/turtlebot4/setup.bash:1:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:2:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:3:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:4:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:5:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:6:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:7:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:8:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:9:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:10:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:11:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:12:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:13:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:14:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:15:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:16:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:17:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:18:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:19:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:20:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:21:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:22:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:23:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:24:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:25:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:26:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:27:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:28:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:29:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:30:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:31:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:32:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:33:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:34:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:35:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:36:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:37:export CYCLONEDDS_URI=\"/etc/turtlebot4/cyclonedds_rpi.xml\"\n/etc/turtlebot4/setup.bash:38:export FASTRTPS_DEFAULT_PROFILES_FILE=\"/etc/turtlebot4/fastdds_rpi.xml\"\n/etc/turtlebot4/setup.bash:40:export ROS_DOMAIN_ID=\"32\"\n/etc/turtlebot4/setup.bash:41:export ROS_DISCOVERY_SERVER=\";127.0.0.1:11811;\"\n/etc/turtlebot4/setup.bash:42:export RMW_IMPLEMENTATION=\"rmw_fastrtps_cpp\"\n/etc/turtlebot4/setup.bash:45:[ -t 0 ] && export ROS_SUPER_CLIENT=True || export ROS_SUPER_CLIENT=False\n/etc/turtlebot4/setup.bash:48:source $WORKSPACE_SETUP\n"
+      },
+      "discovery_env": {
+        "rc": 0,
+        "out": ";127.0.0.1:11811;\nFalse\n/etc/turtlebot4/fastdds_rpi.xml\n"
+      },
+      "super_topics": {
+        "rc": 0,
+        "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/rosout [rcl_interfaces/msg/Log]\n"
+      },
+      "cyclone_domain0_topics": {
+        "rc": 0,
+        "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/rosout [rcl_interfaces/msg/Log]\n"
+      },
+      "cyclone_domain32_topics": {
+        "rc": 0,
+        "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/rosout [rcl_interfaces/msg/Log]\n"
+      },
+      "robot_namespace": "robot1",
+      "camera_direct_info": {
+        "rc": 1,
+        "out": "Unknown topic '/robot1/oakd/rgb/preview/image_raw'\n"
+      },
+      "camera_direct_frame": {
+        "rc": 1,
+        "out": "WARNING: topic [/robot1/oakd/rgb/preview/image_raw] does not appear to be published yet\nCould not determine the type for the passed topic\n"
+      },
+      "camera_explicit_frame": {
+        "error": "TimeoutExpired",
+        "timeout_s": 15
+      },
+      "oakd_node_info": {
+        "rc": 1,
+        "out": "Unable to find node '/robot1/oakd'\n"
+      },
+      "camera_topic": null
+    }
+  }
+}

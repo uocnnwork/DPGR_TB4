@@ -1,0 +1,23 @@
+{
+  "robot_id": "R5",
+  "files": {
+    "dpgr_tb4/__init__.py": "e0759ba8e6b2a3327a3cedb1614ce6eb7b458ad29544ed3c50bba03be55f5ebb",
+    "dpgr_tb4/agent.py": "02c2a44049dec9333f43652da4bd3ddd1bbef76bb1ef1566005981544eceebd1",
+    "dpgr_tb4/config.py": "640de30ab24ba9ae94fa46c40ba3875091938384969baac79136a08f0bbcdc15",
+    "dpgr_tb4/jobs.py": "caa0841830f442a31f90e69ad02fea9391d815a2b39006f1cea93079f6cc45cf",
+    "dpgr_tb4/motion.py": "be2eecf367914b1eed756a2d5457af87320883167768ba8b0ed1640c9d886127",
+    "dpgr_tb4/ops.py": "efe65bddda6a5321ffe8695e3738091aea7d0f65d16a6c7eeced3cbc4486ee80",
+    "dpgr_tb4/policy.py": "43fb905415049b824e48a7f29a5def0ccbce71f7364aad4f178ab83312a7cd09",
+    "dpgr_tb4/private_wfd.py": "ff2cf378e18b6387d4b7ec53ba1810e5c1c8e945fecc9e1706cf3361166af13c",
+    "dpgr_tb4/protocol.py": "8e2f85d558628b05b1fc2e21cb72986f0f8171b4d9a258bfc5f523da40b6fa9c",
+    "dpgr_tb4/radio.py": "9bef9fa5f511bcf70e2ecad3df5ab410b47bd770ff4fcbd5375a346c49fbe350",
+    "dpgr_tb4/telemetry.py": "a9b238a933bb35ad8bb7c08817547cb39cde25937221441d73b7b87d5a30ac29",
+    "dpgr_tb4/transactions.py": "44c7a8cf03018ea8517861c948ff33517f75363c4b3a17d077e2d37cbe3bc2ed",
+    "dpgr_tb4/transport.py": "d36d090148fcbcc2775d719a4012413c55d06a52479915a379e53ec01e2f36b6"
+  },
+  "build": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.175's  \r\n{\"rc\": 0, \"tail\": \"Starting >>> dpgr_tb4\\nFinished <<< dpgr_tb4 [5.97s]\\n\\nSummary: 1 package finished [7.22s]\\n[0.616s] ERROR:colcon.colcon_core.package_identification:Exception in package identification extension 'ros' in '/home/ubuntu/DPGR_TB4/src/DPGR_TB4': No module named 'catkin_pkg.package'\\nTraceback (most recent call last):\\n  File \\\"/usr/lib/python3/dist-packages/colcon_core/package_identification/__init__.py\\\", line 144, in _identify\\n    retval = extension.identify(_reused_descriptor_instance)\\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/usr/lib/python3/dist-packages/colcon_ros/package_identification/ros.py\\\", line 55, in identify\\n    pkg, build_type = get_package_with_build_type(str(desc.path))\\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\\n  File \\\"/usr/lib/python3/dist-packages/colcon_ros/package_identification/ros.py\\\", line 166, in get_package_with_build_type\\n    pkg = _get_package(path)\\n          ^^^^^^^^^^^^^^^^^^\\n  File \\\"/usr/lib/python3/dist-packages/colcon_ros/package_identification/ros.py\\\", line 174, in _get_package\\n    from catkin_pkg.package import has_ros_schema_reference\\nModuleNotFoundError: No module named 'catkin_pkg.package'\\n\\n\"}\r\n"
+  },
+  "passed": true
+}

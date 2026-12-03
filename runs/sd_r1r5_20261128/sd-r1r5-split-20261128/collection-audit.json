@@ -1,0 +1,24 @@
+{
+  "run_id": "sd-r1r5-split-20261128",
+  "robots": {
+    "R1": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "9ec875ae13ced1d10c4aba1fc100ca9d03ec86b18b5bf455d0402f0fc5356543",
+        "manifest.json": "b732e648c1b0b97db377f3bf7b8d5e40550a01eb17d9048c5ead1e18960f4030",
+        "metrics.jsonl": "cb25a38dafe3eeb36df6f5af3c10956ea63a7a2b478310b0c7b8720dbc378c91"
+      }
+    },
+    "R5": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "5d0e486aa418961720fc5ecddab10e4f5425d0e8d76194bacd12c0f8f6980015",
+        "manifest.json": "31e26e0c199bf354b623a2b016efe7146275663a7e37908627200d3c236245ee",
+        "metrics.jsonl": "7330170dd1709b110381a090ae7efbbcb1be2e544f224ff5e722a51e38ace3bf"
+      }
+    }
+  },
+  "complete": true
+}

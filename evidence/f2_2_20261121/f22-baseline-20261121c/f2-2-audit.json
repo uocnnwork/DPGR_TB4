@@ -1,0 +1,31 @@
+{
+  "run_id": "f22-baseline-20261121c",
+  "mode": "baseline",
+  "status_rx": 57,
+  "image_rx_verified": 20,
+  "image_ack": 20,
+  "sd_requests": 0,
+  "baseline_pass": true,
+  "measurements": {
+    "released": 21,
+    "acked": 20,
+    "ack_bytes": 106796,
+    "release_to_ack_s_median": 1.789332784,
+    "status_rx_at_go_a": 57,
+    "sd_request_scheduled": {
+      "R2": 0,
+      "R1": 0
+    },
+    "group_interfaces": {
+      "R2": [
+        "p2p-wlan0-0"
+      ],
+      "R1": [
+        "p2p-wlan0-0"
+      ],
+      "R5": [
+        "p2p-wlan0-0"
+      ]
+    }
+  }
+}

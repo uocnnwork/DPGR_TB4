@@ -1,0 +1,332 @@
+[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/t32_r2_20261128/2026-11-28-14-01-15-855144-turtlebot4-31373
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [controller_server-1]: process started with pid [31376]
+[INFO] [smoother_server-2]: process started with pid [31377]
+[INFO] [planner_server-3]: process started with pid [31378]
+[INFO] [behavior_server-4]: process started with pid [31379]
+[INFO] [bt_navigator-5]: process started with pid [31380]
+[INFO] [waypoint_follower-6]: process started with pid [31381]
+[INFO] [velocity_smoother-7]: process started with pid [31382]
+[INFO] [collision_monitor-8]: process started with pid [31383]
+[INFO] [opennav_docking-9]: process started with pid [31384]
+[INFO] [lifecycle_manager-10]: process started with pid [31385]
+[waypoint_follower-6] [INFO] [1795849277.686203483] [robot2.waypoint_follower]: 
+[waypoint_follower-6] 	waypoint_follower lifecycle node launched. 
+[waypoint_follower-6] 	Waiting on external lifecycle transitions to activate
+[waypoint_follower-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[waypoint_follower-6] [INFO] [1795849277.701141797] [robot2.waypoint_follower]: Creating
+[lifecycle_manager-10] [INFO] [1795849277.712000018] [robot2.lifecycle_manager_navigation]: Creating
+[lifecycle_manager-10] [INFO] [1795849277.801350719] [robot2.lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[collision_monitor-8] [INFO] [1795849277.999054936] [robot2.collision_monitor]: 
+[collision_monitor-8] 	collision_monitor lifecycle node launched. 
+[collision_monitor-8] 	Waiting on external lifecycle transitions to activate
+[collision_monitor-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-5] [INFO] [1795849278.123675894] [robot2.bt_navigator]: 
+[bt_navigator-5] 	bt_navigator lifecycle node launched. 
+[bt_navigator-5] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-5] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[velocity_smoother-7] [INFO] [1795849278.212812302] [robot2.velocity_smoother]: 
+[velocity_smoother-7] 	velocity_smoother lifecycle node launched. 
+[velocity_smoother-7] 	Waiting on external lifecycle transitions to activate
+[velocity_smoother-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-5] [INFO] [1795849278.247485327] [robot2.bt_navigator]: Creating
+[controller_server-1] [INFO] [1795849278.313404238] [robot2.controller_server]: 
+[controller_server-1] 	controller_server lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1795849278.344579292] [robot2.controller_server]: Creating controller server
+[planner_server-3] [INFO] [1795849278.419288639] [robot2.planner_server]: 
+[planner_server-3] 	planner_server lifecycle node launched. 
+[planner_server-3] 	Waiting on external lifecycle transitions to activate
+[planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1795849278.427330010] [robot2.local_costmap.local_costmap]: 
+[controller_server-1] 	local_costmap lifecycle node launched. 
+[controller_server-1] 	Waiting on external lifecycle transitions to activate
+[controller_server-1] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-1] [INFO] [1795849278.442279953] [robot2.local_costmap.local_costmap]: Creating Costmap
+[planner_server-3] [INFO] [1795849278.461176102] [robot2.planner_server]: Creating
+[behavior_server-4] [INFO] [1795849278.476357764] [robot2.behavior_server]: 
+[behavior_server-4] 	behavior_server lifecycle node launched. 
+[behavior_server-4] 	Waiting on external lifecycle transitions to activate
+[behavior_server-4] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-3] [INFO] [1795849278.603120045] [robot2.global_costmap.global_costmap]: 
+[planner_server-3] 	global_costmap lifecycle node launched. 
+[planner_server-3] 	Waiting on external lifecycle transitions to activate
+[planner_server-3] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-3] [INFO] [1795849278.610043413] [robot2.global_costmap.global_costmap]: Creating Costmap
+[smoother_server-2] [INFO] [1795849278.622476650] [robot2.smoother_server]: 
+[smoother_server-2] 	smoother_server lifecycle node launched. 
+[smoother_server-2] 	Waiting on external lifecycle transitions to activate
+[smoother_server-2] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[smoother_server-2] [INFO] [1795849278.639556731] [robot2.smoother_server]: Creating smoother server
+[opennav_docking-9] [INFO] [1795849278.639976058] [robot2.docking_server]: 
+[opennav_docking-9] 	docking_server lifecycle node launched. 
+[opennav_docking-9] 	Waiting on external lifecycle transitions to activate
+[opennav_docking-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[opennav_docking-9] [INFO] [1795849278.640903786] [robot2.docking_server]: Creating docking_server
+[lifecycle_manager-10] [INFO] [1795849279.889271787] [robot2.lifecycle_manager_navigation]: Waiting for service controller_server/get_state...
+[lifecycle_manager-10] [INFO] [1795849281.891405790] [robot2.lifecycle_manager_navigation]: Waiting for service controller_server/get_state...
+[lifecycle_manager-10] [INFO] [1795849283.893479404] [robot2.lifecycle_manager_navigation]: Waiting for service controller_server/get_state...
+[lifecycle_manager-10] [INFO] [1795849285.898597681] [robot2.lifecycle_manager_navigation]: Waiting for service controller_server/get_state...
+[lifecycle_manager-10] [INFO] [1795849287.903427054] [robot2.lifecycle_manager_navigation]: Waiting for service controller_server/get_state...
+[lifecycle_manager-10] [INFO] [1795849289.903868691] [robot2.lifecycle_manager_navigation]: Waiting for service controller_server/get_state...
+[lifecycle_manager-10] [INFO] [1795849293.045069322] [robot2.lifecycle_manager_navigation]: Waiting for service smoother_server/get_state...
+[lifecycle_manager-10] [INFO] [1795849295.052536252] [robot2.lifecycle_manager_navigation]: Waiting for service smoother_server/get_state...
+[lifecycle_manager-10] [INFO] [1795849297.055643334] [robot2.lifecycle_manager_navigation]: Waiting for service smoother_server/get_state...
+[lifecycle_manager-10] [INFO] [1795849298.699127178] [robot2.lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-10] [INFO] [1795849298.699343268] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-1] [INFO] [1795849298.701637569] [robot2.controller_server]: Configuring controller interface
+[controller_server-1] [INFO] [1795849298.701963676] [robot2.controller_server]: getting progress checker plugins..
+[controller_server-1] [INFO] [1795849298.704733379] [robot2.controller_server]: getting goal checker plugins..
+[controller_server-1] [INFO] [1795849298.712984895] [robot2.controller_server]: Controller frequency set to 10.0000Hz
+[controller_server-1] [INFO] [1795849298.713200596] [robot2.local_costmap.local_costmap]: Configuring
+[controller_server-1] [INFO] [1795849298.810871313] [robot2.local_costmap.local_costmap]: Using plugin "static_layer"
+[controller_server-1] [INFO] [1795849298.908044740] [robot2.local_costmap.local_costmap]: Subscribing to the map topic (/robot2/map) with transient local durability
+[controller_server-1] [INFO] [1795849298.928978509] [robot2.local_costmap.local_costmap]: Initialized plugin "static_layer"
+[controller_server-1] [INFO] [1795849298.929161340] [robot2.local_costmap.local_costmap]: Using plugin "voxel_layer"
+[controller_server-1] [INFO] [1795849298.962289293] [robot2.local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-1] [INFO] [1795849299.181670305] [robot2.local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[controller_server-1] [INFO] [1795849299.181813432] [robot2.local_costmap.local_costmap]: Using plugin "inflation_layer"
+[controller_server-1] [INFO] [1795849299.204491714] [robot2.local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[controller_server-1] [INFO] [1795849299.611195640] [robot2.local_costmap.local_costmap]: StaticLayer: Resizing static layer to 374 X 561 at 0.050000 m/pix
+[controller_server-1] [INFO] [1795849299.616873988] [robot2.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-1] [INFO] [1795849299.627805357] [robot2.controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-1] [INFO] [1795849299.640364647] [robot2.controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-1] [INFO] [1795849299.651661511] [robot2.controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[controller_server-1] [INFO] [1795849299.684176473] [robot2.controller_server]: Created controller : FollowPath of type nav2_mppi_controller::MPPIController
+[controller_server-1] [INFO] [1795849299.756740552] [robot2.controller_server]: Controller period is equal to model dt. Control sequence shifting is ON
+[controller_server-1] [INFO] [1795849299.800892688] [robot2.controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[controller_server-1] [INFO] [1795849299.801089537] [robot2.controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[controller_server-1] [INFO] [1795849299.840124835] [robot2.controller_server]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[controller_server-1] [INFO] [1795849299.840318574] [robot2.controller_server]: Critic loaded : mppi::critics::CostCritic
+[controller_server-1] [INFO] [1795849299.860478908] [robot2.controller_server]: GoalCritic instantiated with 1 power and 5.000000 weight.
+[controller_server-1] [INFO] [1795849299.862275050] [robot2.controller_server]: Critic loaded : mppi::critics::GoalCritic
+[controller_server-1] [INFO] [1795849299.878961988] [robot2.controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, and 0.500000 angular threshold.
+[controller_server-1] [INFO] [1795849299.879124060] [robot2.controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[controller_server-1] [INFO] [1795849299.909836973] [robot2.controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 14.000000 weight
+[controller_server-1] [INFO] [1795849299.909998785] [robot2.controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[controller_server-1] [INFO] [1795849299.941852071] [robot2.controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[controller_server-1] [INFO] [1795849299.976958553] [robot2.controller_server]: PathAngleCritic instantiated with 1 power and 2.000000 weight. Mode set to: Forward Preference
+[controller_server-1] [INFO] [1795849299.977122476] [robot2.controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[controller_server-1] [INFO] [1795849299.993074776] [robot2.controller_server]: PreferForwardCritic instantiated with 1 power and 5.000000 weight.
+[controller_server-1] [INFO] [1795849299.993400735] [robot2.controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[controller_server-1] [INFO] [1795849300.001594956] [robot2.controller_server]: Optimizer reset
+[controller_server-1] [INFO] [1795849300.079974159] [MPPIController]: Configured MPPI Controller: FollowPath
+[controller_server-1] [INFO] [1795849300.080071750] [robot2.controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-10] [INFO] [1795849300.254962261] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[smoother_server-2] [INFO] [1795849300.256574090] [robot2.smoother_server]: Configuring smoother server
+[smoother_server-2] [INFO] [1795849300.457786388] [robot2.smoother_server]: Created smoother : simple_smoother of type nav2_smoother::SimpleSmoother
+[smoother_server-2] [INFO] [1795849300.480692833] [robot2.smoother_server]: Smoother Server has simple_smoother  smoothers available.
+[lifecycle_manager-10] [INFO] [1795849300.600083123] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-3] [INFO] [1795849300.602588126] [robot2.planner_server]: Configuring
+[planner_server-3] [INFO] [1795849300.602754716] [robot2.global_costmap.global_costmap]: Configuring
+[planner_server-3] [INFO] [1795849300.726162413] [robot2.global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-3] [INFO] [1795849300.763531160] [robot2.global_costmap.global_costmap]: Subscribing to the map topic (/robot2/map) with transient local durability
+[planner_server-3] [INFO] [1795849300.782823285] [robot2.global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-3] [INFO] [1795849300.782993579] [robot2.global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[planner_server-3] [INFO] [1795849300.813761583] [robot2.global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-3] [INFO] [1795849300.923129158] [robot2.global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[planner_server-3] [INFO] [1795849300.923301619] [robot2.global_costmap.global_costmap]: Using plugin "inflation_layer"
+[planner_server-3] [INFO] [1795849300.942661742] [robot2.global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[planner_server-3] [INFO] [1795849301.393409490] [robot2.global_costmap.global_costmap]: StaticLayer: Resizing costmap to 374 X 561 at 0.050000 m/pix
+[planner_server-3] [INFO] [1795849301.403001692] [robot2.planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-3] [INFO] [1795849301.403146597] [robot2.planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-3] [INFO] [1795849301.420715560] [robot2.planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-10] [INFO] [1795849301.577394413] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-4] [INFO] [1795849301.587129835] [robot2.behavior_server]: Configuring
+[behavior_server-4] [INFO] [1795849301.931966627] [robot2.behavior_server]: Creating behavior plugin spin of type nav2_behaviors::Spin
+[behavior_server-4] [INFO] [1795849301.968839233] [robot2.behavior_server]: Creating behavior plugin backup of type nav2_behaviors::BackUp
+[behavior_server-4] [INFO] [1795849301.995761901] [robot2.behavior_server]: Creating behavior plugin drive_on_heading of type nav2_behaviors::DriveOnHeading
+[behavior_server-4] [INFO] [1795849302.020883501] [robot2.behavior_server]: Creating behavior plugin assisted_teleop of type nav2_behaviors::AssistedTeleop
+[behavior_server-4] [INFO] [1795849302.085799056] [robot2.behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-4] [INFO] [1795849302.307739662] [robot2.behavior_server]: Configuring spin
+[behavior_server-4] [INFO] [1795849302.444851579] [robot2.behavior_server]: Configuring backup
+[behavior_server-4] [INFO] [1795849302.514051334] [robot2.behavior_server]: Configuring drive_on_heading
+[behavior_server-4] [INFO] [1795849302.579732656] [robot2.behavior_server]: Configuring assisted_teleop
+[behavior_server-4] [INFO] [1795849302.710483068] [robot2.behavior_server]: Configuring wait
+[lifecycle_manager-10] [INFO] [1795849302.864285274] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[velocity_smoother-7] [INFO] [1795849302.866034528] [robot2.velocity_smoother]: Configuring velocity smoother
+[lifecycle_manager-10] [INFO] [1795849302.977687387] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[collision_monitor-8] [INFO] [1795849302.980140464] [robot2.collision_monitor]: Configuring
+[collision_monitor-8] [INFO] [1795849303.118093296] [collision_monitor]: [FootprintApproach]: Creating Polygon
+[collision_monitor-8] [INFO] [1795849303.134674383] [collision_monitor]: [FootprintApproach]: Polygon points are not defined. Using dynamic subscription instead.
+[collision_monitor-8] [INFO] [1795849303.167449323] [collision_monitor]: [FootprintApproach]: Making footprint subscriber on local_costmap/published_footprint topic
+[collision_monitor-8] [INFO] [1795849303.193710500] [collision_monitor]: [scan]: Creating Scan
+[lifecycle_manager-10] [INFO] [1795849303.318443550] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-5] [INFO] [1795849303.322137406] [robot2.bt_navigator]: Configuring
+[bt_navigator-5] [INFO] [1795849303.425021089] [robot2.bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-5] [INFO] [1795849304.879985276] [robot2.bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[lifecycle_manager-10] [INFO] [1795849305.395347879] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[waypoint_follower-6] [INFO] [1795849305.397051967] [robot2.waypoint_follower]: Configuring
+[waypoint_follower-6] [INFO] [1795849305.828297297] [robot2.waypoint_follower]: Created waypoint_task_executor : wait_at_waypoint of type nav2_waypoint_follower::WaitAtWaypoint
+[lifecycle_manager-10] [INFO] [1795849305.848854737] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring docking_server[0m[0m
+[opennav_docking-9] [INFO] [1795849305.850803877] [robot2.docking_server]: Configuring docking_server
+[opennav_docking-9] [INFO] [1795849305.852264413] [robot2.docking_server]: Controller frequency set to 50.0000Hz
+[opennav_docking-9] [INFO] [1795849306.468676020] [robot2.docking_server]: Created charging dock plugin simple_charging_dock of type opennav_docking::SimpleChargingDock
+[opennav_docking-9] [WARN] [1795849306.620718084] [robot2.docking_server]: Dock database filepath nor dock parameters set. Docking actions can only be executed specifying the dock pose via the action request. Or update the dock database via the reload_database service.
+[opennav_docking-9] [INFO] [1795849306.620869212] [robot2.docking_server]: Docking Server has 1 dock types and 0 dock instances available.
+[lifecycle_manager-10] [INFO] [1795849306.648005432] [robot2.lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[controller_server-1] [INFO] [1795849306.650714969] [robot2.controller_server]: Activating
+[controller_server-1] [INFO] [1795849306.650844579] [robot2.local_costmap.local_costmap]: Activating
+[controller_server-1] [INFO] [1795849306.650882948] [robot2.local_costmap.local_costmap]: Checking transform
+[controller_server-1] [INFO] [1795849306.651354405] [robot2.local_costmap.local_costmap]: start
+[controller_server-1] [WARN] [1795849307.014674629] [robot2.controller_server]: Parameter controller_server.verbose not found
+[controller_server-1] [INFO] [1795849307.015521525] [robot2.controller_server]: Optimizer reset
+[controller_server-1] [INFO] [1795849307.019815762] [MPPIController]: Activated MPPI Controller: FollowPath
+[controller_server-1] [INFO] [1795849307.019954056] [robot2.controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1795849307.154498398] [robot2.lifecycle_manager_navigation]: Server controller_server connected with bond.
+[lifecycle_manager-10] [INFO] [1795849307.154648599] [robot2.lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[smoother_server-2] [INFO] [1795849307.156331465] [robot2.smoother_server]: Activating
+[smoother_server-2] [INFO] [1795849307.156451167] [robot2.smoother_server]: Creating bond (smoother_server) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1795849307.297633158] [robot2.lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[lifecycle_manager-10] [INFO] [1795849307.297781378] [robot2.lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[planner_server-3] [INFO] [1795849307.299048824] [robot2.planner_server]: Activating
+[planner_server-3] [INFO] [1795849307.299172378] [robot2.global_costmap.global_costmap]: Activating
+[planner_server-3] [INFO] [1795849307.299243080] [robot2.global_costmap.global_costmap]: Checking transform
+[planner_server-3] [INFO] [1795849307.299676463] [robot2.global_costmap.global_costmap]: start
+[planner_server-3] [INFO] [1795849308.364383222] [robot2.planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-3] [INFO] [1795849308.387940566] [robot2.planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1795849308.531443747] [robot2.lifecycle_manager_navigation]: Server planner_server connected with bond.
+[lifecycle_manager-10] [INFO] [1795849308.533624569] [robot2.lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-4] [INFO] [1795849308.540570622] [robot2.behavior_server]: Activating
+[behavior_server-4] [INFO] [1795849308.540693287] [robot2.behavior_server]: Activating spin
+[behavior_server-4] [INFO] [1795849308.540740545] [robot2.behavior_server]: Activating backup
+[behavior_server-4] [INFO] [1795849308.540775786] [robot2.behavior_server]: Activating drive_on_heading
+[behavior_server-4] [INFO] [1795849308.540809637] [robot2.behavior_server]: Activating assisted_teleop
+[behavior_server-4] [INFO] [1795849308.540842581] [robot2.behavior_server]: Activating wait
+[behavior_server-4] [INFO] [1795849308.540887692] [robot2.behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1795849308.666103698] [robot2.lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[lifecycle_manager-10] [INFO] [1795849308.666254159] [robot2.lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[velocity_smoother-7] [INFO] [1795849308.667837952] [robot2.velocity_smoother]: Activating
+[velocity_smoother-7] [INFO] [1795849308.668008172] [robot2.velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1795849308.820694005] [robot2.lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[lifecycle_manager-10] [INFO] [1795849308.820854762] [robot2.lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[collision_monitor-8] [INFO] [1795849308.829738973] [robot2.collision_monitor]: Activating
+[collision_monitor-8] [INFO] [1795849308.829902601] [robot2.collision_monitor]: Creating bond (collision_monitor) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1795849308.990943338] [robot2.lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[lifecycle_manager-10] [INFO] [1795849308.991082040] [robot2.lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-5] [INFO] [1795849308.992907107] [robot2.bt_navigator]: Activating
+[bt_navigator-5] [INFO] [1795849311.159291322] [robot2.bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1795849311.349592398] [robot2.lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[lifecycle_manager-10] [INFO] [1795849311.349706119] [robot2.lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[waypoint_follower-6] [INFO] [1795849311.352451470] [robot2.waypoint_follower]: Activating
+[waypoint_follower-6] [INFO] [1795849311.352607357] [robot2.waypoint_follower]: Creating bond (waypoint_follower) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1795849311.534344755] [robot2.lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[lifecycle_manager-10] [INFO] [1795849311.534505401] [robot2.lifecycle_manager_navigation]: [34m[1mActivating docking_server[0m[0m
+[opennav_docking-9] [INFO] [1795849311.547793849] [robot2.docking_server]: Activating docking_server
+[opennav_docking-9] [INFO] [1795849312.011850025] [robot2.docking_server]: Creating bond (docking_server) to lifecycle manager.
+[lifecycle_manager-10] [INFO] [1795849312.400507068] [robot2.lifecycle_manager_navigation]: Server docking_server connected with bond.
+[lifecycle_manager-10] [INFO] [1795849312.400647585] [robot2.lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-10] [INFO] [1795849312.400695918] [robot2.lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[bt_navigator-5] [INFO] [1795849558.407500066] [robot2.bt_navigator]: Begin navigating from current location (-3.46, 3.94) to (-3.72, 4.48)
+[controller_server-1] [INFO] [1795849558.454855843] [robot2.controller_server]: Received a goal, begin computing control effort.
+[controller_server-1] [WARN] [1795849558.455036933] [robot2.controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[controller_server-1] [WARN] [1795849558.455112562] [robot2.controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[controller_server-1] [INFO] [1795849559.555432981] [robot2.controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1795849560.655908953] [robot2.controller_server]: Passing new path to controller.
+[controller_server-1] [INFO] [1795849560.955439792] [robot2.controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-1] [WARN] [1795849560.955574345] [robot2.controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[controller_server-1] [INFO] [1795849560.957547041] [robot2.controller_server]: Optimizer reset
+[bt_navigator-5] [INFO] [1795849560.958617656] [robot2.bt_navigator]: Goal canceled
+[bt_navigator-5] [WARN] [1795849560.958745283] [robot2.bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [lifecycle_manager-10]: sending signal 'SIGINT' to process[lifecycle_manager-10]
+[INFO] [opennav_docking-9]: sending signal 'SIGINT' to process[opennav_docking-9]
+[INFO] [collision_monitor-8]: sending signal 'SIGINT' to process[collision_monitor-8]
+[INFO] [velocity_smoother-7]: sending signal 'SIGINT' to process[velocity_smoother-7]
+[INFO] [waypoint_follower-6]: sending signal 'SIGINT' to process[waypoint_follower-6]
+[INFO] [bt_navigator-5]: sending signal 'SIGINT' to process[bt_navigator-5]
+[INFO] [behavior_server-4]: sending signal 'SIGINT' to process[behavior_server-4]
+[INFO] [planner_server-3]: sending signal 'SIGINT' to process[planner_server-3]
+[INFO] [smoother_server-2]: sending signal 'SIGINT' to process[smoother_server-2]
+[INFO] [controller_server-1]: sending signal 'SIGINT' to process[controller_server-1]
+[lifecycle_manager-10] [INFO] [1795849647.253661966] [rclcpp]: signal_handler(signum=2)
+[lifecycle_manager-10] [INFO] [1795849647.254620434] [robot2.lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[lifecycle_manager-10] [INFO] [1795849647.254817006] [robot2.lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[opennav_docking-9] [INFO] [1795849647.327000757] [rclcpp]: signal_handler(signum=2)
+[opennav_docking-9] [INFO] [1795849647.327560342] [robot2.docking_server]: Running Nav2 LifecycleNode rcl preshutdown (docking_server)
+[opennav_docking-9] [INFO] [1795849647.327842116] [robot2.docking_server]: Deactivating docking_server
+[collision_monitor-8] [INFO] [1795849647.353774816] [rclcpp]: signal_handler(signum=2)
+[collision_monitor-8] [INFO] [1795849647.354669285] [robot2.collision_monitor]: Running Nav2 LifecycleNode rcl preshutdown (collision_monitor)
+[collision_monitor-8] [INFO] [1795849647.354926874] [robot2.collision_monitor]: Deactivating
+[collision_monitor-8] [INFO] [1795849647.355020484] [robot2.collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[velocity_smoother-7] [INFO] [1795849647.364320042] [rclcpp]: signal_handler(signum=2)
+[velocity_smoother-7] [INFO] [1795849647.371542998] [robot2.velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)
+[velocity_smoother-7] [INFO] [1795849647.371777477] [robot2.velocity_smoother]: Deactivating
+[velocity_smoother-7] [INFO] [1795849647.371888938] [robot2.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[waypoint_follower-6] [INFO] [1795849647.381298142] [rclcpp]: signal_handler(signum=2)
+[waypoint_follower-6] [INFO] [1795849647.382599995] [robot2.waypoint_follower]: Running Nav2 LifecycleNode rcl preshutdown (waypoint_follower)
+[waypoint_follower-6] [INFO] [1795849647.386257019] [robot2.waypoint_follower]: Deactivating
+[waypoint_follower-6] [INFO] [1795849647.386405998] [robot2.waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[planner_server-3] [INFO] [1795849647.391734425] [rclcpp]: signal_handler(signum=2)
+[planner_server-3] [INFO] [1795849647.395464689] [robot2.planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-3] [INFO] [1795849647.395799759] [robot2.planner_server]: Deactivating
+[planner_server-3] [INFO] [1795849647.395935942] [robot2.global_costmap.global_costmap]: Deactivating
+[bt_navigator-5] [INFO] [1795849647.393294830] [rclcpp]: signal_handler(signum=2)
+[bt_navigator-5] [INFO] [1795849647.395916405] [robot2.bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[bt_navigator-5] [INFO] [1795849647.396130884] [robot2.bt_navigator]: Deactivating
+[bt_navigator-5] [INFO] [1795849647.396343436] [robot2.bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[controller_server-1] [INFO] [1795849647.403252212] [rclcpp]: signal_handler(signum=2)
+[behavior_server-4] [INFO] [1795849647.403617281] [rclcpp]: signal_handler(signum=2)
+[behavior_server-4] [INFO] [1795849647.404569786] [robot2.behavior_server]: Running Nav2 LifecycleNode rcl preshutdown (behavior_server)
+[smoother_server-2] [INFO] [1795849647.406113488] [rclcpp]: signal_handler(signum=2)
+[smoother_server-2] [INFO] [1795849647.406660202] [robot2.smoother_server]: Running Nav2 LifecycleNode rcl preshutdown (smoother_server)
+[smoother_server-2] [INFO] [1795849647.408108238] [robot2.smoother_server]: Deactivating
+[smoother_server-2] [INFO] [1795849647.408262569] [robot2.smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[behavior_server-4] [INFO] [1795849647.416656195] [robot2.behavior_server]: Deactivating
+[behavior_server-4] [INFO] [1795849647.416794971] [robot2.behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[controller_server-1] [INFO] [1795849647.420192665] [robot2.controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-1] [INFO] [1795849647.420667918] [robot2.controller_server]: Deactivating
+[controller_server-1] [INFO] [1795849647.420833693] [MPPIController]: Deactivated MPPI Controller: FollowPath
+[controller_server-1] [INFO] [1795849647.420913340] [robot2.local_costmap.local_costmap]: Deactivating
+[waypoint_follower-6] [INFO] [1795849647.490313537] [robot2.waypoint_follower]: Cleaning up
+[velocity_smoother-7] [INFO] [1795849647.507721928] [robot2.velocity_smoother]: Cleaning up
+[velocity_smoother-7] [INFO] [1795849647.507871519] [robot2.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.
+[collision_monitor-8] [INFO] [1795849647.518948385] [robot2.collision_monitor]: Cleaning up
+[collision_monitor-8] [INFO] [1795849647.519204252] [collision_monitor]: [FootprintApproach]: Destroying Polygon
+[collision_monitor-8] [INFO] [1795849647.519286529] [collision_monitor]: [scan]: Destroying Scan
+[bt_navigator-5] [INFO] [1795849647.535358994] [robot2.bt_navigator]: Cleaning up
+[bt_navigator-5] Fatal glibc error: pthread_mutex_lock.c:94 (___pthread_mutex_lock): assertion failed: mutex->__data.__owner == 0
+[behavior_server-4] [INFO] [1795849647.536672161] [robot2.behavior_server]: Cleaning up
+[smoother_server-2] [INFO] [1795849647.553376617] [robot2.smoother_server]: Cleaning up
+[controller_server-1] [INFO] [1795849647.695584038] [robot2.controller_server]: Optimizer reset
+[controller_server-1] [INFO] [1795849647.695753369] [robot2.controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-1] [INFO] [1795849647.813458164] [robot2.controller_server]: Cleaning up
+[controller_server-1] [INFO] [1795849647.936675864] [MPPIController]: Cleaned up MPPI Controller: FollowPath
+[controller_server-1] [INFO] [1795849647.937013822] [robot2.local_costmap.local_costmap]: Cleaning up
+[velocity_smoother-7] [INFO] [1795849648.093896894] [robot2.velocity_smoother]: Destroying
+[collision_monitor-8] [INFO] [1795849648.184475264] [robot2.collision_monitor]: Destroying bond (collision_monitor) to lifecycle manager.
+[planner_server-3] [INFO] [1795849648.324060554] [robot2.planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[planner_server-3] [INFO] [1795849648.324302440] [robot2.planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[planner_server-3] [INFO] [1795849648.425913825] [robot2.planner_server]: Cleaning up
+[collision_monitor-8] [INFO] [1795849648.488118120] [robot2.collision_monitor]: Destroying
+[opennav_docking-9] [INFO] [1795849648.691835735] [robot2.docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[smoother_server-2] [INFO] [1795849648.794983988] [robot2.smoother_server]: Destroying bond (smoother_server) to lifecycle manager.
+[opennav_docking-9] [INFO] [1795849648.806733512] [robot2.docking_server]: Cleaning up docking_server
+[smoother_server-2] [INFO] [1795849649.035909242] [robot2.smoother_server]: Destroying
+[INFO] [velocity_smoother-7]: process has finished cleanly [pid 31382]
+[behavior_server-4] [INFO] [1795849649.280041451] [robot2.behavior_server]: Destroying bond (behavior_server) to lifecycle manager.
+[ERROR] [bt_navigator-5]: process has died [pid 31380, exit code -6, cmd '/opt/ros/jazzy/lib/nav2_bt_navigator/bt_navigator --ros-args --log-level info --ros-args -r __node:=bt_navigator -r __ns:=/robot2 -p use_sim_time:=False --params-file /tmp/launch_params_iu9r34xp -r /robot2/global_costmap/scan:=/robot2/scan -r /robot2/local_costmap/scan:=/robot2/scan -r /tf:=tf -r /tf_static:=tf_static'].
+[INFO] [collision_monitor-8]: process has finished cleanly [pid 31383]
+[planner_server-3] [INFO] [1795849649.556157833] [robot2.global_costmap.global_costmap]: Cleaning up
+[waypoint_follower-6] [INFO] [1795849649.609736025] [robot2.waypoint_follower]: Destroying bond (waypoint_follower) to lifecycle manager.
+[opennav_docking-9] [INFO] [1795849649.622903307] [robot2.docking_server]: Destroying bond (docking_server) to lifecycle manager.
+[waypoint_follower-6] [INFO] [1795849649.648674973] [robot2.waypoint_follower]: Destroying
+[opennav_docking-9] [INFO] [1795849649.866543579] [robot2.docking_server]: Destroying
+[planner_server-3] [INFO] [1795849649.889169787] [robot2.planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[planner_server-3] [INFO] [1795849649.894694527] [robot2.planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[INFO] [smoother_server-2]: process has finished cleanly [pid 31377]
+[controller_server-1] [INFO] [1795849650.391672752] [robot2.controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-1] [INFO] [1795849650.570402950] [robot2.local_costmap.local_costmap]: Destroying
+[INFO] [waypoint_follower-6]: process has finished cleanly [pid 31381]
+[lifecycle_manager-10] [INFO] [1795849650.580560367] [robot2.lifecycle_manager_navigation]: Destroying lifecycle_manager_navigation
+[behavior_server-4] [INFO] [1795849650.652685878] [robot2.behavior_server]: Destroying
+[planner_server-3] [INFO] [1795849650.670447246] [robot2.planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [opennav_docking-9]: process has finished cleanly [pid 31384]
+[planner_server-3] [INFO] [1795849650.850577610] [robot2.global_costmap.global_costmap]: Destroying
+[controller_server-1] [INFO] [1795849651.016295635] [robot2.controller_server]: Destroying
+[INFO] [lifecycle_manager-10]: process has finished cleanly [pid 31385]
+[planner_server-3] [INFO] [1795849651.195541234] [robot2.planner_server]: Destroying
+[INFO] [behavior_server-4]: process has finished cleanly [pid 31379]
+[INFO] [controller_server-1]: process has finished cleanly [pid 31376]
+[INFO] [planner_server-3]: process has finished cleanly [pid 31378]

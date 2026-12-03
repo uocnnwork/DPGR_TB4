@@ -1,0 +1,24 @@
+{
+  "run_id": "f21-r2r5-handlelease-20261121a",
+  "robots": {
+    "R2": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "b7271c1bed381e4d07575d031b8dfbbc4c71c73e8d9aa2607bc3247400a0330d",
+        "manifest.json": "f6b0cdcb95bbacdb327408897f442a77336b79cf00b7a2b3f3d35f90bc52f31e",
+        "metrics.jsonl": "3c71093b8c65f8cdde53ba11f59c1e49c365f38159ec12616ed1c95c1bd865a9"
+      }
+    },
+    "R5": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "7944ed426b44acd72d5e09e883944f68acb2a70b062e0d02e559df20c5cdb03c",
+        "manifest.json": "32a2b308db96deae40b26902f8f0af6ae4a756bd7082381de288dcaba41b6d73",
+        "metrics.jsonl": "a090fa61ff3d86d11d795c1bebf9f77a15690a7d908324bb98616dcaf7c2755b"
+      }
+    }
+  },
+  "complete": true
+}

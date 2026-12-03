@@ -1,0 +1,14 @@
+{
+  "run_id": "wfd-s1-r3-20261128a",
+  "scenario": 1,
+  "passed": false,
+  "checks": {
+    "destinations": false,
+    "go_relay": true,
+    "two_confirmed_turns": false,
+    "distinct_frames": false,
+    "no_spin_failure": true,
+    "spin_between_frames": false
+  },
+  "frames": []
+}

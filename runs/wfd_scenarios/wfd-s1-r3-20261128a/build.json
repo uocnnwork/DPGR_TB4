@@ -1,0 +1,14 @@
+{
+  "R2": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.172's  \r\nStarting >>> dpgr_tb4\r\nFinished <<< dpgr_tb4 [7.25s]\r\n\r\nSummary: 1 package finished [7.70s]\r\n"
+  },
+  "R1": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.171's  \r\nStarting >>> dpgr_tb4\r\nFinished <<< dpgr_tb4 [6.55s]\r\n\r\nSummary: 1 package finished [7.27s]\r\n"
+  },
+  "R3": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.173's  \r\nStarting >>> dpgr_tb4\r\nFinished <<< dpgr_tb4 [9.18s]\r\n\r\nSummary: 1 package finished [10.4s]\r\n"
+  }
+}

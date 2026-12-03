@@ -1,0 +1,7 @@
+{
+  "ip": "10.11.57.171",
+  "probe": {
+    "rc": 0,
+    "out": "Starting >>> dpgr_tb4\nFinished <<< dpgr_tb4 [6.22s]\n\nSummary: 1 package finished [6.92s]\n"
+  }
+}

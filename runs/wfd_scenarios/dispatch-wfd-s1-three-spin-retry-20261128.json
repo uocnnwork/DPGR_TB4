@@ -1,0 +1,22 @@
+{
+  "run_id": "wfd-s1-three-spin-retry-20261128",
+  "mode": "scenario",
+  "duration_s": 240,
+  "robots": {
+    "R2": {
+      "restore_armed": true,
+      "restore_active": true,
+      "worker_armed": true
+    },
+    "R1": {
+      "restore_armed": true,
+      "restore_active": true,
+      "worker_armed": true
+    },
+    "R5": {
+      "restore_armed": true,
+      "restore_active": true,
+      "worker_armed": true
+    }
+  }
+}

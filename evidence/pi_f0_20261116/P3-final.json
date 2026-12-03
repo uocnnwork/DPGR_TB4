@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "robot_id": "P3",
+  "observed_hostname": "raspberrypi",
+  "configured_hostname": "raspberrypi",
+  "hostname_mismatch": false,
+  "utc_unix_s": 1794817046.3575227,
+  "monotonic_s": 238706.875042408,
+  "kernel": "6.8.0-1068-raspi",
+  "network_backend": "systemd-networkd",
+  "inventory_complete": true,
+  "management_snapshot_ok": false,
+  "commands": {
+    "os_release": {
+      "available": true,
+      "returncode": 0,
+      "output": "PRETTY_NAME=\"Ubuntu 24.04.4 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.4 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo"
+    },
+    "ros_distro": {
+      "value": null
+    },
+    "ros_version": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "radio_driver": {
+      "available": true,
+      "returncode": 0,
+      "output": "/sys/bus/sdio/drivers/brcmfmac"
+    },
+    "radio_interface": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "active_connection_uuid": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "networkctl_status": {
+      "available": true,
+      "returncode": 0,
+      "output": "● 3: wlan0\n                   Link File: /usr/lib/systemd/network/99-default.link\n                Network File: /run/systemd/network/10-netplan-wlan0.network\n                       State: routable (configured)\n                Online state: online\n                        Type: wlan\n                        Path: platform-1001100000.mmc\n                      Driver: brcmfmac\n            Hardware Address: 2c:cf:67:2d:70:1e\n                         MTU: 1500 (min: 68, max: 1500)\n                       QDisc: fq_codel\nIPv6 Address Generation Mode: eui64\n          Wi-Fi access point: UET-Wifi-Office-Free 5Ghz (4c:b1:cd:36:8d:ec)\n    Number of Queues (Tx/Rx): 1/1\n                     Address: 10.11.53.237 (DHCP4 via 10.10.0.6)\n                              fe80::2ecf:67ff:fe2d:701e\n                     Gateway: 10.11.48.1\n                         DNS: 10.10.0.7\n              Search Domains: uet.edu.vn\n           Activation Policy: up\n         Required For Online: yes\n             DHCP4 Client ID: IAID:0xd69b56c0/DUID\n           DHCP6 Client DUID: DUID-EN/Vendor:0000ab11eca61cf1dfe20a4c\n\nNov 16 13:34:25 raspberrypi systemd-networkd[56393]: wlan0: DHCP lease lost\nNov 16 13:34:25 raspberrypi systemd-networkd[56393]: wlan0: DHCPv6 lease lost\nNov 16 13:34:25 raspberrypi systemd-networkd[56393]: wlan0: Gained carrier\nNov 16 13:34:25 raspberrypi systemd-networkd[56393]: wlan0: DHCPv4 address 10.11.53.237/20, gateway 10.11.48.1 acquired from 10.10.0.6\nNov 16 13:43:25 raspberrypi systemd-networkd[56393]: wlan0: Lost carrier\nNov 16 13:43:25 raspberrypi systemd-networkd[56393]: wlan0: DHCP lease lost\nNov 16 13:43:25 raspberrypi systemd-networkd[56393]: wlan0: DHCPv6 lease lost\nNov 16 13:43:32 raspberrypi systemd-networkd[56393]: wlan0: Connected WiFi access point: UET-Wifi-Office-Free 5Ghz (4c:b1:cd:36:8d:ec)\nNov 16 13:43:32 raspberrypi systemd-networkd[56393]: wlan0: Gained carrier\nNov 16 13:43:32 raspberrypi systemd-networkd[56393]: wlan0: DHCPv4 address 10.11.53.237/20, gateway 10.11.48.1 acquired from 10.10.0.6"
+    },
+    "iw_interfaces": {
+      "available": true,
+      "returncode": 0,
+      "output": "phy#0\n\tUnnamed/non-netdev interface\n\t\twdev 0xad\n\t\taddr 2e:cf:67:2d:70:1e\n\t\ttype P2P-device\n\t\ttxpower 31.00 dBm\n\tInterface wlan0\n\t\tifindex 3\n\t\twdev 0x1\n\t\taddr 2c:cf:67:2d:70:1e\n\t\tssid UET-Wifi-Office-Free 5Ghz\n\t\ttype managed\n\t\tchannel 132 (5660 MHz), width: 80 MHz, center1: 5690 MHz\n\t\ttxpower 31.00 dBm"
+    },
+    "camera_topics": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "camera_qos": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "nav2_actions": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "tf_topics": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "pose_sample": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "battery_topic": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "battery_sample": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "disk": {
+      "available": true,
+      "returncode": 0,
+      "output": "Filesystem     1024-blocks     Used Available Capacity Mounted on\n/dev/mmcblk0p2    30092480 25064692   3756520      87% /"
+    },
+    "memory": {
+      "available": true,
+      "returncode": 0,
+      "output": "total        used        free      shared  buff/cache   available\nMem:            3983         371        2425           3        1278        3612\nSwap:              0           0           0"
+    },
+    "cpu_model": {
+      "available": true,
+      "returncode": 0,
+      "output": "Raspberry Pi 5 Model B Rev 1.0\u0000"
+    },
+    "board_serial": {
+      "available": true,
+      "returncode": 0,
+      "output": "7117dc08294945da\u0000"
+    }
+  },
+  "ready_for_radio_trial": false
+}

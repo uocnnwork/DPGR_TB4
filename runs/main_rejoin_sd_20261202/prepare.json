@@ -1,0 +1,15 @@
+{
+  "run_id": "main-rejoin-r1r2-final-20261202d",
+  "code_sha256": "7feb6bcf6d0f387bdd787140366d53b4bb964c9b9ab155816dbbeb4ad9429291",
+  "runtime_sha256": "08760defbddbdf291b0d1f50a63bf2126b503620f6e77f5773fbf2015b41bb05",
+  "robots": {
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/main-rejoin-r1r2-final-20261202d-R1.json\", \"code_sha256\": \"7feb6bcf6d0f387bdd787140366d53b4bb964c9b9ab155816dbbeb4ad9429291\"}\r\n"
+    },
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/main-rejoin-r1r2-final-20261202d-R2.json\", \"code_sha256\": \"7feb6bcf6d0f387bdd787140366d53b4bb964c9b9ab155816dbbeb4ad9429291\"}\r\n"
+    }
+  }
+}

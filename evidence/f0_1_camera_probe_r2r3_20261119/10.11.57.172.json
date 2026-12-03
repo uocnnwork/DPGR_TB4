@@ -1,0 +1,35 @@
+{
+  "ip": "10.11.57.172",
+  "probe": {
+    "robot_id": "R2",
+    "serial": "100000007cf13c87",
+    "env": {
+      "rc": 0,
+      "out": "rmw_fastrtps_cpp\n32\n;;127.0.0.1:11811;\nTrue\n"
+    },
+    "usb": {
+      "rc": 0,
+      "out": "Bus 002 Device 002: ID 03e7:f63b Intel Myriad VPU [Movidius Neural Compute Stick]\n"
+    },
+    "camera_process": {
+      "rc": 0,
+      "out": "   1681 /opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=oakd_container -r __ns:=/robot2\n"
+    },
+    "camera_topics": {
+      "rc": 0,
+      "out": ""
+    },
+    "camera_info": {
+      "rc": 0,
+      "out": "Type: sensor_msgs/msg/Image\n\nPublisher count: 1\n\nNode name: oakd\nNode namespace: /robot2\nTopic type: sensor_msgs/msg/Image\nTopic type hash: RIHS01_d31d41a9a4c4bc8eae9be757b0beed306564f7526c88ea6a4588fb9582527d47\nEndpoint type: PUBLISHER\nGID: 01.0f.29.33.91.06.f1.dc.00.00.00.00.00.00.24.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): UNKNOWN\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nSubscription count: 1\n\nNode name: turtlebot4_diagnostics\nNode namespace: /robot2\nTopic type: sensor_msgs/msg/Image\nTopic type hash: RIHS01_d31d41a9a4c4bc8eae9be757b0beed306564f7526c88ea6a4588fb9582527d47\nEndpoint type: SUBSCRIPTION\nGID: 01.0f.29.33.ee.05.fc.42.00.00.00.00.00.00.18.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): UNKNOWN\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\n"
+    },
+    "camera_services": {
+      "rc": 0,
+      "out": "/robot2/oakd/start_camera [std_srvs/srv/Trigger]\n/robot2/oakd/stop_camera [std_srvs/srv/Trigger]\n"
+    },
+    "sample": {
+      "rc": 0,
+      "out": "{\"samples\": [{\"kind\": \"raw\", \"topic\": \"/robot2/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 6377, \"stamp_ns\": 1795077842626421485, \"receive_ns\": 1795077843265067015}, {\"kind\": \"raw\", \"topic\": \"/robot2/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 6368, \"stamp_ns\": 1795077842659750184, \"receive_ns\": 1795077843272076365}, {\"kind\": \"compressed\", \"topic\": \"/robot2/oakd/rgb/preview/image_raw/compressed\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8; jpeg compressed bgr8\", \"raw_bytes\": 15053, \"jpeg_quality_80_bytes\": 15053, \"stamp_ns\": 1795077842659750184, \"receive_ns\": 1795077843274900697}, {\"kind\": \"raw\", \"topic\": \"/robot2/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 6382, \"stamp_ns\": 1795077842693078635, \"receive_ns\": 1795077843283653837}, {\"kind\": \"compressed\", \"topic\": \"/robot2/oakd/rgb/preview/image_raw/compressed\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8; jpeg compressed bgr8\", \"raw_bytes\": 15076, \"jpeg_quality_80_bytes\": 15076, \"stamp_ns\": 1795077842693078635, \"receive_ns\": 1795077843287282047}, {\"kind\": \"raw\", \"topic\": \"/robot2/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 6396, \"stamp_ns\": 1795077842726407492, \"receive_ns\": 1795077843297767034}, {\"kind\": \"raw\", \"topic\": \"/robot2/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 6381, \"stamp_ns\": 1795077842759735679, \"receive_ns\": 1795077843307157351}, {\"kind\": \"raw\", \"topic\": \"/robot2/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 6398, \"stamp_ns\": 1795077842793064545, \"receive_ns\": 1795077843315138576}, {\"kind\": \"raw\", \"topic\": \"/robot2/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 6397, \"stamp_ns\": 1795077842826392952, \"receive_ns\": 1795077843321425268}, {\"kind\": \"raw\", \"topic\": \"/robot2/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 6408, \"stamp_ns\": 1795077842859721714, \"receive_ns\": 1795077843327830181}, {\"kind\": \"raw\", \"topic\": \"/robot2/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 6420, \"stamp_ns\": 1795077842893050465, \"receive_ns\": 1795077843334581163}, {\"kind\": \"raw\", \"topic\": \"/robot2/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 6403, \"stamp_ns\": 1795077842926378994, \"receive_ns\": 1795077843340203643}], \"observed_count\": 12, \"raw_distinct\": 10, \"raw_fps\": 30.00424970191361, \"graph_publishers\": [[\"/robot2/oakd/imu/data\", [\"sensor_msgs/msg/Imu\"]], [\"/robot2/oakd/rgb/preview/camera_info\", [\"sensor_msgs/msg/CameraInfo\"]], [\"/robot2/oakd/rgb/preview/image_raw\", [\"sensor_msgs/msg/Image\"]], [\"/robot2/oakd/rgb/preview/image_raw/compressed\", [\"sensor_msgs/msg/CompressedImage\"]], [\"/robot2/oakd/rgb/preview/image_raw/compressedDepth\", [\"sensor_msgs/msg/CompressedImage\"]], [\"/robot2/oakd/rgb/preview/image_raw/theora\", [\"theora_image_transport/msg/Packet\"]], [\"/robot2/oakd/rgb/preview/image_raw/zstd\", [\"sensor_msgs/msg/CompressedImage\"]]]}\n"
+    }
+  }
+}

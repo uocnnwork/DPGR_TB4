@@ -1,0 +1,29 @@
+{
+  "ip": "10.11.57.174",
+  "probe": {
+    "date": {
+      "rc": 0,
+      "out": "2026-11-18T07:23:35+00:00\n"
+    },
+    "ntp": {
+      "rc": 0,
+      "out": "NTP=yes\nNTPSynchronized=no\n"
+    },
+    "units": {
+      "rc": 0,
+      "out": "  chrony.service                                           loaded    active     running       chrony, an NTP client/server\n  initrd-parse-etc.service                                 loaded    inactive   dead          Mountpoints Configured in the Real Root\n\u25cf ntp.service                                              not-found inactive   dead          ntp.service\n\u25cf ntpsec.service                                           not-found inactive   dead          ntpsec.service\n\u25cf openntpd.service                                         not-found inactive   dead          openntpd.service\n\u25cf systemd-timesyncd.service                                not-found inactive   dead          systemd-timesyncd.service\n"
+    },
+    "chrony": {
+      "rc": 0,
+      "out": "Reference ID    : 7F7F0101 ()\nStratum         : 10\nRef time (UTC)  : Wed Nov 18 07:23:33 2026\nSystem time     : 0.000000000 seconds fast of NTP time\nLast offset     : +0.000000000 seconds\nRMS offset      : 0.000000000 seconds\nFrequency       : 10.858 ppm fast\nResidual freq   : +0.000 ppm\nSkew            : 0.000 ppm\nRoot delay      : 0.000000000 seconds\nRoot dispersion : 0.000000000 seconds\nUpdate interval : 0.0 seconds\nLeap status     : Normal\n"
+    },
+    "sources": {
+      "rc": 0,
+      "out": "\n  .-- Source mode  '^' = server, '=' = peer, '#' = local clock.\n / .- Source state '*' = current best, '+' = combined, '-' = not combined,\n| /             'x' = may be in error, '~' = too variable, '?' = unusable.\n||                                                 .- xxxx [ yyyy ] +/- zzzz\n||      Reachability register (octal) -.           |  xxxx = adjusted offset,\n||      Log2(Polling interval) --.      |          |  yyyy = measured offset,\n||                                \\     |          |  zzzz = estimated error.\n||                                 |    |           \\\nMS Name/IP address         Stratum Poll Reach LastRx Last sample               \n===============================================================================\n"
+    },
+    "timesync": {
+      "rc": 1,
+      "out": "Failed to query server: The name org.freedesktop.timesync1 was not provided by any .service files\n"
+    }
+  }
+}

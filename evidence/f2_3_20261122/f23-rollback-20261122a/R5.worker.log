@@ -1,0 +1,11 @@
+{"started_utc_ns": 1795337056632013424, "robot_id": "R5", "run_id": "f23-rollback-20261122a"}
+{
+  "ready": true,
+  "issues": [],
+  "robot_id": "R5",
+  "run_id": "f23-rollback-20261122a"
+}
+[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/f1_4_ros/2026-11-22-03-44-24-328208-turtlebot4-6549
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [dpgr_agent-1]: process started with pid [6572]
+[INFO] [dpgr_agent-1]: process has finished cleanly [pid 6572]

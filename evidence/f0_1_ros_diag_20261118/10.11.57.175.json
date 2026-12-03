@@ -1,0 +1,38 @@
+{
+  "ip": "10.11.57.175",
+  "probe": {
+    "serial": "100000009477a2e3",
+    "setup": {
+      "rc": 0,
+      "out": "export CYCLONEDDS_URI=\"file:///etc/turtlebot4/cyclonedds_rpi.xml\"\nexport ROBOT_NAMESPACE=\"/robot5\"\nexport ROS_DOMAIN_ID=\"0\"\nexport ROS_DISCOVERY_SERVER=\"\"\nexport RMW_IMPLEMENTATION=\"rmw_cyclonedds_cpp\"\nexport TURTLEBOT4_DIAGNOSTICS=\"1\"\nexport WORKSPACE_SETUP=\"/opt/ros/jazzy/setup.bash\"\nexport ROS_SUPER_CLIENT=\"False\"\nexport ROBOT_SETUP=/etc/turtlebot4/setup.bash\n\nsource $WORKSPACE_SETUP\n"
+    },
+    "turtlebot_service": {
+      "rc": 0,
+      "out": "active\n● turtlebot4.service - \"bringup turtlebot4\"\n     Loaded: loaded (/usr/lib/systemd/system/turtlebot4.service; enabled; preset: enabled)\n     Active: active (running) since Wed 2026-11-18 01:59:03 EST; 2min 15s ago\n   Main PID: 67045 (turtlebot4-star)\n      Tasks: 154 (limit: 4390)\n     Memory: 332.4M (peak: 343.0M)\n        CPU: 1min 35.740s\n     CGroup: /system.slice/turtlebot4.service\n             ├─67045 /bin/bash /usr/sbin/turtlebot4-start\n             ├─67165 /usr/bin/python3 /opt/ros/jazzy/bin/ros2 launch /tmp/turtlebot4.launch.py\n             ├─67181 /opt/ros/jazzy/lib/turtlebot4_node/turtlebot4_node --ros-args -r __ns:=/robot5 --params-file /tmp/tmp0bv3htre --params-file /tmp/launch_params_1m1rsiao\n             ├─67182 /opt/ros/jazzy/lib/turtlebot4_base/turtlebot4_base_node --ros-args -r __ns:=/robot5 --params-file /tmp/tmp0bv3htre\n             ├─67183 /opt/ros/jazzy/lib/create3_republisher/create3_republisher --ros-args -r __ns:=/robot5 --params-file /opt/ros/jazzy/share/turtlebot4_bringup/config/republisher.yaml --params-file /tmp/launch_params_gjibyk26 -r cmd_vel:=cmd_vel_unstamped -r cmd_vel_stamped:=cmd_vel\n             ├─67184 /opt/ros/jazzy/lib/joy_linux/joy_linux_node --ros-args -r __node:=joy_linux_node -r __ns:=/robot5 --params-file /tmp/launch_params_mp6av0gs -r /diagnostics:=diagnostics\n             ├─67185 /opt/ros/jazzy/lib/teleop_twist_joy/teleop_node --ros-args -r __node:=teleop_twist_joy_node -r __ns:=/robot5 --params-file /tmp/tmpn35h5e89 --params-file /tmp/launch_params_qs4zmbxj\n             ├─67186 /opt/ros/jazzy/lib/rplidar_ros/rplidar_composition --ros-args -r __node:=rplidar_composition -r __ns:=/robot5 --params-file /tmp/launch_params_2pb7iq8l\n             ├─67187 /opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args -r __node:=robot_state_publisher -r __ns:=/robot5 --params-file /tmp/launch_params_bxmvgya9 --params-file /tmp/launch_params_39on9301 -r /tf:=tf -r /tf_static:=tf_static\n             ├─67188 /usr/bin/python3 /opt/ros/jazzy/lib/joint_state_publisher/joint_state_publisher --ros-args -r __node:=joint_state_publisher -r __ns:=/robot5 --params-file /tmp/launch_params_6z3t519c -r /tf:=tf -r /tf_static:=tf_static\n             ├─67189 /opt/ros/jazzy/lib/diagnostic_aggregator/aggregator_node --ros-args -r __ns:=/robot5 --params-file /tmp/tmpc67eqmdf -r /diagnostics:=diagnostics -r /diagnostics_agg:=diagnostics_agg -r /diagnostics_toplevel_state:=diagnostics_toplevel_state\n             ├─67190 /usr/bin/python3 /opt/ros/jazzy/lib/turtlebot4_diagnostics/diagnostics_updater --ros-args -r __ns:=/robot5 -r /diagnostics:=diagnostics -r /diagnostics_agg:=diagnostics_agg -r /diagnostics_toplevel_state:=diagnostics_toplevel_state\n             └─67540 /opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=oakd_container -r __ns:=/robot5\n\nNov 18 02:01:08 turtlebot4 turtlebot4-start[67165]: [turtlebot4_node-1] [INFO] [1794985268.034189929] [robot5.turtlebot4_node]: OAKD stopped\nNov 18 02:01:08 turtlebot4 turtlebot4-start[67165]: [turtlebot4_node-1] [INFO] [1794985268.034379669] [robot5.turtlebot4_node]: RPLIDAR stopped\nNov 18 02:01:09 turtlebot4 turtlebot4-start[67165]: [turtlebot4_node-1] [INFO] [1794985269.034692386] [robot5.turtlebot4_node]: oakd/stop_camera service available, sending request\nNov 18 02:01:09 turtlebot4 turtlebot4-start[67165]: [component_container-11] [INFO] [1794985269.035345791] [robot5.oakd]: Stopping camera.\nNov 18 02:01:09 turtlebot4 turtlebot4-start[67165]: [turtlebot4_node-1] [INFO] [1794985269.037293783] [robot5.turtlebot4_node]: stop_motor service available, sending request\nNov 18 02:01:09 turtlebot4 turtlebot4-start[67165]: [rplidar_composition-6] [INFO] [1794985269.250739992] [robot5.rplidar_composition]: Stop\nNov 18 02:01:09 turtlebot4 turtlebot4-start[67165]: [turtlebot4_node-1] [INFO] [1794985269.762025183] [robot5.turtlebot4_node]: stop_motor service completed.\nNov 18 02:01:11 turtlebot4 turtlebot4-start[67165]: [component_container-11] [INFO] [1794985271.494231049] [robot5.oakd]: Camera stopped!\nNov 18 02:01:11 turtlebot4 turtlebot4-start[67165]: [turtlebot4_node-1] [INFO] [1794985271.498308939] [robot5.turtlebot4_node]: oakd/stop_camera service got results: Success\nNov 18 02:01:11 turtlebot4 turtlebot4-start[67165]: [turtlebot4_node-1] [INFO] [1794985271.498405753] [robot5.turtlebot4_node]:\n"
+    },
+    "create_services": {
+      "rc": 0,
+      "out": "bash: line 1: rg: command not found\n"
+    },
+    "processes": {
+      "rc": 0,
+      "out": "bash: line 1: rg: command not found\n"
+    },
+    "recent_errors": {
+      "rc": 0,
+      "out": "bash: line 1: rg: command not found\n"
+    },
+    "ros_cli_env": {
+      "rc": 0,
+      "out": "bash: line 1: rg: command not found\n"
+    },
+    "nodes": {
+      "rc": 0,
+      "out": "/launch_ros_67165\n/robot5/_do_not_use/_internal/composite_hazard\n/robot5/_do_not_use/_internal/kinematics_engine\n/robot5/_do_not_use/_internal/mobility\n/robot5/_do_not_use/_internal/stasis\n/robot5/_do_not_use/mobility_monitor\n/robot5/_do_not_use/motion_control\n/robot5/_do_not_use/robot_state\n/robot5/_do_not_use/static_transform\n/robot5/_do_not_use/system_health\n/robot5/_do_not_use/ui_mgr\n/robot5/analyzers\n/robot5/create3_repub\n/robot5/joint_state_publisher\n/robot5/joy_linux_node\n/robot5/oakd\n/robot5/oakd_container\n/robot5/robot_state_publisher\n/robot5/rplidar_composition\n/robot5/teleop_twist_joy_node\n/robot5/turtlebot4_base_node\n/robot5/turtlebot4_diagnostics\n/robot5/turtlebot4_node\n/zenoh_bridge_ros2dds\n"
+    },
+    "super_nodes": {
+      "rc": 0,
+      "out": "/launch_ros_67165\n/robot5/_do_not_use/_internal/composite_hazard\n/robot5/_do_not_use/_internal/kinematics_engine\n/robot5/_do_not_use/_internal/mobility\n/robot5/_do_not_use/_internal/stasis\n/robot5/_do_not_use/mobility_monitor\n/robot5/_do_not_use/motion_control\n/robot5/_do_not_use/robot_state\n/robot5/_do_not_use/static_transform\n/robot5/_do_not_use/system_health\n/robot5/_do_not_use/ui_mgr\n/robot5/analyzers\n/robot5/create3_repub\n/robot5/joint_state_publisher\n/robot5/joy_linux_node\n/robot5/oakd\n/robot5/oakd_container\n/robot5/robot_state_publisher\n/robot5/rplidar_composition\n/robot5/teleop_twist_joy_node\n/robot5/turtlebot4_base_node\n/robot5/turtlebot4_diagnostics\n/robot5/turtlebot4_node\n/zenoh_bridge_ros2dds\n"
+    }
+  }
+}

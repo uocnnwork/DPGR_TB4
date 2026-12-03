@@ -1,0 +1,11 @@
+{"started_utc_ns": 1796206380332579664, "robot_id": "R2", "run_id": "crossrun-r1r2-second-20261202a", "runtime_config": "/home/ubuntu/DPGR_TB4/config/crossrun-r1r2-second-20261202a.yaml"}
+{
+  "ready": true,
+  "issues": [],
+  "robot_id": "R2",
+  "run_id": "crossrun-r1r2-second-20261202a"
+}
+[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/f2_1_ros/2026-12-02-17-13-09-077044-turtlebot4-24545
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [dpgr_agent-1]: process started with pid [24638]
+[INFO] [dpgr_agent-1]: process has finished cleanly [pid 24638]

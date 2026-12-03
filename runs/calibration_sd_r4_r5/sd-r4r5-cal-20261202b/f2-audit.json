@@ -1,0 +1,38 @@
+{
+  "run_id": "sd-r4r5-cal-20261202b",
+  "go_a": "R4",
+  "go_b": "R5",
+  "sd_directions": [
+    {
+      "source": "R4",
+      "target": "R5",
+      "scheduled": 7,
+      "peer_request_received": 6,
+      "response_received_and_matched": 4,
+      "matched_via_mirror": 0,
+      "timeout": 2,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.3333333333333333,
+      "loss_denominator_completed_attempts": 6,
+      "rtt_ms_median": 16197.668400500334,
+      "rtt_ms_max": 17806.61774800319
+    },
+    {
+      "source": "R5",
+      "target": "R4",
+      "scheduled": 7,
+      "peer_request_received": 6,
+      "response_received_and_matched": 2,
+      "matched_via_mirror": 0,
+      "timeout": 4,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.6666666666666666,
+      "loss_denominator_completed_attempts": 6,
+      "rtt_ms_median": 13296.749188999456,
+      "rtt_ms_max": 17100.05982399889
+    }
+  ],
+  "client": null,
+  "f2_1_evidence_complete": true,
+  "issues": []
+}

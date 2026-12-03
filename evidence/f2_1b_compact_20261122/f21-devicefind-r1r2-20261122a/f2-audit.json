@@ -1,0 +1,38 @@
+{
+  "run_id": "f21-devicefind-r1r2-20261122a",
+  "go_a": "R1",
+  "go_b": "R2",
+  "sd_directions": [
+    {
+      "source": "R1",
+      "target": "R2",
+      "scheduled": 5,
+      "peer_request_received": 5,
+      "response_received_and_matched": 0,
+      "timeout": 4,
+      "censored_at_run_end": 1,
+      "loss_fraction": 1.0,
+      "loss_denominator_completed_attempts": 4,
+      "rtt_ms_median": null,
+      "rtt_ms_max": null
+    },
+    {
+      "source": "R2",
+      "target": "R1",
+      "scheduled": 7,
+      "peer_request_received": 7,
+      "response_received_and_matched": 4,
+      "timeout": 2,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.3333333333333333,
+      "loss_denominator_completed_attempts": 6,
+      "rtt_ms_median": 15228.066503999798,
+      "rtt_ms_max": 18369.45727999955
+    }
+  ],
+  "client": null,
+  "f2_1_evidence_complete": false,
+  "issues": [
+    "R1->R2: no end-to-end SD exchange"
+  ]
+}

@@ -1,0 +1,3 @@
+run_id,robot,role,status,restore_verified,first_join_request_to_group_s,first_start_to_udp_stable_s,group_to_data_s,invite_request_to_group_s,rejoin_start_to_data_s,rejoin_start_to_group_s,rejoin_start_to_invite_request_s
+tb4-pr-r1r2-20261202-084804,R1,GO,failed,True,,26.518,,,,,
+tb4-pr-r1r2-20261202-084804,R2,Client,failed,True,16.098,26.548,,,,,2.049

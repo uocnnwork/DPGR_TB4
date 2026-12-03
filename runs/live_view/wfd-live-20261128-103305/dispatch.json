@@ -1,0 +1,14 @@
+{
+  "run_id": "wfd-live-20261128-103305",
+  "robots": {
+    "R2": {
+      "stream_unit": "dpgr-live-r2-e7f1b95b-stream",
+      "worker_unit": "dpgr-live-r2-e7f1b95b-worker"
+    },
+    "R5": {
+      "stream_unit": "dpgr-live-r5-e7f1b95b-stream",
+      "worker_unit": "dpgr-live-r5-e7f1b95b-worker"
+    }
+  },
+  "laptop_p2p_info": "/home/nguyenngocuoc/turtlebot4_ws/src/DPGR_TB4/runs/live_view/wfd-live-20261128-103305/laptop-p2p.json"
+}

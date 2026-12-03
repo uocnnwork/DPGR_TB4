@@ -1,0 +1,125 @@
+{
+  "ip": "10.11.57.175",
+  "probe": {
+    "serial": "100000009477a2e3",
+    "hostname": "turtlebot4",
+    "utc_s": 1794985758.586117,
+    "date": {
+      "rc": 0,
+      "out": "2026-11-18T07:09:18+00:00\n"
+    },
+    "boot_id": {
+      "rc": 0,
+      "out": "8253afe8-4b14-4823-a992-2341fbebb33c\n"
+    },
+    "os": {
+      "rc": 0,
+      "out": "PRETTY_NAME=\"Ubuntu 24.04.2 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.2 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo\n"
+    },
+    "kernel": "6.8.0-1031-raspi",
+    "model": "Raspberry Pi 4 Model B Rev 1.5",
+    "ros_env": {
+      "rc": 1,
+      "out": "jazzy\nrmw_cyclonedds_cpp\n0\nFalse\n"
+    },
+    "ros_version": {
+      "rc": 0,
+      "out": "obot5/drive_arc/_action/status\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/drive_distance/_action/feedback\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/drive_distance/_action/status\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/function_calls\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/hazard_detection\npublisher count     : 1\nsubscriber count    : 1\ntopic               : /robot5/hmi/buttons\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/hmi/display\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/hmi/display/message\npublisher count     : 1\nsubscriber count    : 1\ntopic               : /robot5/hmi/led\npublisher count     : 1\nsubscriber count    : 1\ntopic               : /robot5/hmi/led/_battery\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/hmi/led/_comms\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/hmi/led/_motors\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/hmi/led/_power\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/hmi/led/_user1\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/hmi/led/_user2\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/hmi/led/_wifi\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/imu\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/interface_buttons\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/ip\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/joint_states\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/joy\npublisher count     : 2\nsubscriber count    : 2\ntopic               : /robot5/joy/set_feedback\npublisher count     : 1\nsubscriber count    : 1\ntopic               : /robot5/led_animation/_action/feedback\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/led_animation/_action/status\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/mouse\npublisher count     : 1\nsubscriber count    : 1\ntopic               : /robot5/navigate_to_position/_action/feedback\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/navigate_to_position/_action/status\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/oakd/imu/data\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/oakd/rgb/preview/camera_info\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/oakd/rgb/preview/image_raw\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/oakd/rgb/preview/image_raw/compressed\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/oakd/rgb/preview/image_raw/compressedDepth\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/oakd/rgb/preview/image_raw/theora\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/oakd/rgb/preview/image_raw/zstd\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/odom\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/robot_description\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/rotate_angle/_action/feedback\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/rotate_angle/_action/status\npublisher count     : 1\nsubscriber count    : 0\ntopic               : /robot5/scan\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/tf\npublisher count     : 2\nsubscriber count    : 0\ntopic               : /robot5/tf_static\npublisher count     : 2\nsubscriber count    : 0\ntopic               : /robot5/undock/_action/feedback\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/undock/_action/status\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/wall_follow/_action/feedback\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/wall_follow/_action/status\npublisher count     : 2\nsubscriber count    : 1\ntopic               : /robot5/wheel_status\npublisher count     : 2\nsubscriber count    : 2\n/opt/ros/jazzy/lib/python3.12/site-packages/ros2doctor/api/__init__.py: 146: UserWarning: Report entry point PackageReport fails to load: No module named 'catkin_pkg.package'\n/opt/ros/jazzy/lib/python3.12/site-packages/ros2doctor/api/__init__.py: 146: UserWarning: Report entry point PlatformReport fails to load: No module named 'catkin_pkg.package'\n/opt/ros/jazzy/lib/python3.12/site-packages/ros2doctor/api/__init__.py: 146: UserWarning: Report entry point RosdistroReport fails to load: No module named 'catkin_pkg.package'\n"
+    },
+    "tb4_packages": {
+      "rc": 0,
+      "out": "ros-jazzy-turtlebot4-base 2.0.1-2noble.20250624.144243\nros-jazzy-turtlebot4-bringup 2.0.1-2noble.20250625.000822\nros-jazzy-turtlebot4-description 2.1.0-1noble.20250625.000033\nros-jazzy-turtlebot4-diagnostics 2.0.1-2noble.20250624.125859\nros-jazzy-turtlebot4-msgs 2.1.0-1noble.20250527.142447\nros-jazzy-turtlebot4-navigation 2.1.0-1noble.20250624.220031\nros-jazzy-turtlebot4-node 2.1.0-1noble.20250624.143310\nros-jazzy-turtlebot4-robot 2.0.1-2noble.20250625.001918\nros-jazzy-turtlebot4-setup 2.0.3-1noble.20250424.154509\nros-jazzy-turtlebot4-tests 2.0.1-2noble.20250527.150224\n"
+    },
+    "disk": {
+      "rc": 0,
+      "out": "Filesystem     1024-blocks    Used Available Capacity Mounted on\n/dev/mmcblk0p2    30090628 8578300  20269856      30% /\n"
+    },
+    "battery_supply": {
+      "rc": 0,
+      "out": "total 0\n"
+    },
+    "radio": {
+      "driver": {
+        "rc": 0,
+        "out": "/sys/bus/sdio/drivers/brcmfmac\n"
+      },
+      "iw_dev": {
+        "rc": 127,
+        "out": "bash: line 1: iw: command not found\n"
+      },
+      "iw_phy": {
+        "rc": 127,
+        "out": "bash: line 1: iw: command not found\n"
+      },
+      "iw_reg": {
+        "rc": 127,
+        "out": "bash: line 1: iw: command not found\n"
+      },
+      "phy": {
+        "rc": 0,
+        "out": "/sys/devices/platform/soc/fe300000.mmcnr/mmc_host/mmc1/mmc1:0001/mmc1:0001:1/ieee80211/phy0\n"
+      },
+      "wpa_socket": {
+        "rc": 0,
+        "out": "srwxrwx--- 1 root netdev 0 Nov 15 22:39 /run/wpa_supplicant/p2p-dev-wlan0\n"
+      },
+      "nmcli": {
+        "rc": 0,
+        "out": "wlan0:wifi:connected:netplan-wlan0-UET-Wifi-Office-Free 5Ghz\nusb0:ethernet:connected:netplan-usb0\nlo:loopback:connected (externally):lo\np2p-dev-wlan0:wifi-p2p:disconnected:\neth0:ethernet:unavailable:\n"
+      },
+      "uuid": {
+        "rc": 0,
+        "out": "17a49e49-dcf5-3ed7-b087-7ea3318689e4\n"
+      }
+    },
+    "topics": {
+      "rc": 0,
+      "out": "/diagnostics [diagnostic_msgs/msg/DiagnosticArray]\n/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/robot5/battery_state [sensor_msgs/msg/BatteryState]\n/robot5/cmd_audio [irobot_create_msgs/msg/AudioNoteVector]\n/robot5/cmd_lightring [irobot_create_msgs/msg/LightringLeds]\n/robot5/cmd_vel [geometry_msgs/msg/TwistStamped]\n/robot5/cmd_vel_unstamped [geometry_msgs/msg/Twist]\n/robot5/diagnostics [diagnostic_msgs/msg/DiagnosticArray]\n/robot5/diagnostics_agg [diagnostic_msgs/msg/DiagnosticArray]\n/robot5/diagnostics_toplevel_state [diagnostic_msgs/msg/DiagnosticStatus]\n/robot5/dock_status [irobot_create_msgs/msg/DockStatus]\n/robot5/function_calls [std_msgs/msg/String]\n/robot5/hazard_detection [irobot_create_msgs/msg/HazardDetectionVector]\n/robot5/hmi/buttons [turtlebot4_msgs/msg/UserButton]\n/robot5/hmi/display [turtlebot4_msgs/msg/UserDisplay]\n/robot5/hmi/display/message [std_msgs/msg/String]\n/robot5/hmi/led [turtlebot4_msgs/msg/UserLed]\n/robot5/imu [sensor_msgs/msg/Imu]\n/robot5/interface_buttons [irobot_create_msgs/msg/InterfaceButtons]\n/robot5/ip [std_msgs/msg/String]\n/robot5/joint_states [sensor_msgs/msg/JointState]\n/robot5/joy [sensor_msgs/msg/Joy]\n/robot5/joy/set_feedback [sensor_msgs/msg/JoyFeedbackArray]\n/robot5/mouse [irobot_create_msgs/msg/Mouse]\n/robot5/oakd/imu/data [sensor_msgs/msg/Imu]\n/robot5/oakd/rgb/preview/camera_info [sensor_msgs/msg/CameraInfo]\n/robot5/oakd/rgb/preview/image_raw [sensor_msgs/msg/Image]\n/robot5/oakd/rgb/preview/image_raw/compressed [sensor_msgs/msg/CompressedImage]\n/robot5/oakd/rgb/preview/image_raw/compressedDepth [sensor_msgs/msg/CompressedImage]\n/robot5/oakd/rgb/preview/image_raw/theora [theora_image_transport/msg/Packet]\n/robot5/oakd/rgb/preview/image_raw/zstd [sensor_msgs/msg/CompressedImage]\n/robot5/odom [nav_msgs/msg/Odometry]\n/robot5/robot_description [std_msgs/msg/String]\n/robot5/scan [sensor_msgs/msg/LaserScan]\n/robot5/tf [tf2_msgs/msg/TFMessage]\n/robot5/tf_static [tf2_msgs/msg/TFMessage]\n/robot5/wheel_status [irobot_create_msgs/msg/WheelStatus]\n/rosout [rcl_interfaces/msg/Log]\n"
+    },
+    "robot_number": 5,
+    "odom": {
+      "topic": "/robot5/odom",
+      "present": true,
+      "info": {
+        "rc": 0,
+        "out": "Type: nav_msgs/msg/Odometry\n\nPublisher count: 1\n\nNode name: create3_repub\nNode namespace: /robot5\nTopic type: nav_msgs/msg/Odometry\nTopic type hash: RIHS01_3cc97dc7fb7502f8714462c526d369e35b603cfc34d946e3f2eda2766dfec6e0\nEndpoint type: PUBLISHER\nGID: 01.10.47.fa.8c.3f.f5.49.09.a8.85.33.00.00.1f.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (1)\n  Durability: TRANSIENT_LOCAL\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nSubscription count: 0\n\n"
+      },
+      "rate": {
+        "rc": 124,
+        "out": "average rate: 16.035\n\tmin: 0.011s max: 0.104s std dev: 0.02365s window: 17\naverage rate: 17.400\n\tmin: 0.011s max: 0.104s std dev: 0.02186s window: 36\n"
+      },
+      "sample": {
+        "error": "timeout",
+        "out": ""
+      }
+    },
+    "battery": {
+      "topic": "/robot5/battery_state",
+      "present": true,
+      "info": {
+        "rc": 0,
+        "out": "Type: sensor_msgs/msg/BatteryState\n\nPublisher count: 2\n\nNode name: create3_repub\nNode namespace: /robot5\nTopic type: sensor_msgs/msg/BatteryState\nTopic type hash: RIHS01_4bee5dfce981c98faa6828b868307a0a73f992ed0789f374ee96c8f840e69741\nEndpoint type: PUBLISHER\nGID: 01.10.47.fa.8c.3f.f5.49.09.a8.85.33.00.00.17.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (1)\n  Durability: TRANSIENT_LOCAL\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nNode name: zenoh_bridge_ros2dds\nNode namespace: /\nTopic type: sensor_msgs/msg/BatteryState\nTopic type hash: RIHS01_4bee5dfce981c98faa6828b868307a0a73f992ed0789f374ee96c8f840e69741\nEndpoint type: PUBLISHER\nGID: 01.10.81.84.fc.9a.be.9c.96.5c.7c.31.00.00.78.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nSubscription count: 2\n\nNode name: turtlebot4_diagnostics\nNode namespace: /robot5\nTopic type: sensor_msgs/msg/BatteryState\nTopic type hash: RIHS01_4bee5dfce981c98faa6828b868307a0a73f992ed0789f374ee96c8f840e69741\nEndpoint type: SUBSCRIPTION\nGID: 01.10.10.8a.4c.70.0d.dd.51.72.3a.b9.00.00.17.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nNode name: turtlebot4_node\nNode namespace: /robot5\nTopic type: sensor_msgs/msg/BatteryState\nTopic type hash: RIHS01_4bee5dfce981c98faa6828b868307a0a73f992ed0789f374ee96c8f840e69741\nEndpoint type: SUBSCRIPTION\nGID: 01.10.9c.7b.15.1b.b8.83.9f.97.4f.fb.00.00.17.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\n"
+      },
+      "sample": {
+        "error": "timeout",
+        "out": ""
+      }
+    },
+    "scan": {
+      "topic": "/robot5/scan",
+      "present": true,
+      "info": {
+        "rc": 0,
+        "out": "Type: sensor_msgs/msg/LaserScan\n\nPublisher count: 2\n\nNode name: zenoh_bridge_ros2dds\nNode namespace: /\nTopic type: sensor_msgs/msg/LaserScan\nTopic type hash: RIHS01_64c191398013af96509d518dac71d5164f9382553fce5c1f8cca5be7924bd828\nEndpoint type: PUBLISHER\nGID: 01.10.81.84.fc.9a.be.9c.96.5c.7c.31.00.01.09.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nNode name: rplidar_composition\nNode namespace: /robot5\nTopic type: sensor_msgs/msg/LaserScan\nTopic type hash: RIHS01_64c191398013af96509d518dac71d5164f9382553fce5c1f8cca5be7924bd828\nEndpoint type: PUBLISHER\nGID: 01.10.f4.73.70.e0.9c.1a.36.77.4b.79.00.00.17.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (10)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nSubscription count: 1\n\nNode name: turtlebot4_diagnostics\nNode namespace: /robot5\nTopic type: sensor_msgs/msg/LaserScan\nTopic type hash: RIHS01_64c191398013af96509d518dac71d5164f9382553fce5c1f8cca5be7924bd828\nEndpoint type: SUBSCRIPTION\nGID: 01.10.10.8a.4c.70.0d.dd.51.72.3a.b9.00.00.1a.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\n"
+      },
+      "sample": {
+        "rc": 0,
+        "out": "stamp:\n  sec: 1794985813\n  nanosec: 835770442\nframe_id: rplidar_link\n---\n"
+      }
+    },
+    "actions": {
+      "rc": 0,
+      "out": "/robot5/_do_not_use/audio_note_sequence [irobot_create_msgs/action/AudioNoteSequence]\n/robot5/_do_not_use/dock [irobot_create_msgs/action/Dock]\n/robot5/_do_not_use/drive_arc [irobot_create_msgs/action/DriveArc]\n/robot5/_do_not_use/drive_distance [irobot_create_msgs/action/DriveDistance]\n/robot5/_do_not_use/led_animation [irobot_create_msgs/action/LedAnimation]\n/robot5/_do_not_use/navigate_to_position [irobot_create_msgs/action/NavigateToPosition]\n/robot5/_do_not_use/rotate_angle [irobot_create_msgs/action/RotateAngle]\n/robot5/_do_not_use/undock [irobot_create_msgs/action/Undock]\n/robot5/_do_not_use/wall_follow [irobot_create_msgs/action/WallFollow]\n/robot5/audio_note_sequence [irobot_create_msgs/action/AudioNoteSequence]\n/robot5/dock [irobot_create_msgs/action/Dock]\n/robot5/drive_arc [irobot_create_msgs/action/DriveArc]\n/robot5/drive_distance [irobot_create_msgs/action/DriveDistance]\n/robot5/led_animation [irobot_create_msgs/action/LedAnimation]\n/robot5/navigate_to_position [irobot_create_msgs/action/NavigateToPosition]\n/robot5/rotate_angle [irobot_create_msgs/action/RotateAngle]\n/robot5/undock [irobot_create_msgs/action/Undock]\n/robot5/wall_follow [irobot_create_msgs/action/WallFollow]\n"
+    }
+  }
+}

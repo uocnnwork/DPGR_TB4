@@ -1,0 +1,15 @@
+{
+  "run_id": "sd-r1r5-listen11-c-20261128",
+  "runtime_sha256": "a45e4ab23a342574d686d9bedb6fb192d7d883142c6e775ee36b687dc89e92e1",
+  "code_sha256": "9847185c33fd7bf9e44b232ec4af39497ac9459ae2c0ea558407eb41a65fe5e5",
+  "robots": {
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/sd-r1r5-listen11-c-20261128.yaml\", \"runtime_sha256\": \"a45e4ab23a342574d686d9bedb6fb192d7d883142c6e775ee36b687dc89e92e1\", \"code_sha256\": \"9847185c33fd7bf9e44b232ec4af39497ac9459ae2c0ea558407eb41a65fe5e5\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/sd-r1r5-listen11-c-20261128-R1.json\"}\r\n"
+    },
+    "R5": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot_id\": \"R5\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/sd-r1r5-listen11-c-20261128.yaml\", \"runtime_sha256\": \"a45e4ab23a342574d686d9bedb6fb192d7d883142c6e775ee36b687dc89e92e1\", \"code_sha256\": \"9847185c33fd7bf9e44b232ec4af39497ac9459ae2c0ea558407eb41a65fe5e5\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/sd-r1r5-listen11-c-20261128-R5.json\"}\r\n"
+    }
+  }
+}

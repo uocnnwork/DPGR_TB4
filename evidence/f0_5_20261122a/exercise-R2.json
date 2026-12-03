@@ -1,0 +1,65 @@
+{
+  "robot_id": "R2",
+  "stage": "exercise",
+  "run_id": "f05-20261122a",
+  "started_utc_ns": 1795341869519186480,
+  "disconnect": {
+    "expected_ssh_drop": "TimeoutError"
+  },
+  "after": {
+    "restore": {
+      "robot_id": "R2",
+      "run_id": "f05-20261122a",
+      "serial": "100000007cf13c87",
+      "started_utc_ns": 1795341891548871342,
+      "commands": {
+        "stop_find": {
+          "rc": 0,
+          "out": "OK\n"
+        },
+        "cancel": {
+          "rc": 0,
+          "out": "FAIL\n"
+        },
+        "p2p_managed": {
+          "rc": 0,
+          "out": ""
+        },
+        "wlan_managed": {
+          "rc": 0,
+          "out": ""
+        },
+        "up": {
+          "rc": 0,
+          "out": "Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/15)\n"
+        },
+        "uuid_after": {
+          "rc": 0,
+          "out": "17a49e49-dcf5-3ed7-b087-7ea3318689e4\n"
+        },
+        "ipv4_after": {
+          "rc": 0,
+          "out": "[{\"ifindex\":4,\"ifname\":\"wlan0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"fq_codel\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.11.57.172\",\"prefixlen\":20,\"broadcast\":\"10.11.63.255\",\"scope\":\"global\",\"noprefixroute\":true,\"label\":\"wlan0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]}]\n"
+        }
+      },
+      "iw_verified": true,
+      "new_p2p_interfaces_remaining": [],
+      "txpower": {
+        "baseline_dbm": 31.0,
+        "before_dbm": 31.0,
+        "commands": [],
+        "after_dbm": 31.0,
+        "verified": true
+      },
+      "passed": true,
+      "finished_utc_ns": 1795341899876085666
+    },
+    "ssh_reachable": true,
+    "uuid": "17a49e49-dcf5-3ed7-b087-7ea3318689e4",
+    "ip": "wlan0            UP             10.11.57.172/20",
+    "txpower_dbm": 31.0,
+    "boot_id": "ec323565-4eed-457f-b37c-e9a5ca13bde3"
+  },
+  "passed": true,
+  "finished_utc_ns": 1795341904780684787
+}

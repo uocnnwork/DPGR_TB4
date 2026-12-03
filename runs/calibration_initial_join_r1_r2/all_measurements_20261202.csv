@@ -1,0 +1,7 @@
+run_id,robot,role,status,restore_verified,attempt_to_join_request_s,attempt_to_udp_stable_s,go_create_to_group_s,go_create_to_ip_s,go_create_to_udp_stable_s,group_to_ip_s,ip_to_udp_stable_s,join_request_to_group_s,join_request_to_ip_s,join_request_to_udp_stable_s
+tb4-t32-range-20261202-080109,R1,GO,passed,True,,,0.206,0.341,29.1,,,,,
+tb4-t32-range-20261202-080109,R2,Client,passed,True,0.24,28.341,,,,0.406,1.189,26.505,26.911,28.101
+tb4-t32-range-20261202-080527,R1,GO,passed,True,,,0.239,0.373,28.52,,,,,
+tb4-t32-range-20261202-080527,R2,Client,passed,True,0.293,27.907,,,,0.097,1.157,26.361,26.458,27.614
+tb4-t32-range-20261202-081804,R1,GO,passed,True,,,0.244,0.372,27.509,,,,,
+tb4-t32-range-20261202-081804,R2,Client,passed,True,0.301,27.44,,,,0.096,1.15,25.893,25.988,27.138

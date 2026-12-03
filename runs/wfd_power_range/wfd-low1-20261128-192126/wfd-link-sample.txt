@@ -1,0 +1,8 @@
+ubuntu@10.11.57.171's  
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+eth0             DOWN           
+usb0             UP             192.168.186.3/24 fe80::80be:51ff:fe9e:c56c/64 
+wlan0            UP             10.11.57.171/20 fe80::da3a:ddff:fe71:cfd6/64 
+command failed: No such device (-19)
+command failed: No such device (-19)
+ping: SO_BINDTODEVICE p2p-wlan0-0: No such device

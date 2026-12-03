@@ -1,0 +1,36 @@
+{
+  "run_id": "hw-pbc-r1r2-20261202a",
+  "robot_id": "R2",
+  "started_utc_ns": 1796216162945293542,
+  "steps": {
+    "shared_supplicant": [
+      0,
+      ""
+    ],
+    "wlan_managed": [
+      0,
+      ""
+    ],
+    "p2p_managed": [
+      0,
+      ""
+    ],
+    "uuid_after": [
+      0,
+      "17a49e49-dcf5-3ed7-b087-7ea3318689e4"
+    ],
+    "ipv4_after": [
+      0,
+      "[{\"ifindex\":4,\"ifname\":\"wlan0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"fq_codel\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.11.57.172\",\"prefixlen\":20,\"broadcast\":\"10.11.63.255\",\"scope\":\"global\",\"noprefixroute\":true,\"label\":\"wlan0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]}]"
+    ]
+  },
+  "txpower": {
+    "baseline_dbm": 31.0,
+    "before_dbm": 31.0,
+    "commands": [],
+    "after_dbm": 31.0,
+    "verified": true
+  },
+  "verified": true,
+  "finished_utc_ns": 1796216163300082159
+}

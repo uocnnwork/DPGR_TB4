@@ -1,0 +1,36 @@
+[
+  [
+    1,
+    {
+      "audit": {
+        "rc": 0,
+        "out": "{\"robot\": 1, \"ready_for_pose_review\": false, \"issues\": [\"scan_missing\", \"odom_missing\", \"amcl_pose_missing\", \"tf_map_odom_missing\", \"tf_odom_base_link_missing\"], \"observations\": {}}\n"
+      },
+      "clock": {
+        "rc": 0,
+        "out": "NTPSynchronized=yes\nTimeUSec=Fri 2026-11-20 17:20:10 +07\n"
+      },
+      "battery": {
+        "rc": 124,
+        "out": ""
+      }
+    }
+  ],
+  [
+    5,
+    {
+      "audit": {
+        "rc": 0,
+        "out": "{\"robot\": 5, \"ready_for_pose_review\": false, \"issues\": [\"amcl_pose_missing\", \"tf_map_odom_missing\"], \"observations\": {\"odom\": {\"received_wall_s\": 1795170006.1602354, \"stamp_s\": 1795170006.1215968, \"frame_id\": \"odom\", \"age_s\": 0.072}, \"scan\": {\"received_wall_s\": 1795170006.133319, \"stamp_s\": 1795170006.1316514, \"frame_id\": \"rplidar_link\", \"age_s\": 0.062}, \"tf_odom_base_link\": {\"received_wall_s\": 1795170006.1558137, \"stamp_s\": 1795170006.1215968, \"frame_id\": \"odom\", \"child_frame_id\": \"base_link\", \"age_s\": 0.072}}}\n"
+      },
+      "clock": {
+        "rc": 0,
+        "out": "NTPSynchronized=yes\nTimeUSec=Fri 2026-11-20 05:20:08 EST\n"
+      },
+      "battery": {
+        "rc": 0,
+        "out": "Some, but not all, publishers are offering QoSDurabilityPolicy.TRANSIENT_LOCAL. Falling back to QoSDurabilityPolicy.VOLATILE as it will connect to all publishers\n1.0\n---\n"
+      }
+    }
+  ]
+]

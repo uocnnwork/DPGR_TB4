@@ -1,0 +1,20 @@
+{
+  "run_id": "wfd-low1-20261128-192126",
+  "robots": {
+    "R2": {
+      "verified": false,
+      "pull": {
+        "rc": 23,
+        "out": "\rubuntu@10.11.57.172's  \r\nrsync: [sender] change_dir \"/home/ubuntu/DPGR_TB4/logs/wfd-low1-20261128-192126/R2\" failed: No such file or directory (2)\r\nrsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1887) [Receiver=3.2.7]\r\nrsync: [Receiver] write error: Broken pipe (32)\r\n"
+      }
+    },
+    "R1": {
+      "verified": false,
+      "pull": {
+        "rc": 23,
+        "out": "\rubuntu@10.11.57.171's  \r\nrsync: [sender] change_dir \"/home/ubuntu/DPGR_TB4/logs/wfd-low1-20261128-192126/R1\" failed: No such file or directory (2)\r\nrsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1887) [Receiver=3.2.7]\r\nrsync: [Receiver] write error: Broken pipe (32)\r\n"
+      }
+    }
+  },
+  "complete": false
+}

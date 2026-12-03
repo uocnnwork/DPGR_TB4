@@ -1,0 +1,39 @@
+{
+  "ip": "10.11.57.173",
+  "probe": {
+    "utc_s": 1794980536.992514,
+    "hostname": "turtlebot4",
+    "serial": "100000001e29ae6f",
+    "ros": {
+      "env": {
+        "rc": 0,
+        "out": "jazzy\nrmw_fastrtps_cpp\n32\n"
+      },
+      "topics": {
+        "rc": 0,
+        "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/rosout [rcl_interfaces/msg/Log]\n"
+      },
+      "actions": {
+        "rc": 0,
+        "out": ""
+      },
+      "nodes": {
+        "rc": 0,
+        "out": "/launch_ros_1472\n/robot3/_do_not_use/_internal/composite_hazard\n/robot3/_do_not_use/_internal/kinematics_engine\n/robot3/_do_not_use/_internal/mobility\n/robot3/_do_not_use/_internal/stasis\n/robot3/_do_not_use/mobility_monitor\n/robot3/_do_not_use/motion_control\n/robot3/_do_not_use/robot_state\n/robot3/_do_not_use/static_transform\n/robot3/_do_not_use/system_health\n/robot3/_do_not_use/ui_mgr\n/robot3/analyzers\n/robot3/create3_repub\n/robot3/joint_state_publisher\n/robot3/joy_linux_node\n/robot3/oakd\n/robot3/oakd_container\n/robot3/robot_state_publisher\n/robot3/rplidar_composition\n/robot3/teleop_twist_joy_node\n/robot3/turtlebot4_base_node\n/robot3/turtlebot4_diagnostics\n/robot3/turtlebot4_node\n"
+      },
+      "services": {
+        "rc": 0,
+        "out": ""
+      },
+      "processes": {
+        "rc": 0,
+        "out": "   1472 /usr/bin/python3 /opt/ros/jazzy/bin/ros2 launch /tmp/turtlebot4.launch.py\n   1510 /opt/ros/jazzy/lib/create3_republisher/create3_republisher --ros-args -r __ns:=/robot3 --params-file /opt/ros/jazzy/share/turtlebot4_bringup/config/republisher.yaml --params-file /tmp/launch_params_5j5f2huv -r cmd_vel:=cmd_vel_unstamped -r cmd_vel_stamped:=cmd_vel\n   1514 /opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args -r __node:=robot_state_publisher -r __ns:=/robot3 --params-file /tmp/launch_params_cwqcg4ge --params-file /tmp/launch_params_c_zm1if9 -r /tf:=tf -r /tf_static:=tf_static\n   1680 /opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=oakd_container -r __ns:=/robot3\n"
+      },
+      "units": {
+        "rc": 0,
+        "out": "turtlebot4.service          loaded active running \"bringup turtlebot4\"\nwebserver.service           loaded active running Create 3 Webserver forwarding service\n"
+      },
+      "camera_topic": null
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "R2": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.172's  \r\nStarting >>> dpgr_tb4\r\nFinished <<< dpgr_tb4 [8.62s]\r\n\r\nSummary: 1 package finished [9.13s]\r\n"
+  },
+  "R1": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.171's  \r\nStarting >>> dpgr_tb4\r\nFinished <<< dpgr_tb4 [11.2s]\r\n\r\nSummary: 1 package finished [12.3s]\r\n"
+  },
+  "R5": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.175's  \r\n[0.747s] ERROR:colcon.colcon_core.package_identification:Exception in package identification extension 'ros' in '/home/ubuntu/DPGR_TB4/src/DPGR_TB4': No module named 'catkin_pkg.package'\r\nTraceback (most recent call last):\r\n  File \"/usr/lib/python3/dist-packages/colcon_core/package_identification/__init__.py\", line 144, in _identify\r\n    retval = extension.identify(_reused_descriptor_instance)\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"/usr/lib/python3/dist-packages/colcon_ros/package_identification/ros.py\", line 55, in identify\r\n    pkg, build_type = get_package_with_build_type(str(desc.path))\r\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"/usr/lib/python3/dist-packages/colcon_ros/package_identification/ros.py\", line 166, in get_package_with_build_type\r\n    pkg = _get_package(path)\r\n          ^^^^^^^^^^^^^^^^^^\r\n  File \"/usr/lib/python3/dist-packages/colcon_ros/package_identification/ros.py\", line 174, in _get_package\r\n    from catkin_pkg.package import has_ros_schema_reference\r\nModuleNotFoundError: No module named 'catkin_pkg.package'\r\n\r\nStarting >>> dpgr_tb4\r\nFinished <<< dpgr_tb4 [7.29s]\r\n\r\nSummary: 1 package finished [8.78s]\r\n"
+  },
+  "R3": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.173's  \r\nStarting >>> dpgr_tb4\r\nFinished <<< dpgr_tb4 [8.19s]\r\n\r\nSummary: 1 package finished [9.08s]\r\n"
+  },
+  "R4": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.174's  \r\n[0.705s] ERROR:colcon.colcon_core.package_identification:Exception in package identification extension 'ros' in '/home/ubuntu/DPGR_TB4/src/DPGR_TB4': No module named 'catkin_pkg.package'\r\nTraceback (most recent call last):\r\n  File \"/usr/lib/python3/dist-packages/colcon_core/package_identification/__init__.py\", line 144, in _identify\r\n    retval = extension.identify(_reused_descriptor_instance)\r\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"/usr/lib/python3/dist-packages/colcon_ros/package_identification/ros.py\", line 55, in identify\r\n    pkg, build_type = get_package_with_build_type(str(desc.path))\r\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\r\n  File \"/usr/lib/python3/dist-packages/colcon_ros/package_identification/ros.py\", line 166, in get_package_with_build_type\r\n    pkg = _get_package(path)\r\n          ^^^^^^^^^^^^^^^^^^\r\n  File \"/usr/lib/python3/dist-packages/colcon_ros/package_identification/ros.py\", line 174, in _get_package\r\n    from catkin_pkg.package import has_ros_schema_reference\r\nModuleNotFoundError: No module named 'catkin_pkg.package'\r\n\r\nStarting >>> dpgr_tb4\r\nFinished <<< dpgr_tb4 [7.33s]\r\n\r\nSummary: 1 package finished [8.77s]\r\n"
+  }
+}

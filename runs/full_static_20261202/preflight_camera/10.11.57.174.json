@@ -1,0 +1,35 @@
+{
+  "ip": "10.11.57.174",
+  "probe": {
+    "robot_id": "R4",
+    "serial": "100000006fcd8c34",
+    "env": {
+      "rc": 0,
+      "out": "rmw_cyclonedds_cpp\n0\n\nTrue\n"
+    },
+    "usb": {
+      "rc": 0,
+      "out": "Bus 001 Device 010: ID 03e7:2485 Intel Movidius MyriadX\n"
+    },
+    "camera_process": {
+      "rc": 0,
+      "out": " 100279 /opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=oakd_container -r __ns:=/robot4\n"
+    },
+    "camera_topics": {
+      "rc": 0,
+      "out": "/robot4/oakd/rgb/preview/image_raw [sensor_msgs/msg/Image]\n"
+    },
+    "camera_info": {
+      "rc": 0,
+      "out": "Type: sensor_msgs/msg/Image\n\nPublisher count: 1\n\nNode name: zenoh_bridge_ros2dds\nNode namespace: /\nTopic type: sensor_msgs/msg/Image\nTopic type hash: RIHS01_d31d41a9a4c4bc8eae9be757b0beed306564f7526c88ea6a4588fb9582527d47\nEndpoint type: PUBLISHER\nGID: 01.10.56.3d.9e.b0.57.14.6b.b5.d2.59.00.20.a1.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nSubscription count: 1\n\nNode name: turtlebot4_diagnostics\nNode namespace: /robot4\nTopic type: sensor_msgs/msg/Image\nTopic type hash: RIHS01_d31d41a9a4c4bc8eae9be757b0beed306564f7526c88ea6a4588fb9582527d47\nEndpoint type: SUBSCRIPTION\nGID: 01.10.2c.0b.3b.11.ba.1b.15.4d.27.13.00.00.1b.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\n"
+    },
+    "camera_services": {
+      "rc": 0,
+      "out": "/robot4/oakd/start_camera [std_srvs/srv/Trigger]\n/robot4/oakd/stop_camera [std_srvs/srv/Trigger]\n"
+    },
+    "sample": {
+      "rc": 0,
+      "out": "{\"samples\": [], \"observed_count\": 0, \"raw_distinct\": 0, \"raw_fps\": null, \"graph_publishers\": [[\"/robot4/oakd/rgb/preview/image_raw\", [\"sensor_msgs/msg/Image\"]], [\"/robot4/oakd/rgb/preview/image_raw/compressed\", [\"sensor_msgs/msg/CompressedImage\"]]]}\n"
+    }
+  }
+}

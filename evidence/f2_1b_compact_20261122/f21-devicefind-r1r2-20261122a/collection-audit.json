@@ -1,0 +1,24 @@
+{
+  "run_id": "f21-devicefind-r1r2-20261122a",
+  "robots": {
+    "R1": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "570c4ec5ff21faee7d004074836c47311e863611c892264f1e17ad8c7a62e2db",
+        "manifest.json": "1305762a4f8592f90ba2e3ccb4bc89ad35374ef4c019239de9d598255b82e550",
+        "metrics.jsonl": "75af50f27becf220a9121c7a9743a10b831f3cc0150758bd3201cc869c829d52"
+      }
+    },
+    "R2": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "62add74207b176df5d8412be7226b70e203070f2b926f7bcefb32cf5992b8499",
+        "manifest.json": "e012442fbb7f149716dad5c67393ff363543885fe77f7593d44d658d097ad694",
+        "metrics.jsonl": "7f62ceed8caf02979c112bee99f50f0b43b412edf1ba9e9e8c7c2d568c34474b"
+      }
+    }
+  },
+  "complete": true
+}

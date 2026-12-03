@@ -1,0 +1,10 @@
+{
+  "ip": "10.11.57.175",
+  "probe": {
+    "rc": 0,
+    "stdout": "{\"serial\": \"100000009477a2e3\", \"robot_number\": 5, \"action\": \"/robot5/drive_distance\", \"server_available\": true}\n",
+    "stderr": "",
+    "os": "PRETTY_NAME=\"Ubuntu 24.04.2 LTS\"",
+    "packages": "ros-jazzy-turtlebot4-robot 2.0.1-2noble.20250625.001918\nros-jazzy-turtlebot4-setup 2.0.3-1noble.20250424.154509\n"
+  }
+}

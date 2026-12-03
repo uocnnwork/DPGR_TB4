@@ -1,0 +1,9 @@
+[Unit]
+Description=Watch for DPGR pilot stop requested from wired web UI
+
+[Path]
+PathExists=/home/pi5/DPGR_TB4/state/pi5-stop-request.json
+Unit=dpgr-pi5-stop.service
+
+[Install]
+WantedBy=multi-user.target

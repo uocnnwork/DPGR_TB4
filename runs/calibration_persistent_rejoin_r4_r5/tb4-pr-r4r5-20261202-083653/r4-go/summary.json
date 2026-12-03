@@ -1,0 +1,14 @@
+{
+  "status": "failed",
+  "role": "go",
+  "final_role": "go",
+  "acceptance": "persistent_rejoin",
+  "run_id": "tb4-pr-r4r5-20261202-083653",
+  "reason": "Initial UDP was not healthy at scheduled rejoin",
+  "switched": false,
+  "pre_stats": null,
+  "pre_passed": false,
+  "promotion_received": false,
+  "promote_attempts": 0,
+  "restore_verified": true
+}

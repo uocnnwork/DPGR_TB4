@@ -1,0 +1,24 @@
+{
+  "run_id": "f21-compact-r1r2-20261122a",
+  "robots": {
+    "R1": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "51913a8b0f00726de95790a7b5f5b51826a811c747269e164b4cb7fe6e9c8725",
+        "manifest.json": "140ef82cb58ed2d57829ac477c341f21b497bc174406fd85c59acef3197c9b9d",
+        "metrics.jsonl": "770575c6a3a0e20adb6232dabe0836620af8a21a183b40d8e8ce1c1adbe01fe0"
+      }
+    },
+    "R2": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "5cdf82b655f61ce2d7e9d9039dee399be807b8c9bbbe5e5665ae259ace42bc2f",
+        "manifest.json": "af7ea922a646f3ffb4e7b465814d7ccdfb998ecd1f972acc9422458559505562",
+        "metrics.jsonl": "f6bba671bf6d16f3e4708fc85277ca333a2fcfa4ac13b33e3b5d2a7312953aa0"
+      }
+    }
+  },
+  "complete": true
+}

@@ -1,0 +1,24 @@
+{
+  "run_id": "wfd-low1-20261128-194057",
+  "robots": {
+    "R2": {
+      "verified": true,
+      "restored": true,
+      "hashes": {
+        "metrics.jsonl": "819dcbf6923a285e8c13180fd4c5e4740c283fb3f2516d1ec7ab6d2624fbc892",
+        "events.jsonl": "727602d7381d3e9c310d1d57d642ba4b425d16d53ba768b1e662f98f7f849d67",
+        "manifest.json": "1a5f4fa0602c392acdd55416dbac21893e487633e785618a0c6b51bdce3c0ec2"
+      }
+    },
+    "R1": {
+      "verified": true,
+      "restored": true,
+      "hashes": {
+        "metrics.jsonl": "6762b52789a623eacf594cc33dca9c57217ce94d7b6e366ace2edf0ef8f5d539",
+        "events.jsonl": "a8326e890da8a869446452a61791d6e9a4b1dff76ac34a0010ffb8ede30d9f43",
+        "manifest.json": "5b24175c4d243dba46d4a018cfb8410b9d6392057d996502bfc4bde3924ee735"
+      }
+    }
+  },
+  "complete": true
+}

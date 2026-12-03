@@ -1,0 +1,83 @@
+[INFO] [1795781131.559047007] [robot2.controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1795781131.648609395] [robot2.controller_server]: Creating controller server
+[INFO] [1795781131.900333015] [robot2.local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1795781131.902626576] [robot2.local_costmap.local_costmap]: Creating Costmap
+[INFO] [1795781135.453461461] [robot2.controller_server]: Configuring controller interface
+[INFO] [1795781135.453603589] [robot2.controller_server]: getting progress checker plugins..
+[INFO] [1795781135.457334834] [robot2.controller_server]: getting goal checker plugins..
+[INFO] [1795781135.459061422] [robot2.controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1795781135.459319881] [robot2.local_costmap.local_costmap]: Configuring
+[INFO] [1795781135.534623576] [robot2.local_costmap.local_costmap]: Using plugin "static_layer"
+[INFO] [1795781135.569759429] [robot2.local_costmap.local_costmap]: Subscribing to the map topic (/robot2/map) with transient local durability
+[INFO] [1795781135.586294518] [robot2.local_costmap.local_costmap]: Initialized plugin "static_layer"
+[INFO] [1795781135.586843178] [robot2.local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1795781135.602952161] [robot2.local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1795781135.757336369] [robot2.local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1795781135.757517015] [robot2.local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1795781135.779126016] [robot2.local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1795781135.984939522] [robot2.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1795781135.992149479] [robot2.local_costmap.local_costmap]: StaticLayer: Resizing static layer to 374 X 561 at 0.050000 m/pix
+[INFO] [1795781135.992594565] [robot2.controller_server]: Controller Server has progress_checker  progress checkers available.
+[INFO] [1795781136.000039001] [robot2.controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1795781136.016458591] [robot2.controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1795781136.028820386] [robot2.controller_server]: Created controller : FollowPath of type nav2_mppi_controller::MPPIController
+[INFO] [1795781136.092648274] [robot2.controller_server]: Controller period is equal to model dt. Control sequence shifting is ON
+[INFO] [1795781136.110393161] [robot2.controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[INFO] [1795781136.110594214] [robot2.controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[INFO] [1795781136.134048801] [robot2.controller_server]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1795781136.136736061] [robot2.controller_server]: Critic loaded : mppi::critics::CostCritic
+[INFO] [1795781136.146380114] [robot2.controller_server]: GoalCritic instantiated with 1 power and 5.000000 weight.
+[INFO] [1795781136.146548890] [robot2.controller_server]: Critic loaded : mppi::critics::GoalCritic
+[INFO] [1795781136.154628502] [robot2.controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, and 0.500000 angular threshold.
+[INFO] [1795781136.154791277] [robot2.controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[INFO] [1795781136.182074386] [robot2.controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 14.000000 weight
+[INFO] [1795781136.182248310] [robot2.controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[INFO] [1795781136.195692515] [robot2.controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[INFO] [1795781136.222204172] [robot2.controller_server]: PathAngleCritic instantiated with 1 power and 2.000000 weight. Mode set to: Forward Preference
+[INFO] [1795781136.223205510] [robot2.controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[INFO] [1795781136.236140574] [robot2.controller_server]: PreferForwardCritic instantiated with 1 power and 5.000000 weight.
+[INFO] [1795781136.236302146] [robot2.controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[INFO] [1795781136.244671699] [robot2.controller_server]: Optimizer reset
+[INFO] [1795781136.287894035] [MPPIController]: Configured MPPI Controller: FollowPath
+[INFO] [1795781136.288002033] [robot2.controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1795781142.269791163] [robot2.controller_server]: Activating
+[INFO] [1795781142.270187898] [robot2.local_costmap.local_costmap]: Activating
+[INFO] [1795781142.270292860] [robot2.local_costmap.local_costmap]: Checking transform
+[INFO] [1795781142.270811297] [robot2.local_costmap.local_costmap]: start
+[WARN] [1795781142.653829328] [robot2.controller_server]: Parameter controller_server.verbose not found
+[INFO] [1795781142.655973336] [robot2.controller_server]: Optimizer reset
+[INFO] [1795781142.686388402] [MPPIController]: Activated MPPI Controller: FollowPath
+[INFO] [1795781142.687590867] [robot2.controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1795781144.948623672] [robot2.local_costmap.local_costmap]: Message Filter dropping message: frame 'rplidar_link' at time 1795781144.385 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1795781151.646716932] [robot2.local_costmap.local_costmap]: Message Filter dropping message: frame 'rplidar_link' at time 1795781151.251 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1795781155.406833942] [robot2.local_costmap.local_costmap]: Message Filter dropping message: frame 'rplidar_link' at time 1795781155.070 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[INFO] [1795781268.669509745] [robot2.controller_server]: Received a goal, begin computing control effort.
+[WARN] [1795781268.669696890] [robot2.controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded general_goal_checker . This warning will appear once.
+[WARN] [1795781268.669772482] [robot2.controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[INFO] [1795781269.770091537] [robot2.controller_server]: Passing new path to controller.
+[INFO] [1795781270.770261126] [robot2.controller_server]: Passing new path to controller.
+[INFO] [1795781271.770422308] [robot2.controller_server]: Passing new path to controller.
+[INFO] [1795781272.870078446] [robot2.controller_server]: Passing new path to controller.
+[INFO] [1795781273.870491050] [robot2.controller_server]: Passing new path to controller.
+[INFO] [1795781274.870054388] [robot2.controller_server]: Passing new path to controller.
+[INFO] [1795781275.970066929] [robot2.controller_server]: Passing new path to controller.
+[INFO] [1795781275.995119884] [robot2.controller_server]: Reached the goal!
+[INFO] [1795781275.995940298] [robot2.controller_server]: Optimizer reset
+[INFO] [1795781336.988287989] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781336.988482524] [robot2.controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1795781336.988723983] [robot2.controller_server]: Deactivating
+[INFO] [1795781336.988868870] [MPPIController]: Deactivated MPPI Controller: FollowPath
+[INFO] [1795781336.988936443] [robot2.local_costmap.local_costmap]: Deactivating
+[INFO] [1795781337.277385525] [robot2.controller_server]: Optimizer reset
+[INFO] [1795781337.277569485] [robot2.controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1795781337.378468534] [robot2.controller_server]: Cleaning up
+[INFO] [1795781337.798611281] [MPPIController]: Cleaned up MPPI Controller: FollowPath
+[INFO] [1795781337.798930369] [robot2.local_costmap.local_costmap]: Cleaning up
+[INFO] [1795781337.935563393] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781339.685076920] [robot2.controller_server]: Destroying bond (controller_server) to lifecycle manager.

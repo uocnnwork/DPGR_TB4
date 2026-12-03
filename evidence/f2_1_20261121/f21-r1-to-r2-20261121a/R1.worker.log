@@ -1,0 +1,29 @@
+{"started_utc_ns": 1795251315814398863, "robot_id": "R1", "run_id": "f21-r1-to-r2-20261121a", "runtime_config": "/home/ubuntu/DPGR_TB4/config/f21-r1-to-r2-20261121a.yaml"}
+{
+  "ready": true,
+  "issues": [],
+  "robot_id": "R1",
+  "run_id": "f21-r1-to-r2-20261121a"
+}
+[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/f2_1_ros/2026-11-21-15-55-23-769691-turtlebot4-8980
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [dpgr_agent-1]: process started with pid [9073]
+[dpgr_agent-1] Traceback (most recent call last):
+[dpgr_agent-1]   File "/home/ubuntu/DPGR_TB4/install/dpgr_tb4/lib/dpgr_tb4/dpgr_agent", line 33, in <module>
+[dpgr_agent-1]     sys.exit(load_entry_point('dpgr-tb4', 'console_scripts', 'dpgr_agent')())
+[dpgr_agent-1]              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[dpgr_agent-1]   File "/home/ubuntu/DPGR_TB4/build/dpgr_tb4/dpgr_tb4/agent.py", line 624, in main
+[dpgr_agent-1]     node = Agent()
+[dpgr_agent-1]            ^^^^^^^
+[dpgr_agent-1]   File "/home/ubuntu/DPGR_TB4/build/dpgr_tb4/dpgr_tb4/agent.py", line 114, in __init__
+[dpgr_agent-1]     self.radio.start()
+[dpgr_agent-1]   File "/home/ubuntu/DPGR_TB4/build/dpgr_tb4/dpgr_tb4/radio.py", line 148, in start
+[dpgr_agent-1]     directory = self.private.start()
+[dpgr_agent-1]                 ^^^^^^^^^^^^^^^^^^^^
+[dpgr_agent-1]   File "/home/ubuntu/DPGR_TB4/build/dpgr_tb4/dpgr_tb4/private_wfd.py", line 86, in start
+[dpgr_agent-1]     uuid, management_ip = self._preflight()
+[dpgr_agent-1]                           ^^^^^^^^^^^^^^^^^
+[dpgr_agent-1]   File "/home/ubuntu/DPGR_TB4/build/dpgr_tb4/dpgr_tb4/private_wfd.py", line 61, in _preflight
+[dpgr_agent-1]     raise RuntimeError('private WFD agent must run as root')
+[dpgr_agent-1] RuntimeError: private WFD agent must run as root
+[ERROR] [dpgr_agent-1]: process has died [pid 9073, exit code 1, cmd '/home/ubuntu/DPGR_TB4/install/dpgr_tb4/lib/dpgr_tb4/dpgr_agent --ros-args -r __node:=dpgr_agent --params-file /tmp/launch_params_ied9snu2'].

@@ -1,0 +1,37 @@
+{
+  "run_id": "f1-infra-20261119c",
+  "complete": true,
+  "collection_verified": true,
+  "robots": {
+    "R1": {
+      "valid": true,
+      "rows": 8,
+      "max_sequence": 8,
+      "issues": []
+    },
+    "R2": {
+      "valid": true,
+      "rows": 7,
+      "max_sequence": 7,
+      "issues": []
+    },
+    "R3": {
+      "valid": true,
+      "rows": 8,
+      "max_sequence": 8,
+      "issues": []
+    },
+    "R4": {
+      "valid": true,
+      "rows": 7,
+      "max_sequence": 7,
+      "issues": []
+    },
+    "R5": {
+      "valid": true,
+      "rows": 8,
+      "max_sequence": 8,
+      "issues": []
+    }
+  }
+}

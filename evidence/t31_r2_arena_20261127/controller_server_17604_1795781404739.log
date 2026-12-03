@@ -1,0 +1,71 @@
+[INFO] [1795781405.485989051] [robot2.controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1795781405.533930693] [robot2.controller_server]: Creating controller server
+[INFO] [1795781405.658248588] [robot2.local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1795781405.661476748] [robot2.local_costmap.local_costmap]: Creating Costmap
+[INFO] [1795781409.046268714] [robot2.controller_server]: Configuring controller interface
+[INFO] [1795781409.046447545] [robot2.controller_server]: getting progress checker plugins..
+[INFO] [1795781409.050238141] [robot2.controller_server]: getting goal checker plugins..
+[INFO] [1795781409.058000943] [robot2.controller_server]: Controller frequency set to 10.0000Hz
+[INFO] [1795781409.058236551] [robot2.local_costmap.local_costmap]: Configuring
+[INFO] [1795781409.173668753] [robot2.local_costmap.local_costmap]: Using plugin "static_layer"
+[INFO] [1795781409.200083689] [robot2.local_costmap.local_costmap]: Subscribing to the map topic (/robot2/map) with transient local durability
+[INFO] [1795781409.212900384] [robot2.local_costmap.local_costmap]: Initialized plugin "static_layer"
+[INFO] [1795781409.213049901] [robot2.local_costmap.local_costmap]: Using plugin "voxel_layer"
+[INFO] [1795781409.222972191] [robot2.local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1795781409.317750990] [robot2.local_costmap.local_costmap]: Initialized plugin "voxel_layer"
+[INFO] [1795781409.317870951] [robot2.local_costmap.local_costmap]: Using plugin "inflation_layer"
+[INFO] [1795781409.340771287] [robot2.local_costmap.local_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1795781409.594028200] [robot2.controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1795781409.594328974] [robot2.local_costmap.local_costmap]: StaticLayer: Resizing static layer to 374 X 561 at 0.050000 m/pix
+[INFO] [1795781409.605931945] [robot2.controller_server]: Controller Server has progress_checker  progress checkers available.
+[INFO] [1795781409.623961847] [robot2.controller_server]: Created goal checker : general_goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1795781409.649438870] [robot2.controller_server]: Controller Server has general_goal_checker  goal checkers available.
+[INFO] [1795781409.667562549] [robot2.controller_server]: Created controller : FollowPath of type nav2_mppi_controller::MPPIController
+[INFO] [1795781409.755105965] [robot2.controller_server]: Controller period is equal to model dt. Control sequence shifting is ON
+[INFO] [1795781409.789738011] [robot2.controller_server]: ConstraintCritic instantiated with 1 power and 4.000000 weight.
+[INFO] [1795781409.789941989] [robot2.controller_server]: Critic loaded : mppi::critics::ConstraintCritic
+[INFO] [1795781409.835631273] [robot2.controller_server]: InflationCostCritic instantiated with 1 power and 300.000000 / 0.015000 weights. Critic will collision check based on footprint cost.
+[INFO] [1795781409.835820271] [robot2.controller_server]: Critic loaded : mppi::critics::CostCritic
+[INFO] [1795781409.855161432] [robot2.controller_server]: GoalCritic instantiated with 1 power and 5.000000 weight.
+[INFO] [1795781409.856191363] [robot2.controller_server]: Critic loaded : mppi::critics::GoalCritic
+[INFO] [1795781409.886332470] [robot2.controller_server]: GoalAngleCritic instantiated with 1 power, 3.000000 weight, and 0.500000 angular threshold.
+[INFO] [1795781409.886500190] [robot2.controller_server]: Critic loaded : mppi::critics::GoalAngleCritic
+[INFO] [1795781409.939294562] [robot2.controller_server]: ReferenceTrajectoryCritic instantiated with 1 power and 14.000000 weight
+[INFO] [1795781409.939570503] [robot2.controller_server]: Critic loaded : mppi::critics::PathAlignCritic
+[INFO] [1795781409.968088706] [robot2.controller_server]: Critic loaded : mppi::critics::PathFollowCritic
+[INFO] [1795781409.998340478] [robot2.controller_server]: PathAngleCritic instantiated with 1 power and 2.000000 weight. Mode set to: Forward Preference
+[INFO] [1795781410.000838944] [robot2.controller_server]: Critic loaded : mppi::critics::PathAngleCritic
+[INFO] [1795781410.030307320] [robot2.controller_server]: PreferForwardCritic instantiated with 1 power and 5.000000 weight.
+[INFO] [1795781410.030529872] [robot2.controller_server]: Critic loaded : mppi::critics::PreferForwardCritic
+[INFO] [1795781410.040298591] [robot2.controller_server]: Optimizer reset
+[INFO] [1795781410.103512691] [MPPIController]: Configured MPPI Controller: FollowPath
+[INFO] [1795781410.103611745] [robot2.controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1795781414.772943456] [robot2.controller_server]: Activating
+[INFO] [1795781414.773060750] [robot2.local_costmap.local_costmap]: Activating
+[INFO] [1795781414.773099731] [robot2.local_costmap.local_costmap]: Checking transform
+[INFO] [1795781414.774519138] [robot2.local_costmap.local_costmap]: start
+[ERROR] [1795781415.420524579] [robot2.local_costmap.local_costmap]: StaticLayer: "map" passed to lookupTransform argument target_frame does not exist. 
+[WARN] [1795781415.432398065] [robot2.controller_server]: Parameter controller_server.verbose not found
+[INFO] [1795781415.433173036] [robot2.controller_server]: Optimizer reset
+[INFO] [1795781415.437983471] [MPPIController]: Activated MPPI Controller: FollowPath
+[INFO] [1795781415.438103376] [robot2.controller_server]: Creating bond (controller_server) to lifecycle manager.
+[ERROR] [1795781415.748179811] [robot2.local_costmap.local_costmap]: StaticLayer: "map" passed to lookupTransform argument target_frame does not exist. 
+[ERROR] [1795781416.080625643] [robot2.local_costmap.local_costmap]: StaticLayer: "map" passed to lookupTransform argument target_frame does not exist. 
+[INFO] [1795781461.084694603] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781461.084997413] [robot2.controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1795781461.085262410] [robot2.controller_server]: Deactivating
+[INFO] [1795781461.085426833] [MPPIController]: Deactivated MPPI Controller: FollowPath
+[INFO] [1795781461.085502388] [robot2.local_costmap.local_costmap]: Deactivating
+[INFO] [1795781461.197196808] [robot2.controller_server]: Optimizer reset
+[INFO] [1795781461.197460008] [robot2.controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1795781461.302167079] [robot2.controller_server]: Cleaning up
+[INFO] [1795781461.608516471] [MPPIController]: Cleaned up MPPI Controller: FollowPath
+[INFO] [1795781461.608849133] [robot2.local_costmap.local_costmap]: Cleaning up
+[INFO] [1795781461.641876479] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781464.018315171] [robot2.controller_server]: Destroying bond (controller_server) to lifecycle manager.

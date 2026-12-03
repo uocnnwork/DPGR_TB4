@@ -1,0 +1,196 @@
+{
+  "ip": "10.11.57.175",
+  "probe": {
+    "utc_s": 1794979858.8776274,
+    "hostname": "turtlebot4",
+    "kernel": "6.8.0-1031-raspi",
+    "os_release": "PRETTY_NAME=\"Ubuntu 24.04.2 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.2 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo",
+    "model": "Raspberry Pi 4 Model B Rev 1.5\u0000",
+    "serial": "100000009477a2e3\u0000",
+    "project_dir": "/home/ubuntu/DPGR_TB4",
+    "project_dir_exists": true,
+    "radio": {
+      "ip_json": {
+        "rc": 0,
+        "out": "[{\"ifindex\":1,\"ifname\":\"lo\",\"flags\":[\"LOOPBACK\",\"UP\",\"LOWER_UP\"],\"mtu\":65536,\"qdisc\":\"noqueue\",\"operstate\":\"UNKNOWN\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"loopback\",\"address\":\"00:00:00:00:00:00\",\"broadcast\":\"00:00:00:00:00:00\",\"addr_info\":[{\"family\":\"inet\",\"local\":\"127.0.0.1\",\"prefixlen\":8,\"scope\":\"host\",\"label\":\"lo\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295},{\"family\":\"inet6\",\"local\":\"::1\",\"prefixlen\":128,\"scope\":\"host\",\"noprefixroute\":true,\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]},{\"ifindex\":2,\"ifname\":\"eth0\",\"flags\":[\"NO-CARRIER\",\"BROADCAST\",\"MULTICAST\",\"UP\"],\"mtu\":1500,\"qdisc\":\"mq\",\"operstate\":\"DOWN\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"ether\",\"address\":\"d8:3a:dd:69:aa:98\",\"broadcast\":\"ff:ff:ff:ff:ff:ff\",\"addr_info\":[]},{\"ifindex\":3,\"ifname\":\"usb0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"fq_codel\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"ether\",\"address\":\"82:be:51:9e:c5:6c\",\"broadcast\":\"ff:ff:ff:ff:ff:ff\",\"addr_info\":[{\"family\":\"inet\",\"local\":\"192.168.186.3\",\"prefixlen\":24,\"broadcast\":\"192.168.186.255\",\"scope\":\"global\",\"noprefixroute\":true,\"label\":\"usb0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295},{\"family\":\"inet6\",\"local\":\"fe80::80be:51ff:fe9e:c56c\",\"prefixlen\":64,\"scope\":\"link\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]},{\"ifindex\":4,\"ifname\":\"wlan0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"fq_codel\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"link_type\":\"ether\",\"address\":\"d8:3a:dd:69:aa:99\",\"broadcast\":\"ff:ff:ff:ff:ff:ff\",\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.11.57.175\",\"prefixlen\":20,\"broadcast\":\"10.11.63.255\",\"scope\":\"global\",\"noprefixroute\":true,\"label\":\"wlan0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295},{\"family\":\"inet6\",\"local\":\"fe80::da3a:ddff:fe69:aa99\",\"prefixlen\":64,\"scope\":\"link\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]}]\n"
+      },
+      "nmcli_devices": {
+        "rc": 0,
+        "out": "wlan0:wifi:connected:netplan-wlan0-UET-Wifi-Office-Free 5Ghz\nusb0:ethernet:connected:netplan-usb0\nlo:loopback:connected (externally):lo\np2p-dev-wlan0:wifi-p2p:disconnected:\neth0:ethernet:unavailable:\n"
+      },
+      "wlan_uuid": {
+        "rc": 0,
+        "out": "17a49e49-dcf5-3ed7-b087-7ea3318689e4\n"
+      },
+      "iw_dev": {
+        "error": "FileNotFoundError"
+      },
+      "iw_phy": {
+        "error": "FileNotFoundError"
+      },
+      "iw_reg": {
+        "error": "FileNotFoundError"
+      },
+      "wlan_driver": {
+        "rc": 0,
+        "out": "/sys/bus/sdio/drivers/brcmfmac\n"
+      },
+      "disk": {
+        "rc": 0,
+        "out": "Filesystem     1024-blocks    Used Available Capacity Mounted on\n/dev/mmcblk0p2    30090628 8201332  20646824      29% /\n"
+      },
+      "memory": {
+        "rc": 0,
+        "out": "               total        used        free      shared  buff/cache   available\nMem:            3784         857        2397           3         691        2926\nSwap:              0           0           0\n"
+      },
+      "cpu": {
+        "rc": 0,
+        "out": "processor\t: 0\nBogoMIPS\t: 108.00\nFeatures\t: fp asimd evtstrm crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd08\nCPU revision\t: 3\n\nprocessor\t: 1\nBogoMIPS\t: 108.00\nFeatures\t: fp asimd evtstrm crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd08\nCPU revision\t: 3\n\nprocessor\t: 2\nBogoMIPS\t: 108.00\nFeatures\t: fp asimd evtstrm crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd08\nCPU revision\t: 3\n\nprocessor\t: 3\nBogoMIPS\t: 108.00\nFeatures\t: fp asimd evtstrm crc32 cpuid\nCPU implementer\t: 0x41\nCPU architecture: 8\nCPU variant\t: 0x0\nCPU part\t: 0xd08\nCPU revision\t: 3\n\nRevision\t: c03115\nSerial\t\t: 100000009477a2e3\nModel\t\t: Raspberry Pi 4 Model B Rev 1.5\n"
+      },
+      "wpa_sockets": {
+        "rc": 0,
+        "out": "total 0\ndrwxr-x---  2 root netdev   80 Nov 15 22:39 .\ndrwxr-xr-x 34 root root   1000 Nov 18 00:30 ..\nsrwxrwx---  1 root netdev    0 Nov 15 22:39 p2p-dev-wlan0\nsrwxrwx---  1 root netdev    0 Nov 15 22:39 wlan0\n"
+      }
+    },
+    "ros": {
+      "env": {
+        "rc": 1,
+        "out": "jazzy\nrmw_cyclonedds_cpp\n0\nfile:///etc/turtlebot4/cyclonedds_rpi.xml\n"
+      },
+      "topics": {
+        "rc": 0,
+        "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/robot5/battery_state [sensor_msgs/msg/BatteryState]\n/robot5/cmd_audio [irobot_create_msgs/msg/AudioNoteVector]\n/robot5/cmd_lightring [irobot_create_msgs/msg/LightringLeds]\n/robot5/cmd_vel [geometry_msgs/msg/TwistStamped]\n/robot5/cmd_vel_unstamped [geometry_msgs/msg/Twist]\n/robot5/diagnostics [diagnostic_msgs/msg/DiagnosticArray]\n/robot5/diagnostics_agg [diagnostic_msgs/msg/DiagnosticArray]\n/robot5/diagnostics_toplevel_state [diagnostic_msgs/msg/DiagnosticStatus]\n/robot5/dock_status [irobot_create_msgs/msg/DockStatus]\n/robot5/function_calls [std_msgs/msg/String]\n/robot5/hazard_detection [irobot_create_msgs/msg/HazardDetectionVector]\n/robot5/hmi/buttons [turtlebot4_msgs/msg/UserButton]\n/robot5/hmi/display [turtlebot4_msgs/msg/UserDisplay]\n/robot5/hmi/display/message [std_msgs/msg/String]\n/robot5/hmi/led [turtlebot4_msgs/msg/UserLed]\n/robot5/imu [sensor_msgs/msg/Imu]\n/robot5/interface_buttons [irobot_create_msgs/msg/InterfaceButtons]\n/robot5/ip [std_msgs/msg/String]\n/robot5/joint_states [sensor_msgs/msg/JointState]\n/robot5/joy [sensor_msgs/msg/Joy]\n/robot5/joy/set_feedback [sensor_msgs/msg/JoyFeedbackArray]\n/robot5/mouse [irobot_create_msgs/msg/Mouse]\n/robot5/oakd/rgb/preview/image_raw [sensor_msgs/msg/Image]\n/robot5/odom [nav_msgs/msg/Odometry]\n/robot5/robot_description [std_msgs/msg/String]\n/robot5/scan [sensor_msgs/msg/LaserScan]\n/robot5/tf [tf2_msgs/msg/TFMessage]\n/robot5/tf_static [tf2_msgs/msg/TFMessage]\n/robot5/wheel_status [irobot_create_msgs/msg/WheelStatus]\n/rosout [rcl_interfaces/msg/Log]\n"
+      },
+      "actions": {
+        "rc": 0,
+        "out": "/robot5/_do_not_use/audio_note_sequence [irobot_create_msgs/action/AudioNoteSequence]\n/robot5/_do_not_use/dock [irobot_create_msgs/action/Dock]\n/robot5/_do_not_use/drive_arc [irobot_create_msgs/action/DriveArc]\n/robot5/_do_not_use/drive_distance [irobot_create_msgs/action/DriveDistance]\n/robot5/_do_not_use/led_animation [irobot_create_msgs/action/LedAnimation]\n/robot5/_do_not_use/navigate_to_position [irobot_create_msgs/action/NavigateToPosition]\n/robot5/_do_not_use/rotate_angle [irobot_create_msgs/action/RotateAngle]\n/robot5/_do_not_use/undock [irobot_create_msgs/action/Undock]\n/robot5/_do_not_use/wall_follow [irobot_create_msgs/action/WallFollow]\n/robot5/audio_note_sequence [irobot_create_msgs/action/AudioNoteSequence]\n/robot5/dock [irobot_create_msgs/action/Dock]\n/robot5/drive_arc [irobot_create_msgs/action/DriveArc]\n/robot5/drive_distance [irobot_create_msgs/action/DriveDistance]\n/robot5/led_animation [irobot_create_msgs/action/LedAnimation]\n/robot5/navigate_to_position [irobot_create_msgs/action/NavigateToPosition]\n/robot5/rotate_angle [irobot_create_msgs/action/RotateAngle]\n/robot5/undock [irobot_create_msgs/action/Undock]\n/robot5/wall_follow [irobot_create_msgs/action/WallFollow]\n"
+      },
+      "topics_domain0": {
+        "rc": 0,
+        "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/robot5/battery_state [sensor_msgs/msg/BatteryState]\n/robot5/cmd_audio [irobot_create_msgs/msg/AudioNoteVector]\n/robot5/cmd_lightring [irobot_create_msgs/msg/LightringLeds]\n/robot5/cmd_vel [geometry_msgs/msg/TwistStamped]\n/robot5/cmd_vel_unstamped [geometry_msgs/msg/Twist]\n/robot5/diagnostics [diagnostic_msgs/msg/DiagnosticArray]\n/robot5/diagnostics_agg [diagnostic_msgs/msg/DiagnosticArray]\n/robot5/diagnostics_toplevel_state [diagnostic_msgs/msg/DiagnosticStatus]\n/robot5/dock_status [irobot_create_msgs/msg/DockStatus]\n/robot5/function_calls [std_msgs/msg/String]\n/robot5/hazard_detection [irobot_create_msgs/msg/HazardDetectionVector]\n/robot5/hmi/buttons [turtlebot4_msgs/msg/UserButton]\n/robot5/hmi/display [turtlebot4_msgs/msg/UserDisplay]\n/robot5/hmi/display/message [std_msgs/msg/String]\n/robot5/hmi/led [turtlebot4_msgs/msg/UserLed]\n/robot5/imu [sensor_msgs/msg/Imu]\n/robot5/interface_buttons [irobot_create_msgs/msg/InterfaceButtons]\n/robot5/ip [std_msgs/msg/String]\n/robot5/joint_states [sensor_msgs/msg/JointState]\n/robot5/joy [sensor_msgs/msg/Joy]\n/robot5/joy/set_feedback [sensor_msgs/msg/JoyFeedbackArray]\n/robot5/mouse [irobot_create_msgs/msg/Mouse]\n/robot5/oakd/rgb/preview/image_raw [sensor_msgs/msg/Image]\n/robot5/odom [nav_msgs/msg/Odometry]\n/robot5/robot_description [std_msgs/msg/String]\n/robot5/scan [sensor_msgs/msg/LaserScan]\n/robot5/tf [tf2_msgs/msg/TFMessage]\n/robot5/tf_static [tf2_msgs/msg/TFMessage]\n/robot5/wheel_status [irobot_create_msgs/msg/WheelStatus]\n/rosout [rcl_interfaces/msg/Log]\n"
+      },
+      "topics_domain32": {
+        "rc": 0,
+        "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/rosout [rcl_interfaces/msg/Log]\n"
+      },
+      "camera_header": {
+        "error": "TimeoutExpired"
+      }
+    },
+    "f0_inventory_run": {
+      "rc": 0,
+      "out": "existing evidence retained"
+    },
+    "f0_inventory": {
+      "schema_version": 1,
+      "robot_id": "R5",
+      "observed_hostname": "turtlebot4",
+      "configured_hostname": "turtlebot4",
+      "hostname_mismatch": false,
+      "observed_serial": "100000009477a2e3",
+      "serial_mismatch": false,
+      "utc_unix_s": 1794979769.7982433,
+      "monotonic_s": 3614.316199383,
+      "kernel": "6.8.0-1031-raspi",
+      "network_backend": "NetworkManager",
+      "inventory_complete": true,
+      "management_snapshot_ok": true,
+      "commands": {
+        "os_release": {
+          "available": true,
+          "returncode": 0,
+          "output": "PRETTY_NAME=\"Ubuntu 24.04.2 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.2 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo"
+        },
+        "ros_distro": {
+          "value": "jazzy"
+        },
+        "ros_version": {
+          "available": true,
+          "returncode": 2,
+          "output": "usage: ros2 [-h] [--use-python-default-buffering]\n            Call `ros2 <command> -h` for more detailed usage. ...\nros2: error: unrecognized arguments: --version"
+        },
+        "radio_driver": {
+          "available": true,
+          "returncode": 0,
+          "output": "/sys/bus/sdio/drivers/brcmfmac"
+        },
+        "radio_interface": {
+          "available": true,
+          "returncode": 0,
+          "output": "DEVICE         TYPE      STATE                   CONNECTION                              \nwlan0          wifi      connected               netplan-wlan0-UET-Wifi-Office-Free 5Ghz \nusb0           ethernet  connected               netplan-usb0                            \nlo             loopback  connected (externally)  lo                                      \np2p-dev-wlan0  wifi-p2p  disconnected            --                                      \neth0           ethernet  unavailable             --"
+        },
+        "active_connection_uuid": {
+          "available": true,
+          "returncode": 0,
+          "output": "17a49e49-dcf5-3ed7-b087-7ea3318689e4"
+        },
+        "networkctl_status": {
+          "available": true,
+          "returncode": 0,
+          "output": "systemd-networkd is not running, output might be incomplete.\nFailed to query link bit rates: Unit dbus-org.freedesktop.network1.service not found.\nFailed to query link DHCP leases: Unit dbus-org.freedesktop.network1.service not found.\n● 4: wlan0\n                   Link File: /usr/lib/systemd/network/99-default.link\n                Network File: n/a\n                       State: n/a (unmanaged)\n                Online state: unknown\n                        Type: wlan\n                        Path: platform-fe300000.mmcnr\n                      Driver: brcmfmac\n            Hardware Address: d8:3a:dd:69:aa:99 (Raspberry Pi Trading Ltd)\n                         MTU: 1500 (min: 68, max: 1500)\n                       QDisc: fq_codel\nIPv6 Address Generation Mode: eui64\n          Wi-Fi access point: UET-Wifi-Office-Free 5Ghz (b4:fb:e4:28:aa:8d)\n    Number of Queues (Tx/Rx): 1/1\n                     Address: 10.11.57.175\n                              fe80::da3a:ddff:fe69:aa99\n                     Gateway: 10.11.48.1\n\nNov 15 22:39:57 turtlebot4 systemd-resolved[607]: wlan0: Bus client set default route setting: yes\nNov 15 22:39:57 turtlebot4 systemd-resolved[607]: wlan0: Bus client set DNS server list to: 8.8.8.8, 1.1.1.1"
+        },
+        "iw_interfaces": {
+          "available": false,
+          "returncode": null,
+          "output": ""
+        },
+        "camera_topics": {
+          "available": true,
+          "returncode": 0,
+          "output": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/robot5/battery_state [sensor_msgs/msg/BatteryState]\n/robot5/cmd_audio [irobot_create_msgs/msg/AudioNoteVector]\n/robot5/cmd_lightring [irobot_create_msgs/msg/LightringLeds]\n/robot5/cmd_vel [geometry_msgs/msg/TwistStamped]\n/robot5/cmd_vel_unstamped [geometry_msgs/msg/Twist]\n/robot5/diagnostics [diagnostic_msgs/msg/DiagnosticArray]\n/robot5/diagnostics_agg [diagnostic_msgs/msg/DiagnosticArray]\n/robot5/diagnostics_toplevel_state [diagnostic_msgs/msg/DiagnosticStatus]\n/robot5/dock_status [irobot_create_msgs/msg/DockStatus]\n/robot5/function_calls [std_msgs/msg/String]\n/robot5/hazard_detection [irobot_create_msgs/msg/HazardDetectionVector]\n/robot5/hmi/buttons [turtlebot4_msgs/msg/UserButton]\n/robot5/hmi/display [turtlebot4_msgs/msg/UserDisplay]\n/robot5/hmi/display/message [std_msgs/msg/String]\n/robot5/hmi/led [turtlebot4_msgs/msg/UserLed]\n/robot5/imu [sensor_msgs/msg/Imu]\n/robot5/interface_buttons [irobot_create_msgs/msg/InterfaceButtons]\n/robot5/ip [std_msgs/msg/String]\n/robot5/joint_states [sensor_msgs/msg/JointState]\n/robot5/joy [sensor_msgs/msg/Joy]\n/robot5/joy/set_feedback [sensor_msgs/msg/JoyFeedbackArray]\n/robot5/mouse [irobot_create_msgs/msg/Mouse]\n/robot5/oakd/rgb/preview/image_raw [sensor_msgs/msg/Image]\n/robot5/odom [nav_msgs/msg/Odometry]\n/robot5/robot_description [std_msgs/msg/String]\n/robot5/scan [sensor_msgs/msg/LaserScan]\n/robot5/tf [tf2_msgs/msg/TFMessage]\n/robot5/tf_static [tf2_msgs/msg/TFMessage]\n/robot5/wheel_status [irobot_create_msgs/msg/WheelStatus]\n/rosout [rcl_interfaces/msg/Log]"
+        },
+        "camera_qos": {
+          "available": true,
+          "returncode": 0,
+          "output": "Type: sensor_msgs/msg/Image\n\nPublisher count: 1\n\nNode name: zenoh_bridge_ros2dds\nNode namespace: /\nTopic type: sensor_msgs/msg/Image\nTopic type hash: RIHS01_d31d41a9a4c4bc8eae9be757b0beed306564f7526c88ea6a4588fb9582527d47\nEndpoint type: PUBLISHER\nGID: 01.10.db.06.e6.89.ec.b0.d0.37.c7.c2.00.01.0a.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nSubscription count: 1\n\nNode name: turtlebot4_diagnostics\nNode namespace: /robot5\nTopic type: sensor_msgs/msg/Image\nTopic type hash: RIHS01_d31d41a9a4c4bc8eae9be757b0beed306564f7526c88ea6a4588fb9582527d47\nEndpoint type: SUBSCRIPTION\nGID: 01.10.7b.0b.cd.b8.e6.d3.1d.51.d9.84.00.00.1b.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite"
+        },
+        "nav2_actions": {
+          "available": true,
+          "returncode": 0,
+          "output": "/robot5/_do_not_use/audio_note_sequence [irobot_create_msgs/action/AudioNoteSequence]\n/robot5/_do_not_use/dock [irobot_create_msgs/action/Dock]\n/robot5/_do_not_use/drive_arc [irobot_create_msgs/action/DriveArc]\n/robot5/_do_not_use/drive_distance [irobot_create_msgs/action/DriveDistance]\n/robot5/_do_not_use/led_animation [irobot_create_msgs/action/LedAnimation]\n/robot5/_do_not_use/navigate_to_position [irobot_create_msgs/action/NavigateToPosition]\n/robot5/_do_not_use/rotate_angle [irobot_create_msgs/action/RotateAngle]\n/robot5/_do_not_use/undock [irobot_create_msgs/action/Undock]\n/robot5/_do_not_use/wall_follow [irobot_create_msgs/action/WallFollow]\n/robot5/audio_note_sequence [irobot_create_msgs/action/AudioNoteSequence]\n/robot5/dock [irobot_create_msgs/action/Dock]\n/robot5/drive_arc [irobot_create_msgs/action/DriveArc]\n/robot5/drive_distance [irobot_create_msgs/action/DriveDistance]\n/robot5/led_animation [irobot_create_msgs/action/LedAnimation]\n/robot5/navigate_to_position [irobot_create_msgs/action/NavigateToPosition]\n/robot5/rotate_angle [irobot_create_msgs/action/RotateAngle]\n/robot5/undock [irobot_create_msgs/action/Undock]\n/robot5/wall_follow [irobot_create_msgs/action/WallFollow]"
+        },
+        "tf_topics": {
+          "available": true,
+          "returncode": 0,
+          "output": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/robot5/battery_state [sensor_msgs/msg/BatteryState]\n/robot5/cmd_audio [irobot_create_msgs/msg/AudioNoteVector]\n/robot5/cmd_lightring [irobot_create_msgs/msg/LightringLeds]\n/robot5/cmd_vel [geometry_msgs/msg/TwistStamped]\n/robot5/cmd_vel_unstamped [geometry_msgs/msg/Twist]\n/robot5/diagnostics [diagnostic_msgs/msg/DiagnosticArray]\n/robot5/diagnostics_agg [diagnostic_msgs/msg/DiagnosticArray]\n/robot5/diagnostics_toplevel_state [diagnostic_msgs/msg/DiagnosticStatus]\n/robot5/dock_status [irobot_create_msgs/msg/DockStatus]\n/robot5/function_calls [std_msgs/msg/String]\n/robot5/hazard_detection [irobot_create_msgs/msg/HazardDetectionVector]\n/robot5/hmi/buttons [turtlebot4_msgs/msg/UserButton]\n/robot5/hmi/display [turtlebot4_msgs/msg/UserDisplay]\n/robot5/hmi/display/message [std_msgs/msg/String]\n/robot5/hmi/led [turtlebot4_msgs/msg/UserLed]\n/robot5/imu [sensor_msgs/msg/Imu]\n/robot5/interface_buttons [irobot_create_msgs/msg/InterfaceButtons]\n/robot5/ip [std_msgs/msg/String]\n/robot5/joint_states [sensor_msgs/msg/JointState]\n/robot5/joy [sensor_msgs/msg/Joy]\n/robot5/joy/set_feedback [sensor_msgs/msg/JoyFeedbackArray]\n/robot5/mouse [irobot_create_msgs/msg/Mouse]\n/robot5/oakd/rgb/preview/image_raw [sensor_msgs/msg/Image]\n/robot5/odom [nav_msgs/msg/Odometry]\n/robot5/robot_description [std_msgs/msg/String]\n/robot5/scan [sensor_msgs/msg/LaserScan]\n/robot5/tf [tf2_msgs/msg/TFMessage]\n/robot5/tf_static [tf2_msgs/msg/TFMessage]\n/robot5/wheel_status [irobot_create_msgs/msg/WheelStatus]\n/rosout [rcl_interfaces/msg/Log]"
+        },
+        "pose_sample": {
+          "available": true,
+          "returncode": 1,
+          "output": "WARNING: topic [/unset] does not appear to be published yet\nCould not determine the type for the passed topic"
+        },
+        "battery_topic": {
+          "available": true,
+          "returncode": 0,
+          "output": "Type: sensor_msgs/msg/BatteryState\n\nPublisher count: 2\n\nNode name: create3_repub\nNode namespace: /robot5\nTopic type: sensor_msgs/msg/BatteryState\nTopic type hash: RIHS01_4bee5dfce981c98faa6828b868307a0a73f992ed0789f374ee96c8f840e69741\nEndpoint type: PUBLISHER\nGID: 01.10.35.7d.d3.ff.fa.a7.72.5a.6d.66.00.00.17.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (1)\n  Durability: TRANSIENT_LOCAL\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nNode name: zenoh_bridge_ros2dds\nNode namespace: /\nTopic type: sensor_msgs/msg/BatteryState\nTopic type hash: RIHS01_4bee5dfce981c98faa6828b868307a0a73f992ed0789f374ee96c8f840e69741\nEndpoint type: PUBLISHER\nGID: 01.10.db.06.e6.89.ec.b0.d0.37.c7.c2.00.00.7d.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nSubscription count: 2\n\nNode name: turtlebot4_diagnostics\nNode namespace: /robot5\nTopic type: sensor_msgs/msg/BatteryState\nTopic type hash: RIHS01_4bee5dfce981c98faa6828b868307a0a73f992ed0789f374ee96c8f840e69741\nEndpoint type: SUBSCRIPTION\nGID: 01.10.7b.0b.cd.b8.e6.d3.1d.51.d9.84.00.00.17.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nNode name: turtlebot4_node\nNode namespace: /robot5\nTopic type: sensor_msgs/msg/BatteryState\nTopic type hash: RIHS01_4bee5dfce981c98faa6828b868307a0a73f992ed0789f374ee96c8f840e69741\nEndpoint type: SUBSCRIPTION\nGID: 01.10.ad.e1.41.63.83.05.2c.59.df.3e.00.00.17.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite"
+        },
+        "battery_sample": {
+          "available": true,
+          "returncode": 0,
+          "output": "Some, but not all, publishers are offering QoSDurabilityPolicy.TRANSIENT_LOCAL. Falling back to QoSDurabilityPolicy.VOLATILE as it will connect to all publishers\nheader:\n  stamp:\n    sec: 1794979769\n    nanosec: 199575458\n  frame_id: ''\nvoltage: 16.47800064086914\ntemperature: 32.95000076293945\ncurrent: 0.6430000066757202\ncharge: 1.8539999723434448\ncapacity: 1.937000036239624\ndesign_capacity: 1.937000036239624\npercentage: 0.9599999785423279\npower_supply_status: 0\npower_supply_health: 0\npower_supply_technology: 0\npresent: true\ncell_voltage: []\ncell_temperature: []\nlocation: ''\nserial_number: ''\n---"
+        },
+        "disk": {
+          "available": true,
+          "returncode": 0,
+          "output": "Filesystem     1024-blocks    Used Available Capacity Mounted on\n/dev/mmcblk0p2    30090628 8201296  20646860      29% /"
+        },
+        "memory": {
+          "available": true,
+          "returncode": 0,
+          "output": "total        used        free      shared  buff/cache   available\nMem:            3784         855        2400           3         690        2929\nSwap:              0           0           0"
+        },
+        "cpu_model": {
+          "available": true,
+          "returncode": 0,
+          "output": "Raspberry Pi 4 Model B Rev 1.5\u0000"
+        },
+        "board_serial": {
+          "available": true,
+          "returncode": 0,
+          "output": "100000009477a2e3\u0000"
+        }
+      },
+      "ready_for_radio_trial": false
+    }
+  }
+}

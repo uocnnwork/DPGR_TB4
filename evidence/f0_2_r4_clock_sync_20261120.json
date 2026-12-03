@@ -1,0 +1,10 @@
+{
+  "host_before_epoch_s": 1795160976.7387233,
+  "remote_ip": "10.11.57.174",
+  "expected_serial": "100000006fcd8c34",
+  "remote_before_text": "\r\n",
+  "host_sent_epoch_s": 1795160978.1832054,
+  "host_after_epoch_s": 1795160979.28433,
+  "remote_result": "\r\nFri Nov 20 07:49:38 UTC 2026\r\nAFTER=2026-11-20T07:49:38+00:00\r\nEPOCH=1795160978.210757696\r\nNTP=yes\r\nNTPSynchronized=no\r\nConnection to 10.11.57.174 closed.\r\r\n",
+  "ssh_exit": 0
+}

@@ -1,0 +1,12 @@
+{
+  "robot_id": "R1",
+  "files": {
+    "dpgr_tb4/agent.py": "02c2a44049dec9333f43652da4bd3ddd1bbef76bb1ef1566005981544eceebd1",
+    "dpgr_tb4/telemetry.py": "a9b238a933bb35ad8bb7c08817547cb39cde25937221441d73b7b87d5a30ac29"
+  },
+  "build": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.171's  \r\n{\"rc\": 0, \"tail\": \"Starting >>> dpgr_tb4\\nFinished <<< dpgr_tb4 [6.07s]\\n\\nSummary: 1 package finished [6.75s]\\n\"}\r\n"
+  },
+  "passed": true
+}

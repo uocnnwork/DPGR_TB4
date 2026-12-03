@@ -1,0 +1,22 @@
+{
+  "R1": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.171's  \r\n{\"refused\": true, \"seq\": [1, 2], \"failure_reason\": \"injected_write_failure\", \"path\": \"/home/ubuntu/DPGR_TB4/logs/f1_5_static_probe/f15-logger-20261122a/R1\"}\r\nDPGR TELEMETRY FAILURE R1: injected_write_failure; refusing new image jobs\r\n"
+  },
+  "R2": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.172's  \r\n{\"refused\": true, \"seq\": [1, 2], \"failure_reason\": \"injected_write_failure\", \"path\": \"/home/ubuntu/DPGR_TB4/logs/f1_5_static_probe/f15-logger-20261122a/R2\"}\r\nDPGR TELEMETRY FAILURE R2: injected_write_failure; refusing new image jobs\r\n"
+  },
+  "R3": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.173's  \r\nDPGR TELEMETRY FAILURE R3: injected_write_failure; refusing new image jobs\r\n{\"refused\": true, \"seq\": [1, 2], \"failure_reason\": \"injected_write_failure\", \"path\": \"/home/ubuntu/DPGR_TB4/logs/f1_5_static_probe/f15-logger-20261122a/R3\"}\r\n"
+  },
+  "R4": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.174's  \r\nDPGR TELEMETRY FAILURE R4: injected_write_failure; refusing new image jobs\r\n{\"refused\": true, \"seq\": [1, 2], \"failure_reason\": \"injected_write_failure\", \"path\": \"/home/ubuntu/DPGR_TB4/logs/f1_5_static_probe/f15-logger-20261122a/R4\"}\r\n"
+  },
+  "R5": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.175's  \r\n{\"refused\": true, \"seq\": [1, 2], \"failure_reason\": \"injected_write_failure\", \"path\": \"/home/ubuntu/DPGR_TB4/logs/f1_5_static_probe/f15-logger-20261122a/R5\"}\r\nDPGR TELEMETRY FAILURE R5: injected_write_failure; refusing new image jobs\r\n"
+  }
+}

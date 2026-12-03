@@ -1,0 +1,14 @@
+{
+  "run_id": "f21-finitefind-20261121a",
+  "runtime_sha256": "5b8508bcde4f3a21994562ea21d29c5d86803e8c5f491808adb97160dfce5809",
+  "robots": {
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/f21-finitefind-20261121a.yaml\", \"runtime_sha256\": \"5b8508bcde4f3a21994562ea21d29c5d86803e8c5f491808adb97160dfce5809\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f21-finitefind-20261121a-R1.json\"}\r\n"
+    },
+    "R5": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot_id\": \"R5\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/f21-finitefind-20261121a.yaml\", \"runtime_sha256\": \"5b8508bcde4f3a21994562ea21d29c5d86803e8c5f491808adb97160dfce5809\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f21-finitefind-20261121a-R5.json\"}\r\n"
+    }
+  }
+}

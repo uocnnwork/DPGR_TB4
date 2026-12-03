@@ -1,0 +1,18 @@
+{
+  "status": "failed",
+  "acceptance": "f2_sequence",
+  "role": "client",
+  "run_id": "tb4-pi-parity-20261119-110613",
+  "attempts": [
+    {
+      "index": 0,
+      "route": "cold_supplicant_no_profile",
+      "status": "failed",
+      "elapsed_s": 54.277523,
+      "error": "F2 peer discovery timeout"
+    }
+  ],
+  "all_attempts_passed": false,
+  "reason": "F2 peer discovery timeout",
+  "restore_verified": true
+}

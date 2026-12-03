@@ -1,0 +1,13 @@
+# Five-robot, two-initial-GO DPGR experiment. Source preparation only;
+# the launcher still requires a fresh on-site five-robot motion audit.
+duration_s: 600
+main_job_mean_interval_s: 80
+main_job_deadline_s: 230
+observer_photo_min_interval_s: 35
+observer_photo_max_interval_s: 70
+observer_video_fps: 10
+observer_video_width: 640
+observer_video_jpeg_quality: 70
+go_sd_holdoff_s: 160
+sd_timeout_s: 40
+tx_power_dbm: 1

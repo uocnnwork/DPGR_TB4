@@ -1,0 +1,25 @@
+{
+  "run_id": "pi-f1-20261116b",
+  "complete": true,
+  "collection_verified": true,
+  "robots": {
+    "P1": {
+      "valid": true,
+      "rows": 5,
+      "max_sequence": 5,
+      "issues": []
+    },
+    "P2": {
+      "valid": true,
+      "rows": 5,
+      "max_sequence": 5,
+      "issues": []
+    },
+    "P3": {
+      "valid": true,
+      "rows": 5,
+      "max_sequence": 5,
+      "issues": []
+    }
+  }
+}

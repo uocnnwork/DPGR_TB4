@@ -1,0 +1,9 @@
+{
+  "collection_complete": true,
+  "event_audit_complete": true,
+  "version_consistent": true,
+  "source_sha256": "f375931f92eea6c541b059e221ecf02c68c0bc7867bf67f2baa036af50a694e5",
+  "config_sha256": "5b92923c877107e4ad0bb9e6b3a824bcadb3a48cdd3f9321ac20084e02e02c97",
+  "scope": "pi_f1_loopback_software_only",
+  "run_id": "pi-f1-20261116b"
+}

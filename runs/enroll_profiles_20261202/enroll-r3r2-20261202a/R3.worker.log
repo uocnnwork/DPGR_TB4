@@ -1,0 +1,11 @@
+{"started_utc_ns": 1796210229436355679, "robot_id": "R3", "run_id": "enroll-r3r2-20261202a", "runtime_config": "/home/ubuntu/DPGR_TB4/config/enroll-r3r2-20261202a.yaml"}
+{
+  "ready": true,
+  "issues": [],
+  "robot_id": "R3",
+  "run_id": "enroll-r3r2-20261202a"
+}
+[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/f2_1_ros/2026-12-02-18-17-18-220981-turtlebot4-17645
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [dpgr_agent-1]: process started with pid [17738]
+[INFO] [dpgr_agent-1]: process has finished cleanly [pid 17738]

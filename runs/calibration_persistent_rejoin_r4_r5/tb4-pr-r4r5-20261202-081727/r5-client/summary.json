@@ -1,0 +1,14 @@
+{
+  "status": "failed",
+  "role": "client",
+  "final_role": "client",
+  "acceptance": "persistent_rejoin",
+  "run_id": "tb4-pr-r4r5-20261202-081727",
+  "reason": "No P2P group before join timeout",
+  "switched": false,
+  "pre_stats": null,
+  "pre_passed": false,
+  "promotion_received": false,
+  "promote_attempts": 0,
+  "restore_verified": true
+}

@@ -1,0 +1,51 @@
+{
+  "run_id": "f23-move-20261122c",
+  "mode": "move",
+  "move_proven": [
+    {
+      "transaction_id": "526bde2e67df5f35",
+      "job_id": "8b0189eb0ead5121af4df75d",
+      "bytes": 8866
+    }
+  ],
+  "requests": 1,
+  "target_denials": 0,
+  "old_go_holds": 0,
+  "client_detaches": 1,
+  "rollback_started": 0,
+  "rollback_complete": 0,
+  "client_group_observed": [
+    [
+      "R2",
+      "f4d6f561483cef1279bc"
+    ],
+    [
+      "R1",
+      "fa1f934f1310c040da3c"
+    ]
+  ],
+  "measurements": {
+    "released": 18,
+    "acked": 17,
+    "ack_bytes": 151236,
+    "release_to_ack_s_median": 1.367539616,
+    "status_rx_at_go_a": 28,
+    "sd_request_scheduled": {
+      "R2": 7,
+      "R1": 6
+    },
+    "group_interfaces": {
+      "R2": [
+        "p2p-wlan0-0"
+      ],
+      "R1": [
+        "p2p-wlan0-0"
+      ],
+      "R5": [
+        "p2p-wlan0-0",
+        "p2p-wlan0-1"
+      ]
+    }
+  },
+  "pass": true
+}

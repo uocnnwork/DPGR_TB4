@@ -1,0 +1,35 @@
+{
+  "ip": "10.11.57.173",
+  "probe": {
+    "robot_id": "R3",
+    "serial": "100000001e29ae6f",
+    "env": {
+      "rc": 0,
+      "out": "rmw_fastrtps_cpp\n32\n;;;127.0.0.1:11811;\nTrue\n"
+    },
+    "usb": {
+      "rc": 0,
+      "out": ""
+    },
+    "camera_process": {
+      "rc": 0,
+      "out": "   5169 /opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=oakd_container -r __ns:=/robot3\n"
+    },
+    "camera_topics": {
+      "rc": 0,
+      "out": ""
+    },
+    "camera_info": {
+      "rc": 0,
+      "out": "Type: sensor_msgs/msg/Image\n\nPublisher count: 0\n\nSubscription count: 1\n\nNode name: turtlebot4_diagnostics\nNode namespace: /robot3\nTopic type: sensor_msgs/msg/Image\nTopic type hash: RIHS01_d31d41a9a4c4bc8eae9be757b0beed306564f7526c88ea6a4588fb9582527d47\nEndpoint type: SUBSCRIPTION\nGID: 01.0f.a5.a9.ad.12.dc.6d.00.00.00.00.00.00.18.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): UNKNOWN\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\n"
+    },
+    "camera_services": {
+      "rc": 0,
+      "out": "/robot3/oakd/start_camera [std_srvs/srv/Trigger]\n/robot3/oakd/stop_camera [std_srvs/srv/Trigger]\n"
+    },
+    "sample": {
+      "rc": 0,
+      "out": "{\"samples\": [], \"observed_count\": 0, \"raw_distinct\": 0, \"raw_fps\": null, \"graph_publishers\": [[\"/robot3/oakd/rgb/preview/image_raw\", [\"sensor_msgs/msg/Image\"]], [\"/robot3/oakd/rgb/preview/image_raw/compressed\", [\"sensor_msgs/msg/CompressedImage\"]]]}\n"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "run_id": "gate2-relay4-20261127a",
+  "robots": {
+    "R2": {
+      "verified": true,
+      "restored": true,
+      "hashes": {
+        "metrics.jsonl": "651088ef2fa125d1d6e244cac71ab1976294bb7b54bbb2712fa6a71c2df8fbe5",
+        "events.jsonl": "35a3e87014a2ca073d54f7e08c7ac9d3b96a8883c48f15c15907b8b9e75b8d47",
+        "manifest.json": "5fab55e1979547ac9728bbe09a457147923a1ec2e287c8418f3005d5c0edc1b4"
+      }
+    },
+    "R1": {
+      "verified": true,
+      "restored": true,
+      "hashes": {
+        "metrics.jsonl": "c199cb557f723867244f01dce38c90d3baa1220bd3f14c75ebdfa67a5c208f60",
+        "events.jsonl": "d378dc8f8939bd877fa8d20247a5567caa1003ea73a74702a00c3e80effdbf0a",
+        "manifest.json": "6c72d64351ea64d29204859201b079f8b65961fafdc2b82d9fc7ef888bccf249"
+      }
+    },
+    "R5": {
+      "verified": true,
+      "restored": true,
+      "hashes": {
+        "metrics.jsonl": "b4cd3d7d1d2dc87fd1d170daf5b7ffb0de17a02952b4b5fa783396535c5ada03",
+        "events.jsonl": "2e631a334ad71cb2fdd94c861ac7936fcfc034d69178bad1debf00436fc3df67",
+        "manifest.json": "a477c04935987304bdde58b2ac96b8d9e360c3571e96b7e2be977c08c161cbb4"
+      }
+    },
+    "R4": {
+      "verified": true,
+      "restored": true,
+      "hashes": {
+        "metrics.jsonl": "a6d6665fca35496f76db525f62d133d51bb79882a26b7e1dfa3b765cf623c1de",
+        "events.jsonl": "87d16e61060b62bfbcfc3be0112c71d64b3e36d1b5e0ee7212403e67a015c57e",
+        "manifest.json": "d98963acfb43e919e615c0554738c1254623129dac24fb52e0f79a5fdbf85ede"
+      }
+    }
+  },
+  "complete": true
+}

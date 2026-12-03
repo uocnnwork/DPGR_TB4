@@ -1,0 +1,44 @@
+[INFO] [1795849277.712000018] [robot2.lifecycle_manager_navigation]: Creating
+[INFO] [1795849277.801350719] [robot2.lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1795849279.889271787] [robot2.lifecycle_manager_navigation]: Waiting for service controller_server/get_state...
+[INFO] [1795849281.891405790] [robot2.lifecycle_manager_navigation]: Waiting for service controller_server/get_state...
+[INFO] [1795849283.893479404] [robot2.lifecycle_manager_navigation]: Waiting for service controller_server/get_state...
+[INFO] [1795849285.898597681] [robot2.lifecycle_manager_navigation]: Waiting for service controller_server/get_state...
+[INFO] [1795849287.903427054] [robot2.lifecycle_manager_navigation]: Waiting for service controller_server/get_state...
+[INFO] [1795849289.903868691] [robot2.lifecycle_manager_navigation]: Waiting for service controller_server/get_state...
+[INFO] [1795849293.045069322] [robot2.lifecycle_manager_navigation]: Waiting for service smoother_server/get_state...
+[INFO] [1795849295.052536252] [robot2.lifecycle_manager_navigation]: Waiting for service smoother_server/get_state...
+[INFO] [1795849297.055643334] [robot2.lifecycle_manager_navigation]: Waiting for service smoother_server/get_state...
+[INFO] [1795849298.699127178] [robot2.lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1795849298.699343268] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1795849300.254962261] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1795849300.600083123] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1795849301.577394413] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1795849302.864285274] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1795849302.977687387] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[INFO] [1795849303.318443550] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1795849305.395347879] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1795849305.848854737] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring docking_server[0m[0m
+[INFO] [1795849306.648005432] [robot2.lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1795849307.154498398] [robot2.lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1795849307.154648599] [robot2.lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1795849307.297633158] [robot2.lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1795849307.297781378] [robot2.lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1795849308.531443747] [robot2.lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1795849308.533624569] [robot2.lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1795849308.666103698] [robot2.lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1795849308.666254159] [robot2.lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1795849308.820694005] [robot2.lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1795849308.820854762] [robot2.lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[INFO] [1795849308.990943338] [robot2.lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[INFO] [1795849308.991082040] [robot2.lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1795849311.349592398] [robot2.lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1795849311.349706119] [robot2.lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1795849311.534344755] [robot2.lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1795849311.534505401] [robot2.lifecycle_manager_navigation]: [34m[1mActivating docking_server[0m[0m
+[INFO] [1795849312.400507068] [robot2.lifecycle_manager_navigation]: Server docking_server connected with bond.
+[INFO] [1795849312.400647585] [robot2.lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1795849312.400695918] [robot2.lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1795849647.253661966] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795849647.254620434] [robot2.lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[INFO] [1795849647.254817006] [robot2.lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m

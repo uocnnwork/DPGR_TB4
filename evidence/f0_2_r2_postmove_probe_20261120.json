@@ -1,0 +1,4 @@
+{
+  "rc": 0,
+  "out": "\rubuntu@10.11.57.172's  \r\n{\"audit_rc\": 0, \"audit\": \"{\\\"robot\\\": 2, \\\"ready_for_pose_review\\\": false, \\\"issues\\\": [\\\"scan_missing\\\", \\\"amcl_pose_missing\\\", \\\"tf_map_odom_missing\\\"], \\\"observations\\\": {\\\"odom\\\": {\\\"received_wall_s\\\": 1795172398.8552146, \\\"stamp_s\\\": 1795172398.8312747, \\\"frame_id\\\": \\\"odom\\\", \\\"age_s\\\": 0.025}, \\\"tf_odom_base_link\\\": {\\\"received_wall_s\\\": 1795172398.8557847, \\\"stamp_s\\\": 1795172398.8312747, \\\"frame_id\\\": \\\"odom\\\", \\\"child_frame_id\\\": \\\"base_link\\\", \\\"age_s\\\": 0.025}}}\\n\", \"lidar_process\": \"\"}\r\n"
+}

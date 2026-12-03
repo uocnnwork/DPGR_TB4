@@ -1,0 +1,37 @@
+[INFO] [1795781404.167622824] [robot2.lifecycle_manager_navigation]: Creating
+[INFO] [1795781404.194853785] [robot2.lifecycle_manager_navigation]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1795781406.205761449] [robot2.lifecycle_manager_navigation]: Waiting for service controller_server/get_state...
+[INFO] [1795781409.044910196] [robot2.lifecycle_manager_navigation]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1795781409.045109674] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring controller_server[0m[0m
+[INFO] [1795781410.280897473] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring smoother_server[0m[0m
+[INFO] [1795781410.843532386] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring planner_server[0m[0m
+[INFO] [1795781411.695869660] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring behavior_server[0m[0m
+[INFO] [1795781412.420572027] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring velocity_smoother[0m[0m
+[INFO] [1795781412.548286099] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring collision_monitor[0m[0m
+[INFO] [1795781412.865813024] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring bt_navigator[0m[0m
+[INFO] [1795781414.243852881] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring waypoint_follower[0m[0m
+[INFO] [1795781414.482421995] [robot2.lifecycle_manager_navigation]: [34m[1mConfiguring docking_server[0m[0m
+[INFO] [1795781414.772027098] [robot2.lifecycle_manager_navigation]: [34m[1mActivating controller_server[0m[0m
+[INFO] [1795781415.568248100] [robot2.lifecycle_manager_navigation]: Server controller_server connected with bond.
+[INFO] [1795781415.568426042] [robot2.lifecycle_manager_navigation]: [34m[1mActivating smoother_server[0m[0m
+[INFO] [1795781415.703078093] [robot2.lifecycle_manager_navigation]: Server smoother_server connected with bond.
+[INFO] [1795781415.703245609] [robot2.lifecycle_manager_navigation]: [34m[1mActivating planner_server[0m[0m
+[INFO] [1795781418.917897194] [robot2.lifecycle_manager_navigation]: Server planner_server connected with bond.
+[INFO] [1795781418.918033544] [robot2.lifecycle_manager_navigation]: [34m[1mActivating behavior_server[0m[0m
+[INFO] [1795781419.050172833] [robot2.lifecycle_manager_navigation]: Server behavior_server connected with bond.
+[INFO] [1795781419.050414478] [robot2.lifecycle_manager_navigation]: [34m[1mActivating velocity_smoother[0m[0m
+[INFO] [1795781419.198258793] [robot2.lifecycle_manager_navigation]: Server velocity_smoother connected with bond.
+[INFO] [1795781419.198429717] [robot2.lifecycle_manager_navigation]: [34m[1mActivating collision_monitor[0m[0m
+[INFO] [1795781419.352267543] [robot2.lifecycle_manager_navigation]: Server collision_monitor connected with bond.
+[INFO] [1795781419.352480077] [robot2.lifecycle_manager_navigation]: [34m[1mActivating bt_navigator[0m[0m
+[INFO] [1795781421.280185524] [robot2.lifecycle_manager_navigation]: Server bt_navigator connected with bond.
+[INFO] [1795781421.280323744] [robot2.lifecycle_manager_navigation]: [34m[1mActivating waypoint_follower[0m[0m
+[INFO] [1795781421.465491587] [robot2.lifecycle_manager_navigation]: Server waypoint_follower connected with bond.
+[INFO] [1795781421.465654955] [robot2.lifecycle_manager_navigation]: [34m[1mActivating docking_server[0m[0m
+[INFO] [1795781422.097449684] [robot2.lifecycle_manager_navigation]: Server docking_server connected with bond.
+[INFO] [1795781422.097613830] [robot2.lifecycle_manager_navigation]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1795781422.097665755] [robot2.lifecycle_manager_navigation]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1795781461.086032529] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781461.086282118] [robot2.lifecycle_manager_navigation]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_navigation)
+[INFO] [1795781461.086435246] [robot2.lifecycle_manager_navigation]: [34m[1mTerminating bond timer...[0m[0m
+[INFO] [1795781461.170585801] [rclcpp]: signal_handler(signum=2)

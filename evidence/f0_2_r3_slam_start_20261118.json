@@ -1,0 +1,18 @@
+{
+  "ip": "10.11.57.173",
+  "probe": {
+    "serial": "100000001e29ae6f",
+    "pid": 8546,
+    "alive": true,
+    "log": "/home/ubuntu/DPGR_TB4/logs/f0/r3_slam.log",
+    "lifecycle": {
+      "rc": 1,
+      "out": "Node not found\n"
+    },
+    "map_info": {
+      "rc": 124,
+      "out": ""
+    },
+    "log_tail": "[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/f0/2026-11-18-18-15-02-921090-turtlebot4-8546\n[INFO] [launch]: Default logging verbosity is set to INFO\n[INFO] [async_slam_toolbox_node-1]: process started with pid [8648]\n[async_slam_toolbox_node-1] [INFO] [1795000506.446755662] [robot3.slam_toolbox]: Configuring\n[async_slam_toolbox_node-1] [INFO] [1795000506.608422202] [robot3.slam_toolbox]: Using solver plugin solver_plugins::CeresSolver\n[async_slam_toolbox_node-1] [WARN] [1795000506.993302771] [robot3.slam_toolbox.rclcpp]: failed to send response to /robot3/slam_toolbox/change_state (timeout): client will not receive response, at ./src/rmw_response.cpp:153, at ./src/rcl/service.c:400\n"
+  }
+}

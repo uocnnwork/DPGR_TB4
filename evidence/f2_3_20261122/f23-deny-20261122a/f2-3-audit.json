@@ -1,0 +1,38 @@
+{
+  "run_id": "f23-deny-20261122a",
+  "mode": "deny",
+  "move_proven": [],
+  "requests": 0,
+  "target_denials": 0,
+  "old_go_holds": 0,
+  "client_detaches": 0,
+  "client_group_observed": [
+    [
+      "R2",
+      "b3e3351d6867735063bf"
+    ]
+  ],
+  "measurements": {
+    "released": 0,
+    "acked": 0,
+    "ack_bytes": 0,
+    "release_to_ack_s_median": null,
+    "status_rx_at_go_a": 52,
+    "sd_request_scheduled": {
+      "R2": 3,
+      "R1": 3
+    },
+    "group_interfaces": {
+      "R2": [
+        "p2p-wlan0-0"
+      ],
+      "R1": [
+        "p2p-wlan0-0"
+      ],
+      "R5": [
+        "p2p-wlan0-0"
+      ]
+    }
+  },
+  "pass": false
+}

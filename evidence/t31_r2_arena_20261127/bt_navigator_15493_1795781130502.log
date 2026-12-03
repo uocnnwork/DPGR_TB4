@@ -1,0 +1,20 @@
+[INFO] [1795781131.243130208] [robot2.bt_navigator]: 
+	bt_navigator lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1795781131.288158686] [robot2.bt_navigator]: Creating
+[INFO] [1795781139.198641619] [robot2.bt_navigator]: Configuring
+[INFO] [1795781139.368476931] [robot2.bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[INFO] [1795781140.616177215] [robot2.bt_navigator]: Creating navigator id navigate_through_poses of type nav2_bt_navigator::NavigateThroughPosesNavigator
+[INFO] [1795781147.200926226] [robot2.bt_navigator]: Activating
+[ERROR] [1795781155.597648059] [robot2.bt_navigator_navigate_through_poses_rclcpp_node]: "compute_path_through_poses" action server not available after waiting for 1.00s
+[ERROR] [1795781156.067035449] [robot2.bt_navigator]: Exception when loading BT: Action server compute_path_through_poses not available
+[ERROR] [1795781156.067513257] [robot2.bt_navigator]: Error loading XML file: /opt/ros/jazzy/share/nav2_bt_navigator/behavior_trees/navigate_through_poses_w_replanning_and_recovery.xml
+[INFO] [1795781268.634732164] [robot2.bt_navigator]: Begin navigating from current location (-3.67, 3.98) to (-3.80, 4.25)
+[INFO] [1795781276.019728270] [robot2.bt_navigator]: Goal succeeded
+[INFO] [1795781336.986676048] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781336.987258096] [robot2.bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[INFO] [1795781336.988294934] [robot2.bt_navigator]: Cleaning up
+[INFO] [1795781337.706637277] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781340.172725227] [robot2.bt_navigator]: Completed Cleaning up
+[INFO] [1795781340.172945483] [robot2.bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.

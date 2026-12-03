@@ -1,0 +1,87 @@
+{
+  "R1": {
+    "passed": true,
+    "checksums": {
+      "agent.py": {
+        "source": "aaed10a5a6336d6e8c9d96c7d581b34e82dac9ae60c135b2a7422af7d42cc88b",
+        "installed": "aaed10a5a6336d6e8c9d96c7d581b34e82dac9ae60c135b2a7422af7d42cc88b"
+      },
+      "ops.py": {
+        "source": "efe65bddda6a5321ffe8695e3738091aea7d0f65d16a6c7eeced3cbc4486ee80",
+        "installed": "efe65bddda6a5321ffe8695e3738091aea7d0f65d16a6c7eeced3cbc4486ee80"
+      },
+      "private_wfd.py": {
+        "source": "ff2cf378e18b6387d4b7ec53ba1810e5c1c8e945fecc9e1706cf3361166af13c",
+        "installed": "ff2cf378e18b6387d4b7ec53ba1810e5c1c8e945fecc9e1706cf3361166af13c"
+      }
+    }
+  },
+  "R2": {
+    "passed": true,
+    "checksums": {
+      "agent.py": {
+        "source": "aaed10a5a6336d6e8c9d96c7d581b34e82dac9ae60c135b2a7422af7d42cc88b",
+        "installed": "aaed10a5a6336d6e8c9d96c7d581b34e82dac9ae60c135b2a7422af7d42cc88b"
+      },
+      "ops.py": {
+        "source": "efe65bddda6a5321ffe8695e3738091aea7d0f65d16a6c7eeced3cbc4486ee80",
+        "installed": "efe65bddda6a5321ffe8695e3738091aea7d0f65d16a6c7eeced3cbc4486ee80"
+      },
+      "private_wfd.py": {
+        "source": "ff2cf378e18b6387d4b7ec53ba1810e5c1c8e945fecc9e1706cf3361166af13c",
+        "installed": "ff2cf378e18b6387d4b7ec53ba1810e5c1c8e945fecc9e1706cf3361166af13c"
+      }
+    }
+  },
+  "R3": {
+    "passed": true,
+    "checksums": {
+      "agent.py": {
+        "source": "aaed10a5a6336d6e8c9d96c7d581b34e82dac9ae60c135b2a7422af7d42cc88b",
+        "installed": "aaed10a5a6336d6e8c9d96c7d581b34e82dac9ae60c135b2a7422af7d42cc88b"
+      },
+      "ops.py": {
+        "source": "efe65bddda6a5321ffe8695e3738091aea7d0f65d16a6c7eeced3cbc4486ee80",
+        "installed": "efe65bddda6a5321ffe8695e3738091aea7d0f65d16a6c7eeced3cbc4486ee80"
+      },
+      "private_wfd.py": {
+        "source": "ff2cf378e18b6387d4b7ec53ba1810e5c1c8e945fecc9e1706cf3361166af13c",
+        "installed": "ff2cf378e18b6387d4b7ec53ba1810e5c1c8e945fecc9e1706cf3361166af13c"
+      }
+    }
+  },
+  "R4": {
+    "passed": true,
+    "checksums": {
+      "agent.py": {
+        "source": "aaed10a5a6336d6e8c9d96c7d581b34e82dac9ae60c135b2a7422af7d42cc88b",
+        "installed": "aaed10a5a6336d6e8c9d96c7d581b34e82dac9ae60c135b2a7422af7d42cc88b"
+      },
+      "ops.py": {
+        "source": "efe65bddda6a5321ffe8695e3738091aea7d0f65d16a6c7eeced3cbc4486ee80",
+        "installed": "efe65bddda6a5321ffe8695e3738091aea7d0f65d16a6c7eeced3cbc4486ee80"
+      },
+      "private_wfd.py": {
+        "source": "ff2cf378e18b6387d4b7ec53ba1810e5c1c8e945fecc9e1706cf3361166af13c",
+        "installed": "ff2cf378e18b6387d4b7ec53ba1810e5c1c8e945fecc9e1706cf3361166af13c"
+      }
+    }
+  },
+  "R5": {
+    "passed": true,
+    "checksums": {
+      "agent.py": {
+        "source": "aaed10a5a6336d6e8c9d96c7d581b34e82dac9ae60c135b2a7422af7d42cc88b",
+        "installed": "aaed10a5a6336d6e8c9d96c7d581b34e82dac9ae60c135b2a7422af7d42cc88b"
+      },
+      "ops.py": {
+        "source": "efe65bddda6a5321ffe8695e3738091aea7d0f65d16a6c7eeced3cbc4486ee80",
+        "installed": "efe65bddda6a5321ffe8695e3738091aea7d0f65d16a6c7eeced3cbc4486ee80"
+      },
+      "private_wfd.py": {
+        "source": "ff2cf378e18b6387d4b7ec53ba1810e5c1c8e945fecc9e1706cf3361166af13c",
+        "installed": "ff2cf378e18b6387d4b7ec53ba1810e5c1c8e945fecc9e1706cf3361166af13c"
+      }
+    }
+  }
+}

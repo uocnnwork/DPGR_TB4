@@ -1,0 +1,4 @@
+{
+  "rc": 0,
+  "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/f1-wfd-20261119a-R1.yaml\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f1-wfd-20261119a-R1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f1-wfd-20261119a-R1.json\", \"robots\": \"/home/ubuntu/DPGR_TB4/config/f1-wfd-20261119a-robots.yaml\", \"radio_enabled\": true, \"transport_enabled\": true}\r\n"
+}

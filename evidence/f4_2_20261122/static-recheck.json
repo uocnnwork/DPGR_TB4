@@ -1,0 +1,39 @@
+{
+  "run_id": "f41-static-20261122b",
+  "robots": [
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5"
+  ],
+  "passed": true,
+  "issues": [],
+  "sd": {},
+  "images": {
+    "released": 0
+  },
+  "moves": {
+    "requests": 0
+  },
+  "error_categories": {
+    "camera": {},
+    "pose": {},
+    "nav2": {},
+    "sd": {},
+    "join": {},
+    "app": {},
+    "logging": {},
+    "policy": {}
+  },
+  "coverage": {
+    "sd": "not_exercised",
+    "images": "not_exercised",
+    "move": "not_exercised"
+  },
+  "limits": [
+    "STATUS has no message_id; exact STATUS TX/RX pairing is unavailable",
+    "Protocol checks require original logs from every participating robot",
+    "Cross-robot ordering relies on IDs and local sequence, not raw UTC"
+  ]
+}

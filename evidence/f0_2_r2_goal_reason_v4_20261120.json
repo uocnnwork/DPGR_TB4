@@ -1,0 +1,4 @@
+{
+  "rc": 0,
+  "out": "\rubuntu@10.11.57.172's  \r\n{\"selected\": [\"[ERROR] [launch]: Caught exception in launch (see debug for traceback): \\\"package 'nav2_route' not found, searching: ['/opt/ros/jazzy']\\\"\"]}\r\n"
+}

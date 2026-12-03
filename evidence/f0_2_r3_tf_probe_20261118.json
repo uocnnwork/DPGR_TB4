@@ -1,0 +1,41 @@
+{
+  "ip": "10.11.57.173",
+  "probe": {
+    "serial": "100000001e29ae6f",
+    "slam_params": {
+      "error": "timeout"
+    },
+    "tf_odom": {
+      "rc": 124,
+      "out": "At time 1795000792.370282114\n- Translation: [-0.027, 0.013, -0.001]\n- Rotation: in Quaternion [-0.004, -0.001, 0.986, 0.165]\n- Rotation: in RPY (radian) [-0.004, 0.008, 2.810]\n- Rotation: in RPY (degree) [-0.232, 0.474, 160.996]\n- Matrix:\n -0.945 -0.326 -0.009 -0.027\n  0.326 -0.946 -0.001  0.013\n -0.008 -0.004  1.000 -0.001\n  0.000  0.000  0.000  1.000\nAt time 1795000793.368297228\n- Translation: [-0.027, 0.013, -0.001]\n- Rotation: in Quaternion [-0.004, -0.001, 0.986, 0.165]\n- Rotation: in RPY (radian) [-0.004, 0.008, 2.810]\n- Rotation: in RPY (degree) [-0.232, 0.474, 160.996]\n- Matrix:\n -0.945 -0.326 -0.009 -0.027\n  0.326 -0.946 -0.001  0.013\n -0.008 -0.004  1.000 -0.001\n  0.000  0.000  0.000  1.000\n[INFO] [1795000790.580019730] [tf2_echo]: Waiting for transform odom ->  base_link: Invalid frame ID \"odom\" passed to canTransform argument target_frame - frame does not exist\n[INFO] [1795000794.119818640] [rclcpp]: signal_handler(signum=15)\n"
+    },
+    "tf_lidar": {
+      "rc": 124,
+      "out": "At time 0.0\n- Translation: [-0.040, 0.000, 0.193]\n- Rotation: in Quaternion [0.000, 0.000, 0.707, 0.707]\n- Rotation: in RPY (radian) [0.000, -0.000, 1.571]\n- Rotation: in RPY (degree) [0.000, -0.000, 90.000]\n- Matrix:\n  0.000 -1.000  0.000 -0.040\n  1.000  0.000  0.000  0.000\n  0.000  0.000  1.000  0.193\n  0.000  0.000  0.000  1.000\nAt time 0.0\n- Translation: [-0.040, 0.000, 0.193]\n- Rotation: in Quaternion [0.000, 0.000, 0.707, 0.707]\n- Rotation: in RPY (radian) [0.000, -0.000, 1.571]\n- Rotation: in RPY (degree) [0.000, -0.000, 90.000]\n- Matrix:\n  0.000 -1.000  0.000 -0.040\n  1.000  0.000  0.000  0.000\n  0.000  0.000  1.000  0.193\n  0.000  0.000  0.000  1.000\n[INFO] [1795000797.817386463] [tf2_echo]: Waiting for transform base_link ->  rplidar_link: Invalid frame ID \"base_link\" passed to canTransform argument target_frame - frame does not exist\n[INFO] [1795000801.391643700] [rclcpp]: signal_handler(signum=15)\n"
+    },
+    "tf_global": {
+      "rc": 124,
+      "out": "[INFO] [1795000805.123024818] [tf2_echo]: Waiting for transform odom ->  base_link: Invalid frame ID \"odom\" passed to canTransform argument target_frame - frame does not exist\n[INFO] [1795000806.945172859] [tf2_echo]: Waiting for transform odom ->  base_link: Invalid frame ID \"odom\" passed to canTransform argument target_frame - frame does not exist\n[INFO] [1795000808.678022719] [rclcpp]: signal_handler(signum=15)\n"
+    },
+    "scan_header": {
+      "rc": 0,
+      "out": "stamp:\n  sec: 1795000814\n  nanosec: 750084144\nframe_id: rplidar_link\n---\n"
+    },
+    "tf_topic": {
+      "rc": 124,
+      "out": "transforms:\n- header:\n    stamp:\n      sec: 1795000822\n      nanosec: 212184022\n    frame_id: odom\n  child_frame_id: base_link\n  transform:\n    translation:\n      x: -0.027203144505620003\n      y: 0.013256778009235859\n      z: -0.000582653156016022\n    rotation:\n      x: -0.004467346239835024\n      y: -0.0013665715232491493\n      z: 0.9862709641456604\n      w: 0.16506926715373993\n- header:\n    stamp:\n      sec: 1795000822\n      nanosec: 212184022\n    frame_id: odom\n  child_frame_id: base_footprint\n  transform:\n    translation:\n      x: -0.027207008036986835\n      y: 0.01326874741249906\n      z: 0.0\n    rotation:\n      x: 0.0\n      y: 0.0\n      z: 0.9862802624702454\n      w: 0.16507966816425323\n---\n"
+    },
+    "tf_static_topic": {
+      "rc": 124,
+      "out": ""
+    },
+    "discovery_socket": {
+      "rc": 0,
+      "out": "UNCONN 0      0            0.0.0.0:11811      0.0.0.0:*    users:((\"fast-discovery-\",pid=1445,fd=14))                        \n"
+    },
+    "rviz_installed": {
+      "rc": 0,
+      "out": ""
+    }
+  }
+}

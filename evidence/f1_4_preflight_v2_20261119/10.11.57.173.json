@@ -1,0 +1,54 @@
+{
+  "ip": "10.11.57.173",
+  "probe": {
+    "serial": "100000001e29ae6f",
+    "utc_ns": 1795080281252058708,
+    "hostname": "turtlebot4",
+    "ip": {
+      "rc": 0,
+      "out": "[{\"ifindex\":1,\"ifname\":\"lo\",\"flags\":[\"LOOPBACK\",\"UP\",\"LOWER_UP\"],\"mtu\":65536,\"qdisc\":\"noqueue\",\"operstate\":\"UNKNOWN\",\"group\":\"default\",\"txqlen\":1000,\"addr_info\":[{\"family\":\"inet\",\"local\":\"127.0.0.1\",\"prefixlen\":8,\"scope\":\"host\",\"label\":\"lo\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]},{\"ifindex\":3,\"ifname\":\"usb0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"fq_codel\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"addr_info\":[{\"family\":\"inet\",\"local\":\"192.168.186.3\",\"prefixlen\":24,\"broadcast\":\"192.168.186.255\",\"scope\":\"global\",\"noprefixroute\":true,\"label\":\"usb0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]},{\"ifindex\":4,\"ifname\":\"wlan0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"fq_codel\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.11.57.173\",\"prefixlen\":20,\"broadcast\":\"10.11.63.255\",\"scope\":\"global\",\"noprefixroute\":true,\"label\":\"wlan0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]},{\"ifindex\":5,\"ifname\":\"tailscale0\",\"flags\":[\"POINTOPOINT\",\"MULTICAST\",\"NOARP\",\"UP\",\"LOWER_UP\"],\"mtu\":1280,\"qdisc\":\"fq_codel\",\"operstate\":\"UNKNOWN\",\"group\":\"default\",\"txqlen\":500,\"addr_info\":[{\"family\":\"inet\",\"local\":\"100.86.175.6\",\"prefixlen\":32,\"scope\":\"global\",\"label\":\"tailscale0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]}]\n"
+    },
+    "routes": {
+      "rc": 0,
+      "out": "[{\"dst\":\"default\",\"gateway\":\"10.11.48.1\",\"dev\":\"wlan0\",\"protocol\":\"static\",\"metric\":600,\"flags\":[]},{\"dst\":\"10.11.48.0/20\",\"dev\":\"wlan0\",\"protocol\":\"kernel\",\"scope\":\"link\",\"prefsrc\":\"10.11.57.173\",\"metric\":600,\"flags\":[]},{\"dst\":\"192.168.186.0/24\",\"dev\":\"usb0\",\"protocol\":\"kernel\",\"scope\":\"link\",\"prefsrc\":\"192.168.186.3\",\"metric\":100,\"flags\":[]}]\n"
+    },
+    "nm": {
+      "rc": 0,
+      "out": "wlan0:wifi:connected:netplan-wlan0-UET-Wifi-Office-Free 5Ghz\nusb0:ethernet:connected:netplan-usb0\ntailscale0:tun:connected (externally):tailscale0\nlo:loopback:connected (externally):lo\np2p-dev-wlan0:wifi-p2p:disconnected:\neth0:ethernet:unavailable:\n"
+    },
+    "management_uuid": {
+      "rc": 0,
+      "out": "17a49e49-dcf5-3ed7-b087-7ea3318689e4\n"
+    },
+    "wpa": {
+      "rc": 0,
+      "out": "total 0\ndrwxr-x---  2 root netdev   80 Oct 12 14:39 .\ndrwxr-xr-x 36 root root   1040 Nov 19 16:24 ..\nsrwxrwx---  1 root netdev    0 Oct 12 14:39 p2p-dev-wlan0\nsrwxrwx---  1 root netdev    0 Oct 12 14:39 wlan0\n"
+    },
+    "wfd": {
+      "rc": 0,
+      "out": "phy#0\n\tUnnamed/non-netdev interface\n\t\twdev 0x2\n\t\taddr da:3a:dd:71:ce:0e\n\t\ttype P2P-device\n\t\ttxpower 31.00 dBm\n\tInterface wlan0\n\t\tifindex 4\n\t\twdev 0x1\n\t\taddr d8:3a:dd:71:ce:0e\n\t\tssid UET-Wifi-Office-Free 5Ghz\n\t\ttype managed\n\t\tchannel 40 (5200 MHz), width: 80 MHz, center1: 5210 MHz\n\t\ttxpower 31.00 dBm\n"
+    },
+    "sudo_nopasswd": {
+      "rc": 1,
+      "out": "sudo: a password is required\n"
+    },
+    "groups": {
+      "rc": 0,
+      "out": "ubuntu adm dialout cdrom sudo audio video plugdev games users netdev render input gpio spi i2c\n"
+    },
+    "wpa_ping": {
+      "rc": 0,
+      "out": "PONG\n"
+    },
+    "run_write": {
+      "rc": 1,
+      "out": ""
+    },
+    "f0_before": [
+      [
+        "/home/ubuntu/DPGR_TB4/logs/f0/R3-before-20261118.json",
+        true
+      ]
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "R1": {
+    "pull_rc": 0,
+    "event_count": 334,
+    "verified": true,
+    "events": {
+      "WFD_GROUP_STARTED": 1,
+      "GROUP_OBSERVED": 1,
+      "WFD_REJOIN_TRIAL_DETACH_REQUESTED": 0,
+      "WFD_INVITATION_LISTENING": 0,
+      "WFD_INVITATION_SCHEDULED": 0,
+      "WFD_INVITATION_REQUESTED": 0,
+      "WFD_INVITATION_RESULT": 0,
+      "WFD_INVITATION_FALLBACK_PBC": 0,
+      "CLIENT_DEMAND_RX": 99
+    },
+    "files_sha256": {
+      "metrics.jsonl": "3e15c109b7e7775923806d7c1c7817dcedad01df1fcbb12eeac0bc6c049b8f39",
+      "events.jsonl": "c4f20b8dacc7eaf60090fcbe81ce68abb8fca90e8b327569b43e9139a9ccfb15",
+      "manifest.json": "8c13a6b17efa6b8f012e7fa606f40b7d6817111979633d4e495b8e62f19559f4"
+    }
+  },
+  "R2": {
+    "pull_rc": 0,
+    "event_count": 74,
+    "verified": true,
+    "events": {
+      "WFD_GROUP_STARTED": 1,
+      "GROUP_OBSERVED": 1,
+      "WFD_REJOIN_TRIAL_DETACH_REQUESTED": 0,
+      "WFD_INVITATION_LISTENING": 0,
+      "WFD_INVITATION_SCHEDULED": 0,
+      "WFD_INVITATION_REQUESTED": 0,
+      "WFD_INVITATION_RESULT": 1,
+      "WFD_INVITATION_FALLBACK_PBC": 0,
+      "CLIENT_DEMAND_RX": 0
+    },
+    "files_sha256": {
+      "metrics.jsonl": "a3236281a68bd2a4846554c513fd0460db855fddfc11ee744f29e8a3acf9ef01",
+      "events.jsonl": "862d16eb9a6fe3160ba35689fc1c3d21cfad9cea1b056f0f31cea14047c006e2",
+      "manifest.json": "72b7f9c686c0638b75e40f144ba786513884fd79cc14e157def22f93bd8da455"
+    }
+  },
+  "R3": {
+    "pull_rc": 0,
+    "event_count": 59,
+    "verified": true,
+    "events": {
+      "WFD_GROUP_STARTED": 1,
+      "GROUP_OBSERVED": 1,
+      "WFD_REJOIN_TRIAL_DETACH_REQUESTED": 0,
+      "WFD_INVITATION_LISTENING": 0,
+      "WFD_INVITATION_SCHEDULED": 0,
+      "WFD_INVITATION_REQUESTED": 0,
+      "WFD_INVITATION_RESULT": 0,
+      "WFD_INVITATION_FALLBACK_PBC": 0,
+      "CLIENT_DEMAND_RX": 0
+    },
+    "files_sha256": {
+      "metrics.jsonl": "3f8f89fe43dfc1fcf69f34748992228eb85fc9da3191d45aa24befad946cacf8",
+      "events.jsonl": "b3168b9c760dc66292dc06c4646d6ff8117d8338a8bfa951b2039a95c34573b7",
+      "manifest.json": "021157ef31a37ebcf159e34f68d7abfcfb62a6e6d645f2f8d702d367a576d74a"
+    }
+  },
+  "R4": {
+    "pull_rc": 0,
+    "event_count": 47,
+    "verified": true,
+    "events": {
+      "WFD_GROUP_STARTED": 1,
+      "GROUP_OBSERVED": 1,
+      "WFD_REJOIN_TRIAL_DETACH_REQUESTED": 0,
+      "WFD_INVITATION_LISTENING": 0,
+      "WFD_INVITATION_SCHEDULED": 0,
+      "WFD_INVITATION_REQUESTED": 0,
+      "WFD_INVITATION_RESULT": 0,
+      "WFD_INVITATION_FALLBACK_PBC": 0,
+      "CLIENT_DEMAND_RX": 0
+    },
+    "files_sha256": {
+      "metrics.jsonl": "848982c43653e05faa9380e469a1ca091eed2fbc95229f87de1df1b42573a932",
+      "events.jsonl": "58a4d3b0a088bf1d7a3cf7a8758f4d010bfe1c2b856474a201bb7bd08b1d320a",
+      "manifest.json": "e5d473ab160a47a72da099da13a3a9bedd3e8300bb31c6ff02050332cadb4ef9"
+    }
+  },
+  "R5": {
+    "pull_rc": 0,
+    "event_count": 39,
+    "verified": true,
+    "events": {
+      "WFD_GROUP_STARTED": 1,
+      "GROUP_OBSERVED": 1,
+      "WFD_REJOIN_TRIAL_DETACH_REQUESTED": 0,
+      "WFD_INVITATION_LISTENING": 0,
+      "WFD_INVITATION_SCHEDULED": 0,
+      "WFD_INVITATION_REQUESTED": 0,
+      "WFD_INVITATION_RESULT": 0,
+      "WFD_INVITATION_FALLBACK_PBC": 0,
+      "CLIENT_DEMAND_RX": 0
+    },
+    "files_sha256": {
+      "metrics.jsonl": "f7eff1f55002a534412c5e5b46b0a7261255b4ec742d297324ff854a24f6c8cf",
+      "events.jsonl": "4b2e041b97e8fee9b8443f3ed3a34ec4cca64ef75737622d0d29459ea353f272",
+      "manifest.json": "6f57268523792f7b169bd7a62de4c7bb6be02bcdb120904d30ef90ec098e0aab"
+    }
+  }
+}

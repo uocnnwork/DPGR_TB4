@@ -1,0 +1,7 @@
+{
+  "ip": "10.11.57.173",
+  "archive_sha256": "da52106ba5b262d6a8ff59965ee8a5e81bd5687c48d1e5c18a6d1fde95e89998",
+  "deployed": false,
+  "remote_root": "~/DPGR_TB4/src/DPGR_TB4",
+  "detail": "Timeout exceeded.\n<pexpect.pty_spawn.spawn object at 0x7705f67683e0>\ncommand: /usr/bin/scp\nargs: [b'/usr/bin/scp', b'-o', b'PreferredAuthentications=password', b'-o', b'PubkeyAuthentication=no', b'-o', b'StrictHostKeyChecking=accept-new', b'-o', b'UserKnownHostsFile=/home/nguyenngocuoc/turtlebot4_ws/src/DPGR_TB4/known_hosts', b'-o', b'ConnectTimeout=7', b'/tmp/dpgr-f0-8jqejyro/source.tar.gz', b'ubuntu@10.11.57.173:DPGR_TB4/tmp/source-da52106ba5b2.tar.gz']\nbuffer (last 100 chars): ' \\r\\n'\nbefore (last 100 chars): ' \\r\\n'\nafter: <class 'pexpect.exceptions.TIMEOUT'>\nmatch: None\nmatch_index: None\nexitstatus: None\nflag_eof: False\npid: 13\nchild_fd: 5\nclosed: False\ntimeout: 45\ndelimiter: <class 'pexpect.exceptions.EOF'>\nlogfile: None\nlogfile_read: None\nlogfile_send: None\nmaxread: 2000\nignorecase: False\nsearchwindowsize: None\ndelaybeforesend: 0.05\ndelayafterclose: 0.1\ndelayafterterminate: 0.1\nsearcher: searcher_re:\n    0: EOF"
+}

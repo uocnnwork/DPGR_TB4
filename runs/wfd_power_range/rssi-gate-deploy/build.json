@@ -1,0 +1,10 @@
+{
+  "R1": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.171's  \r\nStarting >>> dpgr_tb4\r\nFinished <<< dpgr_tb4 [6.47s]\r\n\r\nSummary: 1 package finished [7.16s]\r\n"
+  },
+  "R2": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.172's  \r\nStarting >>> dpgr_tb4\r\nFinished <<< dpgr_tb4 [6.99s]\r\n\r\nSummary: 1 package finished [7.44s]\r\n"
+  }
+}

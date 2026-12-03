@@ -1,0 +1,15 @@
+{
+  "run_id": "gallery-pi5-20261129",
+  "scope": "Pi-only WFD photo gallery trial; generated JPEG images, no ROS 2 camera",
+  "route": "uoc-03 GO -> WFD -> pi5-white Client -> Ethernet -> uoc02 -> laptop browser",
+  "media_type": "photo",
+  "source_label": "uoc-03",
+  "attempted_photos": 57,
+  "delivered_photos": 57,
+  "photos_persisted_on_pi5": 57,
+  "photo_directory": "/home/pi5/DPGR_TB4/media/photos",
+  "browser_result": "All 57 photos appeared as separate thumbnails with source labels; new photos were appended during transmission.",
+  "video_rule": "video-frame updates only the latest-frame live panel and is not saved in the photo gallery",
+  "final_network_state": "uoc-03 management restored; Pi5 management restored; Pi5 WFD group removed; Pi5 receiver remained active",
+  "robot_scope": "Robot WFD backend and camera sender were not changed"
+}

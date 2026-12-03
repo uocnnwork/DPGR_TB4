@@ -1,0 +1,25 @@
+{
+  "run_id": "enroll-r3r2-20261202a",
+  "robots": {
+    "R3": {
+      "restore": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.173's  \r\nSUDO_Running timer as unit: dpgr-rejoin-restore-r3-898bcda2.timer\r\nWill run service as unit: dpgr-rejoin-restore-r3-898bcda2.service\r\n"
+      },
+      "worker": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.173's  \r\nSUDO_Running timer as unit: dpgr-rejoin-worker-r3-898bcda2.timer\r\nWill run service as unit: dpgr-rejoin-worker-r3-898bcda2.service\r\n"
+      }
+    },
+    "R2": {
+      "restore": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.172's  \r\nSUDO_Running timer as unit: dpgr-rejoin-restore-r2-898bcda2.timer\r\nWill run service as unit: dpgr-rejoin-restore-r2-898bcda2.service\r\n"
+      },
+      "worker": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.172's  \r\nSUDO_Running timer as unit: dpgr-rejoin-worker-r2-898bcda2.timer\r\nWill run service as unit: dpgr-rejoin-worker-r2-898bcda2.service\r\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "ip": "10.11.57.175",
+  "probe": {
+    "serial": "100000009477a2e3",
+    "date": {
+      "rc": 0,
+      "out": "2026-11-18T07:20:00+00:00\n"
+    },
+    "timedatectl": {
+      "rc": 0,
+      "out": "               Local time: Wed 2026-11-18 02:20:00 EST\n           Universal time: Wed 2026-11-18 07:20:00 UTC\n                 RTC time: n/a\n                Time zone: America/Toronto (EST, -0500)\nSystem clock synchronized: yes\n              NTP service: active\n          RTC in local TZ: no\n"
+    },
+    "timesyncd": {
+      "rc": 4,
+      "out": "inactive\n"
+    },
+    "ntp": {
+      "rc": 0,
+      "out": "NTP=yes\nNTPSynchronized=yes\nTimeUSec=Wed 2026-11-18 02:20:00 EST\nRTCTimeUSec=\n"
+    },
+    "route": {
+      "rc": 0,
+      "out": "10.11.57.1 dev wlan0 src 10.11.57.175 uid 1000 \n    cache \n"
+    },
+    "battery": {
+      "rc": 0,
+      "out": "0.8799999952316284\n---\n"
+    },
+    "scan_rate": {
+      "rc": 124,
+      "out": "average rate: 7.875\n\tmin: 0.122s max: 0.136s std dev: 0.00586s window: 9\naverage rate: 7.908\n\tmin: 0.122s max: 0.136s std dev: 0.00547s window: 17\n"
+    },
+    "odom_rate": {
+      "rc": 124,
+      "out": "average rate: 17.034\n\tmin: 0.007s max: 0.104s std dev: 0.02986s window: 19\naverage rate: 14.686\n\tmin: 0.007s max: 0.208s std dev: 0.03978s window: 34\n"
+    },
+    "tf_topics": {
+      "rc": 0,
+      "out": "/robot5/tf [tf2_msgs/msg/TFMessage]\n/robot5/tf_static [tf2_msgs/msg/TFMessage]\n"
+    },
+    "scan_info": {
+      "rc": 0,
+      "out": "Type: sensor_msgs/msg/LaserScan\n\nPublisher count: 2\n\nNode name: zenoh_bridge_ros2dds\nNode namespace: /\nTopic type: sensor_msgs/msg/LaserScan\nTopic type hash: RIHS01_64c191398013af96509d518dac71d5164f9382553fce5c1f8cca5be7924bd828\nEndpoint type: PUBLISHER\nGID: 01.10.81.84.fc.9a.be.9c.96.5c.7c.31.00.01.09.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nNode name: rplidar_composition\nNode namespace: /robot5\nTopic type: sensor_msgs/msg/LaserScan\nTopic type hash: RIHS01_64c191398013af96509d518dac71d5164f9382553fce5c1f8cca5be7924bd828\nEndpoint type: PUBLISHER\nGID: 01.10.f4.73.70.e0.9c.1a.36.77.4b.79.00.00.17.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (10)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nSubscription count: 1\n\nNode name: turtlebot4_diagnostics\nNode namespace: /robot5\nTopic type: sensor_msgs/msg/LaserScan\nTopic type hash: RIHS01_64c191398013af96509d518dac71d5164f9382553fce5c1f8cca5be7924bd828\nEndpoint type: SUBSCRIPTION\nGID: 01.10.10.8a.4c.70.0d.dd.51.72.3a.b9.00.00.1a.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\n"
+    },
+    "actions": {
+      "rc": 0,
+      "out": "/robot5/_do_not_use/audio_note_sequence [irobot_create_msgs/action/AudioNoteSequence]\n/robot5/_do_not_use/dock [irobot_create_msgs/action/Dock]\n/robot5/_do_not_use/drive_arc [irobot_create_msgs/action/DriveArc]\n/robot5/_do_not_use/drive_distance [irobot_create_msgs/action/DriveDistance]\n/robot5/_do_not_use/led_animation [irobot_create_msgs/action/LedAnimation]\n/robot5/_do_not_use/navigate_to_position [irobot_create_msgs/action/NavigateToPosition]\n/robot5/_do_not_use/rotate_angle [irobot_create_msgs/action/RotateAngle]\n/robot5/_do_not_use/undock [irobot_create_msgs/action/Undock]\n/robot5/_do_not_use/wall_follow [irobot_create_msgs/action/WallFollow]\n/robot5/audio_note_sequence [irobot_create_msgs/action/AudioNoteSequence]\n/robot5/dock [irobot_create_msgs/action/Dock]\n/robot5/drive_arc [irobot_create_msgs/action/DriveArc]\n/robot5/drive_distance [irobot_create_msgs/action/DriveDistance]\n/robot5/led_animation [irobot_create_msgs/action/LedAnimation]\n/robot5/navigate_to_position [irobot_create_msgs/action/NavigateToPosition]\n/robot5/rotate_angle [irobot_create_msgs/action/RotateAngle]\n/robot5/undock [irobot_create_msgs/action/Undock]\n/robot5/wall_follow [irobot_create_msgs/action/WallFollow]\n"
+    },
+    "slam_pkg": {
+      "rc": 0,
+      "out": "slam_toolbox async_slam_toolbox_node\nslam_toolbox lifelong_slam_toolbox_node\nslam_toolbox localization_slam_toolbox_node\nslam_toolbox map_and_localization_slam_toolbox_node\nslam_toolbox merge_maps_kinematic\nslam_toolbox sync_slam_toolbox_node\n"
+    },
+    "nav2_pkg": {
+      "rc": 0,
+      "out": "nav2_map_server costmap_filter_info_server\nnav2_map_server map_saver_cli\nnav2_map_server map_saver_server\nnav2_map_server map_server\n"
+    },
+    "nav2_launch": {
+      "rc": 0,
+      "out": "/opt/ros/jazzy/share/turtlebot4_navigation/launch/slam.launch.py\n/opt/ros/jazzy/share/turtlebot4_navigation/launch/localization.launch.py\n/opt/ros/jazzy/share/turtlebot4_navigation/launch/nav2.launch.py\n/opt/ros/jazzy/share/nav2_bringup/launch/tb4_loopback_simulation.launch.py\n/opt/ros/jazzy/share/nav2_bringup/launch/tb3_loopback_simulation.launch.py\n"
+    },
+    "existing_map": {
+      "rc": 0,
+      "out": "/home/ubuntu/DPGR_TB4/src/DPGR_TB4/config/robots.yaml\n/home/ubuntu/DPGR_TB4/src/DPGR_TB4/config/pi_pilot.yaml\n/home/ubuntu/DPGR_TB4/src/DPGR_TB4/config/arena.yaml\n/home/ubuntu/DPGR_TB4/src/DPGR_TB4/config/runtime.yaml\n"
+    }
+  }
+}

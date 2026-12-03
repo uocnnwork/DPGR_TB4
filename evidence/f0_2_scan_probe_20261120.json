@@ -1,0 +1,82 @@
+[
+  [
+    1,
+    {
+      "scan_info": {
+        "rc": 1,
+        "out": "Unknown topic '/robot1/scan'\n"
+      },
+      "scan_echo": {
+        "error": "timeout"
+      },
+      "odom_echo": {
+        "error": "timeout"
+      }
+    }
+  ],
+  [
+    2,
+    {
+      "scan_info": {
+        "rc": 1,
+        "out": "Unknown topic '/robot2/scan'\n"
+      },
+      "scan_echo": {
+        "error": "timeout"
+      },
+      "odom_echo": {
+        "rc": 0,
+        "out": "stamp:\n  sec: 1795169818\n  nanosec: 967552977\nframe_id: odom\n---\n"
+      }
+    }
+  ],
+  [
+    3,
+    {
+      "scan_info": {
+        "rc": 1,
+        "out": "Unknown topic '/robot3/scan'\n"
+      },
+      "scan_echo": {
+        "error": "timeout"
+      },
+      "odom_echo": {
+        "rc": 0,
+        "out": "stamp:\n  sec: 1795169818\n  nanosec: 854864950\nframe_id: odom\n---\n"
+      }
+    }
+  ],
+  [
+    4,
+    {
+      "scan_info": {
+        "rc": 0,
+        "out": "Type: sensor_msgs/msg/LaserScan\n\nPublisher count: 2\n\nNode name: rplidar_composition\nNode namespace: /robot4\nTopic type: sensor_msgs/msg/LaserScan\nTopic type hash: RIHS01_64c191398013af96509d518dac71d5164f9382553fce5c1f8cca5be7924bd828\nEndpoint type: PUBLISHER\nGID: 01.10.9d.63.80.57.68.59.d7.66.26.7e.00.00.17.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (10)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nNode name: zenoh_bridge_ros2dds\nNode namespace: /\nTopic type: sensor_msgs/msg/LaserScan\nTopic type hash: RIHS01_64c191398013af96509d518dac71d5164f9382553fce5c1f8cca5be7924bd828\nEndpoint type: PUBLISHER\nGID: 01.10.bb.69.0b.d2.c0.94.b4.5b.ba.77.00.16.23.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nSubscription count: 1\n\nNode name: turtlebot4_diagnostics\nNode namespace: /robot4\nTopic type: sensor_msgs/msg/LaserScan\nTopic type hash: RIHS01_64c191398013af96509d518dac71d5164f9382553fce5c1f8cca5be7924bd828\nEndpoint type: SUBSCRIPTION\nGID: 01.10.5a.f1.4d.33.f5.fd.ad.21.0c.e2.00.00.1a.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\n"
+      },
+      "scan_echo": {
+        "rc": 124,
+        "out": ""
+      },
+      "odom_echo": {
+        "rc": 0,
+        "out": "stamp:\n  sec: 1795169815\n  nanosec: 301415200\nframe_id: odom\n---\n"
+      }
+    }
+  ],
+  [
+    5,
+    {
+      "scan_info": {
+        "rc": 0,
+        "out": "Type: sensor_msgs/msg/LaserScan\n\nPublisher count: 2\n\nNode name: rplidar_composition\nNode namespace: /robot5\nTopic type: sensor_msgs/msg/LaserScan\nTopic type hash: RIHS01_64c191398013af96509d518dac71d5164f9382553fce5c1f8cca5be7924bd828\nEndpoint type: PUBLISHER\nGID: 01.10.4d.3a.14.cf.02.97.05.23.a2.1d.00.00.17.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (10)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nNode name: zenoh_bridge_ros2dds\nNode namespace: /\nTopic type: sensor_msgs/msg/LaserScan\nTopic type hash: RIHS01_64c191398013af96509d518dac71d5164f9382553fce5c1f8cca5be7924bd828\nEndpoint type: PUBLISHER\nGID: 01.10.c8.5f.da.d7.56.9b.55.76.85.79.00.01.08.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nSubscription count: 1\n\nNode name: turtlebot4_diagnostics\nNode namespace: /robot5\nTopic type: sensor_msgs/msg/LaserScan\nTopic type hash: RIHS01_64c191398013af96509d518dac71d5164f9382553fce5c1f8cca5be7924bd828\nEndpoint type: SUBSCRIPTION\nGID: 01.10.be.66.e8.31.1a.eb.a4.aa.fb.fe.00.00.1a.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\n"
+      },
+      "scan_echo": {
+        "error": "timeout"
+      },
+      "odom_echo": {
+        "rc": 0,
+        "out": "stamp:\n  sec: 1795169806\n  nanosec: 913030485\nframe_id: odom\n---\n"
+      }
+    }
+  ]
+]

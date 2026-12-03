@@ -1,0 +1,34 @@
+{
+  "run_id": "f21-r2r5-5200-20261121a",
+  "restore_delay_s": 215,
+  "robots": {
+    "R2": {
+      "restore_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.172's  \r\nSUDO_Running timer as unit: dpgr-f21-r2-restore-61121a.timer\r\nWill run service as unit: dpgr-f21-r2-restore-61121a.service\r\n"
+      },
+      "restore_active": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.172's  \r\nactive\r\n"
+      },
+      "worker_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.172's  \r\nSUDO_Running timer as unit: dpgr-f21-r2-worker-61121a.timer\r\nWill run service as unit: dpgr-f21-r2-worker-61121a.service\r\n"
+      }
+    },
+    "R5": {
+      "restore_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.175's  \r\nSUDO_Running timer as unit: dpgr-f21-r5-restore-61121a.timer\r\nWill run service as unit: dpgr-f21-r5-restore-61121a.service\r\n"
+      },
+      "restore_active": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.175's  \r\nactive\r\n"
+      },
+      "worker_armed": {
+        "rc": 0,
+        "out": "\rubuntu@10.11.57.175's  \r\nSUDO_Running timer as unit: dpgr-f21-r5-worker-61121a.timer\r\nWill run service as unit: dpgr-f21-r5-worker-61121a.service\r\n"
+      }
+    }
+  }
+}

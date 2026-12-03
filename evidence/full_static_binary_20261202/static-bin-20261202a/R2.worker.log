@@ -1,0 +1,11 @@
+{"started_utc_ns": 1796218227053643370, "robot_id": "R2", "run_id": "static-bin-20261202a"}
+{
+  "ready": true,
+  "issues": [],
+  "robot_id": "R2",
+  "run_id": "static-bin-20261202a"
+}
+[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/f1_4_ros/2026-12-02-20-30-35-865121-turtlebot4-15133
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [dpgr_agent-1]: process started with pid [15227]
+[INFO] [dpgr_agent-1]: process has finished cleanly [pid 15227]

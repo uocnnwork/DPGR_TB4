@@ -1,0 +1,56 @@
+{
+  "run_id": "f1-job-20261119a",
+  "robots": {
+    "R1": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "46bb8c3d5599407693186da657f2a02713e09a71f434dda418096efd884fd780",
+        "manifest.json": "3086bc9532ad05ceec8c7ab9e53469f15d910462dd347dcee145d195a63f5076",
+        "metrics.jsonl": "b16db725e60b861cc49bd9a2a259de8a8b7d4eeec71d7d497eef1b08f901dc0e"
+      },
+      "reason": ""
+    },
+    "R2": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "04cb443ad41ad0e167983858266b8d3d2adf59ae8b21598342f26a6b8bdbe95d",
+        "manifest.json": "570a33edd74e4a310877c5119b70b83b99ae9d98b1061da2e98e19e5ba053118",
+        "metrics.jsonl": "c81ef150f1d8b0ac1461c1b0fff5cad2a69b654fbd0d6f06b66574229f119ac6"
+      },
+      "reason": ""
+    },
+    "R3": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "b276ec2034aaa7ee46461542e75d84c3598077b3534bc2ba77716f574bf7d447",
+        "manifest.json": "36fe6a2f7e639e7ee7305fdcf0820e7e91811a7817d7674060716f5d8e065ac5",
+        "metrics.jsonl": "f7f8d9698baae0ef665acc387eca12abdeb2ec206790c851c5a39ebd8c8060d1"
+      },
+      "reason": ""
+    },
+    "R4": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "4e79814f42785766f571462a4c3b9cad65121546f99079905f3b95680afd195f",
+        "manifest.json": "6f6a8dca473acfb79965500ea20532d3f046121c56c3cafcd4f5d4ddbb3ec7fb",
+        "metrics.jsonl": "95a5d196fff934868c964d668c9630ebd9afedd87add709c9c2968b569b15745"
+      },
+      "reason": ""
+    },
+    "R5": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "13b5e20fbbe8379617040c8eb3795ae0404239916ac8809227d47b9bc02357ac",
+        "manifest.json": "b933b2e02babc50692100956f0481180c4829be89ca7ae7dffcab23b71a8fb7a",
+        "metrics.jsonl": "ed876474b0508dd89565c287a38997bf0c044bdb13f804e74a1d388e5dbf8295"
+      },
+      "reason": ""
+    }
+  },
+  "complete": true
+}

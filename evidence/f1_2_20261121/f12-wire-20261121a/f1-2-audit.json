@@ -1,0 +1,42 @@
+{
+  "run_id": "f12-wire-20261121a",
+  "passed": true,
+  "issues": [],
+  "status_rx": 43,
+  "nonempty_status_rx": 16,
+  "go_demand_assessments": 16,
+  "roster_learned_from_real_sd": {
+    "R2": 6,
+    "R1": 8
+  },
+  "sd_directions": [
+    {
+      "source": "R2",
+      "target": "R1",
+      "scheduled": 4,
+      "peer_request_received": 4,
+      "response_received_and_matched": 1,
+      "timeout": 2,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.6666666666666666,
+      "loss_denominator_completed_attempts": 3,
+      "rtt_ms_median": 10707.028947999788,
+      "rtt_ms_max": 10707.028947999788
+    },
+    {
+      "source": "R1",
+      "target": "R2",
+      "scheduled": 5,
+      "peer_request_received": 5,
+      "response_received_and_matched": 4,
+      "timeout": 0,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.0,
+      "loss_denominator_completed_attempts": 4,
+      "rtt_ms_median": 13822.037050998915,
+      "rtt_ms_max": 18578.794418001053
+    }
+  ],
+  "wfd_status_socket_events": 86,
+  "collected_and_restored": true
+}

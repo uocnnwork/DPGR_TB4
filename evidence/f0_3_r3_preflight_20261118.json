@@ -1,0 +1,66 @@
+{
+  "ip": "10.11.57.173",
+  "probe": {
+    "serial": "100000001e29ae6f",
+    "date": {
+      "rc": 0,
+      "out": "2026-11-18T10:55:57+00:00\n"
+    },
+    "timedatectl": {
+      "rc": 0,
+      "out": "               Local time: Wed 2026-11-18 17:55:57 +07\n           Universal time: Wed 2026-11-18 10:55:57 UTC\n                 RTC time: n/a\n                Time zone: Asia/Ho_Chi_Minh (+07, +0700)\nSystem clock synchronized: yes\n              NTP service: active\n          RTC in local TZ: no\n"
+    },
+    "timesyncd": {
+      "rc": 4,
+      "out": "inactive\n"
+    },
+    "ntp": {
+      "rc": 0,
+      "out": "NTP=yes\nNTPSynchronized=yes\nTimeUSec=Wed 2026-11-18 17:55:57 +07\nRTCTimeUSec=\n"
+    },
+    "route": {
+      "rc": 0,
+      "out": "10.11.57.1 dev wlan0 src 10.11.57.173 uid 1000 \n    cache \n"
+    },
+    "battery": {
+      "rc": 0,
+      "out": "0.9399999976158142\n---\n"
+    },
+    "scan_rate": {
+      "rc": 124,
+      "out": "WARNING: topic [/robot3/scan] does not appear to be published yet\n"
+    },
+    "odom_rate": {
+      "rc": 124,
+      "out": "WARNING: topic [/robot3/odom] does not appear to be published yet\n"
+    },
+    "tf_topics": {
+      "rc": 1,
+      "out": ""
+    },
+    "scan_info": {
+      "rc": 1,
+      "out": "Unknown topic '/robot3/scan'\n"
+    },
+    "actions": {
+      "rc": 0,
+      "out": ""
+    },
+    "slam_pkg": {
+      "rc": 0,
+      "out": "slam_toolbox async_slam_toolbox_node\nslam_toolbox lifelong_slam_toolbox_node\nslam_toolbox localization_slam_toolbox_node\nslam_toolbox map_and_localization_slam_toolbox_node\nslam_toolbox merge_maps_kinematic\nslam_toolbox sync_slam_toolbox_node\n"
+    },
+    "nav2_pkg": {
+      "rc": 0,
+      "out": "nav2_map_server costmap_filter_info_server\nnav2_map_server map_saver_cli\nnav2_map_server map_saver_server\nnav2_map_server map_server\n"
+    },
+    "nav2_launch": {
+      "rc": 0,
+      "out": "/opt/ros/jazzy/share/turtlebot4_navigation/launch/slam.launch.py\n/opt/ros/jazzy/share/turtlebot4_navigation/launch/localization.launch.py\n/opt/ros/jazzy/share/turtlebot4_navigation/launch/nav2.launch.py\n/opt/ros/jazzy/share/nav2_bringup/launch/tb4_loopback_simulation.launch.py\n/opt/ros/jazzy/share/nav2_bringup/launch/tb3_loopback_simulation.launch.py\n"
+    },
+    "existing_map": {
+      "rc": 0,
+      "out": "/home/ubuntu/DPGR_TB4/src/DPGR_TB4/config/robots.yaml\n/home/ubuntu/DPGR_TB4/src/DPGR_TB4/config/pi_pilot.yaml\n/home/ubuntu/DPGR_TB4/src/DPGR_TB4/config/arena.yaml\n/home/ubuntu/DPGR_TB4/src/DPGR_TB4/config/runtime.yaml\n"
+    }
+  }
+}

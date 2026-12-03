@@ -1,0 +1,26 @@
+{
+  "ip": "10.11.57.173",
+  "probe": {
+    "serial": "100000001e29ae6f",
+    "boot_id": {
+      "rc": 0,
+      "out": "ea71667f-8567-4435-8af6-dbf3ee32635e\n"
+    },
+    "uptime_s": {
+      "rc": 0,
+      "out": "44.67\n"
+    },
+    "date": {
+      "rc": 0,
+      "out": "2026-11-18T07:04:12+00:00\n"
+    },
+    "service": {
+      "rc": 0,
+      "out": "active\n"
+    },
+    "topics": {
+      "rc": 0,
+      "out": "/parameter_events [rcl_interfaces/msg/ParameterEvent]\n/rosout [rcl_interfaces/msg/Log]\n"
+    }
+  }
+}

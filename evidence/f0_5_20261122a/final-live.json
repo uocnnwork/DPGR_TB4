@@ -1,0 +1,322 @@
+{
+  "R1": {
+    "passed": true,
+    "live": {
+      "restore": {
+        "robot_id": "R1",
+        "run_id": "f05-20261122a",
+        "serial": "1000000034433c48",
+        "started_utc_ns": 1795341824933068862,
+        "commands": {
+          "stop_find": {
+            "rc": 0,
+            "out": "OK\n"
+          },
+          "cancel": {
+            "rc": 0,
+            "out": "FAIL\n"
+          },
+          "p2p_managed": {
+            "rc": 0,
+            "out": ""
+          },
+          "wlan_managed": {
+            "rc": 0,
+            "out": ""
+          },
+          "up": {
+            "rc": 0,
+            "out": "Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/13)\n"
+          },
+          "uuid_after": {
+            "rc": 0,
+            "out": "17a49e49-dcf5-3ed7-b087-7ea3318689e4\n"
+          },
+          "ipv4_after": {
+            "rc": 0,
+            "out": "[{\"ifindex\":4,\"ifname\":\"wlan0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"fq_codel\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.11.57.171\",\"prefixlen\":20,\"broadcast\":\"10.11.63.255\",\"scope\":\"global\",\"noprefixroute\":true,\"label\":\"wlan0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]}]\n"
+          }
+        },
+        "iw_verified": true,
+        "new_p2p_interfaces_remaining": [],
+        "txpower": {
+          "baseline_dbm": 31.0,
+          "before_dbm": 31.0,
+          "commands": [],
+          "after_dbm": 31.0,
+          "verified": true
+        },
+        "passed": true,
+        "finished_utc_ns": 1795341833547286513
+      },
+      "ssh_reachable": true,
+      "uuid": "17a49e49-dcf5-3ed7-b087-7ea3318689e4",
+      "ip": "wlan0            UP             10.11.57.171/20",
+      "wlan_managed": "yes",
+      "shared_supplicant": "active",
+      "private_marker": false,
+      "txpower_dbm": 31.0,
+      "boot_id": "982a9939-0f2a-421f-92da-1d6480e11082"
+    },
+    "agent": {
+      "agent_active": false,
+      "private_marker": false
+    }
+  },
+  "R2": {
+    "passed": true,
+    "live": {
+      "restore": {
+        "robot_id": "R2",
+        "run_id": "f05-20261122a",
+        "serial": "100000007cf13c87",
+        "started_utc_ns": 1795341891548871342,
+        "commands": {
+          "stop_find": {
+            "rc": 0,
+            "out": "OK\n"
+          },
+          "cancel": {
+            "rc": 0,
+            "out": "FAIL\n"
+          },
+          "p2p_managed": {
+            "rc": 0,
+            "out": ""
+          },
+          "wlan_managed": {
+            "rc": 0,
+            "out": ""
+          },
+          "up": {
+            "rc": 0,
+            "out": "Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/15)\n"
+          },
+          "uuid_after": {
+            "rc": 0,
+            "out": "17a49e49-dcf5-3ed7-b087-7ea3318689e4\n"
+          },
+          "ipv4_after": {
+            "rc": 0,
+            "out": "[{\"ifindex\":4,\"ifname\":\"wlan0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"fq_codel\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.11.57.172\",\"prefixlen\":20,\"broadcast\":\"10.11.63.255\",\"scope\":\"global\",\"noprefixroute\":true,\"label\":\"wlan0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]}]\n"
+          }
+        },
+        "iw_verified": true,
+        "new_p2p_interfaces_remaining": [],
+        "txpower": {
+          "baseline_dbm": 31.0,
+          "before_dbm": 31.0,
+          "commands": [],
+          "after_dbm": 31.0,
+          "verified": true
+        },
+        "passed": true,
+        "finished_utc_ns": 1795341899876085666
+      },
+      "ssh_reachable": true,
+      "uuid": "17a49e49-dcf5-3ed7-b087-7ea3318689e4",
+      "ip": "wlan0            UP             10.11.57.172/20",
+      "wlan_managed": "yes",
+      "shared_supplicant": "active",
+      "private_marker": false,
+      "txpower_dbm": 31.0,
+      "boot_id": "ccb47de0-b578-4e2c-97fa-80025ea78ff9"
+    },
+    "agent": {
+      "agent_active": false,
+      "private_marker": false
+    }
+  },
+  "R3": {
+    "passed": true,
+    "live": {
+      "restore": {
+        "robot_id": "R3",
+        "run_id": "f05-20261122a",
+        "serial": "100000001e29ae6f",
+        "started_utc_ns": 1795341933609479291,
+        "commands": {
+          "stop_find": {
+            "rc": 0,
+            "out": "OK\n"
+          },
+          "cancel": {
+            "rc": 0,
+            "out": "FAIL\n"
+          },
+          "p2p_managed": {
+            "rc": 0,
+            "out": ""
+          },
+          "wlan_managed": {
+            "rc": 0,
+            "out": ""
+          },
+          "up": {
+            "rc": 0,
+            "out": "Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/5)\n"
+          },
+          "uuid_after": {
+            "rc": 0,
+            "out": "17a49e49-dcf5-3ed7-b087-7ea3318689e4\n"
+          },
+          "ipv4_after": {
+            "rc": 0,
+            "out": "[{\"ifindex\":4,\"ifname\":\"wlan0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"fq_codel\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.11.57.173\",\"prefixlen\":20,\"broadcast\":\"10.11.63.255\",\"scope\":\"global\",\"noprefixroute\":true,\"label\":\"wlan0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]}]\n"
+          }
+        },
+        "iw_verified": true,
+        "new_p2p_interfaces_remaining": [],
+        "txpower": {
+          "baseline_dbm": 31.0,
+          "before_dbm": 31.0,
+          "commands": [],
+          "after_dbm": 31.0,
+          "verified": true
+        },
+        "passed": true,
+        "finished_utc_ns": 1795341941846678981
+      },
+      "ssh_reachable": true,
+      "uuid": "17a49e49-dcf5-3ed7-b087-7ea3318689e4",
+      "ip": "wlan0            UP             10.11.57.173/20",
+      "wlan_managed": "yes",
+      "shared_supplicant": "active",
+      "private_marker": false,
+      "txpower_dbm": 31.0,
+      "boot_id": "60267f2c-4a0e-4b42-ba3f-3da16976ee35"
+    },
+    "agent": {
+      "agent_active": false,
+      "private_marker": false
+    }
+  },
+  "R4": {
+    "passed": true,
+    "live": {
+      "restore": {
+        "robot_id": "R4",
+        "run_id": "f05-20261122a",
+        "serial": "100000006fcd8c34",
+        "started_utc_ns": 1753826587495447295,
+        "commands": {
+          "stop_find": {
+            "rc": 0,
+            "out": "OK\n"
+          },
+          "cancel": {
+            "rc": 0,
+            "out": "FAIL\n"
+          },
+          "p2p_managed": {
+            "rc": 0,
+            "out": ""
+          },
+          "wlan_managed": {
+            "rc": 0,
+            "out": ""
+          },
+          "up": {
+            "rc": 0,
+            "out": "Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/4)\n"
+          },
+          "uuid_after": {
+            "rc": 0,
+            "out": "17a49e49-dcf5-3ed7-b087-7ea3318689e4\n"
+          },
+          "ipv4_after": {
+            "rc": 0,
+            "out": "[{\"ifindex\":4,\"ifname\":\"wlan0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"fq_codel\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.11.57.174\",\"prefixlen\":20,\"broadcast\":\"10.11.63.255\",\"scope\":\"global\",\"noprefixroute\":true,\"label\":\"wlan0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]}]\n"
+          }
+        },
+        "iw_verified": true,
+        "new_p2p_interfaces_remaining": [],
+        "txpower": {
+          "baseline_dbm": 31.0,
+          "before_dbm": 31.0,
+          "commands": [],
+          "after_dbm": 31.0,
+          "verified": true
+        },
+        "passed": true,
+        "finished_utc_ns": 1753826594981259377
+      },
+      "ssh_reachable": true,
+      "uuid": "17a49e49-dcf5-3ed7-b087-7ea3318689e4",
+      "ip": "wlan0            UP             10.11.57.174/20",
+      "wlan_managed": "yes",
+      "shared_supplicant": "active",
+      "private_marker": false,
+      "txpower_dbm": 31.0,
+      "boot_id": "3071c8c4-3f46-4190-95ea-aae66b082148"
+    },
+    "agent": {
+      "agent_active": false,
+      "private_marker": false
+    }
+  },
+  "R5": {
+    "passed": true,
+    "live": {
+      "restore": {
+        "robot_id": "R5",
+        "run_id": "f05-20261122a",
+        "serial": "100000009477a2e3",
+        "started_utc_ns": 1795342102560220927,
+        "commands": {
+          "stop_find": {
+            "rc": 0,
+            "out": "OK\n"
+          },
+          "cancel": {
+            "rc": 0,
+            "out": "FAIL\n"
+          },
+          "p2p_managed": {
+            "rc": 0,
+            "out": ""
+          },
+          "wlan_managed": {
+            "rc": 0,
+            "out": ""
+          },
+          "up": {
+            "rc": 0,
+            "out": "Connection successfully activated (D-Bus active path: /org/freedesktop/NetworkManager/ActiveConnection/11)\n"
+          },
+          "uuid_after": {
+            "rc": 0,
+            "out": "17a49e49-dcf5-3ed7-b087-7ea3318689e4\n"
+          },
+          "ipv4_after": {
+            "rc": 0,
+            "out": "[{\"ifindex\":4,\"ifname\":\"wlan0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"fq_codel\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.11.57.175\",\"prefixlen\":20,\"broadcast\":\"10.11.63.255\",\"scope\":\"global\",\"noprefixroute\":true,\"label\":\"wlan0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]}]\n"
+          }
+        },
+        "iw_verified": true,
+        "new_p2p_interfaces_remaining": [],
+        "txpower": {
+          "baseline_dbm": 31.0,
+          "before_dbm": 31.0,
+          "commands": [],
+          "after_dbm": 31.0,
+          "verified": true
+        },
+        "passed": true,
+        "finished_utc_ns": 1795342110945493187
+      },
+      "ssh_reachable": true,
+      "uuid": "17a49e49-dcf5-3ed7-b087-7ea3318689e4",
+      "ip": "wlan0            UP             10.11.57.175/20",
+      "wlan_managed": "yes",
+      "shared_supplicant": "active",
+      "private_marker": false,
+      "txpower_dbm": 31.0,
+      "boot_id": "23308cdf-58b0-439c-a8fa-4bc3f13014ed"
+    },
+    "agent": {
+      "agent_active": false,
+      "private_marker": false
+    }
+  }
+}

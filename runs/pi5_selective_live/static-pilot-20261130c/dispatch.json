@@ -1,0 +1,17 @@
+{
+  "run_id": "static-pilot-20261130c",
+  "robots": [
+    "R2",
+    "R1",
+    "R5",
+    "R3",
+    "R4"
+  ],
+  "pi5_go": "R2",
+  "duration_s": 0,
+  "token_staged": true,
+  "restore_armed": true,
+  "stationary": true,
+  "pilot": true,
+  "manual_stop": true
+}

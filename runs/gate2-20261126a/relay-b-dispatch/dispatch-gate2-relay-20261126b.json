@@ -1,0 +1,32 @@
+{
+  "run_id": "gate2-relay-20261126b",
+  "mode": "relay",
+  "duration_s": 480,
+  "robots": {
+    "R2": {
+      "restore_armed": true,
+      "restore_active": true,
+      "worker_armed": true
+    },
+    "R1": {
+      "restore_armed": true,
+      "restore_active": true,
+      "worker_armed": true
+    },
+    "R4": {
+      "restore_armed": true,
+      "restore_active": true,
+      "worker_armed": true
+    },
+    "R3": {
+      "restore_armed": true,
+      "restore_active": true,
+      "worker_armed": true
+    },
+    "R5": {
+      "restore_armed": true,
+      "restore_active": true,
+      "worker_armed": true
+    }
+  }
+}

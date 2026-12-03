@@ -1,0 +1,35 @@
+{
+  "ip": "10.11.57.175",
+  "probe": {
+    "robot_id": "R5",
+    "serial": "100000009477a2e3",
+    "env": {
+      "rc": 0,
+      "out": "rmw_cyclonedds_cpp\n0\n\nTrue\n"
+    },
+    "usb": {
+      "rc": 0,
+      "out": "Bus 001 Device 008: ID 03e7:f63b Intel Myriad VPU [Movidius Neural Compute Stick]\n"
+    },
+    "camera_process": {
+      "rc": 0,
+      "out": "   1541 /opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=oakd_container -r __ns:=/robot5\n"
+    },
+    "camera_topics": {
+      "rc": 0,
+      "out": "/robot5/oakd/imu/data [sensor_msgs/msg/Imu]\n/robot5/oakd/rgb/preview/camera_info [sensor_msgs/msg/CameraInfo]\n/robot5/oakd/rgb/preview/image_raw [sensor_msgs/msg/Image]\n/robot5/oakd/rgb/preview/image_raw/compressed [sensor_msgs/msg/CompressedImage]\n/robot5/oakd/rgb/preview/image_raw/compressedDepth [sensor_msgs/msg/CompressedImage]\n/robot5/oakd/rgb/preview/image_raw/theora [theora_image_transport/msg/Packet]\n/robot5/oakd/rgb/preview/image_raw/zstd [sensor_msgs/msg/CompressedImage]\n"
+    },
+    "camera_info": {
+      "rc": 0,
+      "out": "Type: sensor_msgs/msg/Image\n\nPublisher count: 2\n\nNode name: zenoh_bridge_ros2dds\nNode namespace: /\nTopic type: sensor_msgs/msg/Image\nTopic type hash: RIHS01_d31d41a9a4c4bc8eae9be757b0beed306564f7526c88ea6a4588fb9582527d47\nEndpoint type: PUBLISHER\nGID: 01.10.73.ca.cf.de.f0.2e.c9.08.ed.5c.00.01.cc.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nNode name: oakd\nNode namespace: /robot5\nTopic type: sensor_msgs/msg/Image\nTopic type hash: RIHS01_d31d41a9a4c4bc8eae9be757b0beed306564f7526c88ea6a4588fb9582527d47\nEndpoint type: PUBLISHER\nGID: 01.10.80.b4.89.60.22.4d.0a.b7.65.05.00.00.3d.03\nQoS profile:\n  Reliability: RELIABLE\n  History (Depth): KEEP_LAST (10)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\nSubscription count: 1\n\nNode name: turtlebot4_diagnostics\nNode namespace: /robot5\nTopic type: sensor_msgs/msg/Image\nTopic type hash: RIHS01_d31d41a9a4c4bc8eae9be757b0beed306564f7526c88ea6a4588fb9582527d47\nEndpoint type: SUBSCRIPTION\nGID: 01.10.ad.09.9c.78.9c.7b.f6.a3.f4.3a.00.00.1b.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): KEEP_LAST (5)\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\n"
+    },
+    "camera_services": {
+      "rc": 0,
+      "out": "/robot5/oakd/start_camera [std_srvs/srv/Trigger]\n/robot5/oakd/stop_camera [std_srvs/srv/Trigger]\n"
+    },
+    "sample": {
+      "rc": 0,
+      "out": "{\"samples\": [{\"kind\": \"compressed\", \"topic\": \"/robot5/oakd/rgb/preview/image_raw/compressed\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8; jpeg compressed bgr8\", \"raw_bytes\": 18750, \"jpeg_quality_80_bytes\": 18750, \"stamp_ns\": 1795348870701297925, \"receive_ns\": 1795348870755656286}, {\"kind\": \"raw\", \"topic\": \"/robot5/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 8924, \"stamp_ns\": 1795348870701297925, \"receive_ns\": 1795348870760574363}, {\"kind\": \"compressed\", \"topic\": \"/robot5/oakd/rgb/preview/image_raw/compressed\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8; jpeg compressed bgr8\", \"raw_bytes\": 18757, \"jpeg_quality_80_bytes\": 18757, \"stamp_ns\": 1795348870734626542, \"receive_ns\": 1795348870773892191}, {\"kind\": \"raw\", \"topic\": \"/robot5/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 8914, \"stamp_ns\": 1795348870734626542, \"receive_ns\": 1795348870786798335}, {\"kind\": \"raw\", \"topic\": \"/robot5/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 8909, \"stamp_ns\": 1795348870767955582, \"receive_ns\": 1795348870815809853}, {\"kind\": \"raw\", \"topic\": \"/robot5/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 8895, \"stamp_ns\": 1795348870801284201, \"receive_ns\": 1795348870851768517}, {\"kind\": \"raw\", \"topic\": \"/robot5/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 8938, \"stamp_ns\": 1795348870834612782, \"receive_ns\": 1795348870883064769}, {\"kind\": \"raw\", \"topic\": \"/robot5/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 8910, \"stamp_ns\": 1795348870867941201, \"receive_ns\": 1795348870915781683}, {\"kind\": \"raw\", \"topic\": \"/robot5/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 8917, \"stamp_ns\": 1795348870901269841, \"receive_ns\": 1795348870949203577}, {\"kind\": \"raw\", \"topic\": \"/robot5/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 8923, \"stamp_ns\": 1795348870934598484, \"receive_ns\": 1795348870987506270}, {\"kind\": \"raw\", \"topic\": \"/robot5/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 8906, \"stamp_ns\": 1795348870967927130, \"receive_ns\": 1795348871014345480}, {\"kind\": \"raw\", \"topic\": \"/robot5/oakd/rgb/preview/image_raw\", \"width\": 250, \"height\": 250, \"encoding\": \"bgr8\", \"raw_bytes\": 187500, \"jpeg_quality_80_bytes\": 8899, \"stamp_ns\": 1795348871001255931, \"receive_ns\": 1795348871052037990}], \"observed_count\": 12, \"raw_distinct\": 10, \"raw_fps\": 30.00419998791431, \"graph_publishers\": [[\"/robot5/oakd/imu/data\", [\"sensor_msgs/msg/Imu\"]], [\"/robot5/oakd/rgb/preview/camera_info\", [\"sensor_msgs/msg/CameraInfo\"]], [\"/robot5/oakd/rgb/preview/image_raw\", [\"sensor_msgs/msg/Image\"]], [\"/robot5/oakd/rgb/preview/image_raw/compressed\", [\"sensor_msgs/msg/CompressedImage\"]], [\"/robot5/oakd/rgb/preview/image_raw/compressedDepth\", [\"sensor_msgs/msg/CompressedImage\"]], [\"/robot5/oakd/rgb/preview/image_raw/theora\", [\"theora_image_transport/msg/Packet\"]], [\"/robot5/oakd/rgb/preview/image_raw/zstd\", [\"sensor_msgs/msg/CompressedImage\"]]]}\n"
+    }
+  }
+}

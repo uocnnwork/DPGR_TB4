@@ -1,0 +1,56 @@
+{
+  "config": {
+    "acceptance": "persistent_rejoin",
+    "frequency_mhz": 5200,
+    "interface": "wlan0",
+    "join_timeout_s": 55,
+    "measurement": {
+      "probe_interval_s": 0.5,
+      "stable_probes": 3,
+      "stable_window_s": 5.0,
+      "supplicant_debug": false,
+      "capture_iw_events": false
+    },
+    "node_id": "r4-go",
+    "output_root": "/home/ubuntu/DPGR_TB4/runs/pi_wfd_verify",
+    "p2p_device": "p2p-dev-wlan0",
+    "peer_id": "r5-client",
+    "persistent_invite_delay_s": 2,
+    "port": 47770,
+    "rejoin_after_s": 70,
+    "restore_grace_s": 20,
+    "role": "go",
+    "run_id": "tb4-pr-r4r5-20261202-082330",
+    "runtime_s": 150,
+    "start_at_utc": "2026-12-02T08:24:40.151196+00:00",
+    "start_delay_s": 53.907973527908325,
+    "subnet": "10.77.1.0/24",
+    "traffic": {
+      "offered_kbps": 0,
+      "payload_bytes": 512
+    },
+    "tx_power_dbm": 24,
+    "handoff_find_mode": "default",
+    "handoff_after_s": 10,
+    "study": {
+      "cohort": "unlabelled",
+      "condition_id": "unspecified",
+      "trial": 1,
+      "distance_m": null,
+      "environment": "unspecified",
+      "participants": [],
+      "execution_order": null,
+      "random_seed": null
+    }
+  },
+  "original_uuid": "17a49e49-dcf5-3ed7-b087-7ea3318689e4",
+  "supplicant_service_active": true,
+  "original_tx_power_dbm": 31.0,
+  "worker_unit": "tcv-5ef301a5-worker",
+  "restore_unit": "tcv-5ef301a5-restore",
+  "start_mono": 24895.69324041891,
+  "deadline_mono": 25045.693241715908,
+  "group": null,
+  "group_ifindex": null,
+  "control_dir": "/run/tcv-5ef301a5"
+}

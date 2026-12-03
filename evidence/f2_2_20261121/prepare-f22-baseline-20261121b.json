@@ -1,0 +1,24 @@
+{
+  "run_id": "f22-baseline-20261121b",
+  "mode": "baseline",
+  "code_sha256": "c04db36f6d1eef3306cea21398dd709e87e638da8948d1c49e3503bc8a1a0033",
+  "runtime_sha256": {
+    "R2": "ac3747073a28ee9306483945648868cc66b682a060be53fd125da48e3349ccf7",
+    "R1": "ac3747073a28ee9306483945648868cc66b682a060be53fd125da48e3349ccf7",
+    "R5": "894afe2b032494b5e6b1440222af111807826e39c7a8bf45ee15807ffab3312e"
+  },
+  "robots": {
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"code_sha256\": \"c04db36f6d1eef3306cea21398dd709e87e638da8948d1c49e3503bc8a1a0033\", \"runtime_sha256\": \"ac3747073a28ee9306483945648868cc66b682a060be53fd125da48e3349ccf7\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f22-baseline-20261121b-R2.json\"}\r\n"
+    },
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"code_sha256\": \"c04db36f6d1eef3306cea21398dd709e87e638da8948d1c49e3503bc8a1a0033\", \"runtime_sha256\": \"ac3747073a28ee9306483945648868cc66b682a060be53fd125da48e3349ccf7\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f22-baseline-20261121b-R1.json\"}\r\n"
+    },
+    "R5": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot_id\": \"R5\", \"code_sha256\": \"c04db36f6d1eef3306cea21398dd709e87e638da8948d1c49e3503bc8a1a0033\", \"runtime_sha256\": \"894afe2b032494b5e6b1440222af111807826e39c7a8bf45ee15807ffab3312e\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f22-baseline-20261121b-R5.json\"}\r\n"
+    }
+  }
+}

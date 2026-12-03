@@ -1,0 +1,29 @@
+{
+  "R2": {
+    "transfer_rc": 0,
+    "verify_rc": 0,
+    "file_count": 3,
+    "verified": true,
+    "hashes": {
+      "metrics.jsonl": "45e0f4f433e71acc71ba9dd34ed011e68b4152cd7be7fa91849ea8b420322b36",
+      "events.jsonl": "cedef468127a281e836b92f5a3342afb8bcbfbb9d3f353cd5b0c44d4d85ef8fe",
+      "manifest.json": "7cd8951ed2cb7b81467b5a2b388d08486ee69f49b757b1afe229135c211aeb8b"
+    }
+  },
+  "R1": {
+    "verified": false,
+    "reason": "log_access_failed",
+    "detail": "ssh: connect to host 10.11.57.171 port 22: Connection timed out\r\r\n"
+  },
+  "R5": {
+    "transfer_rc": 0,
+    "verify_rc": 0,
+    "file_count": 3,
+    "verified": true,
+    "hashes": {
+      "metrics.jsonl": "1cf0a98f15e384e555ba92d6ec7b8a8fa2931cb0f2d9d2e16d29eb6a192bc724",
+      "events.jsonl": "6c5bc98d48bddba41deed3910d80e27a6b7a088cf0a4e4941dd7f1791fd405ad",
+      "manifest.json": "d99e644ab4d19439f85c7eeba73326d8bc8c55d5a2c1de3406aa159f3b731fd0"
+    }
+  }
+}

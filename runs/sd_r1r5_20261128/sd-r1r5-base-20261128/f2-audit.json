@@ -1,0 +1,40 @@
+{
+  "run_id": "sd-r1r5-base-20261128",
+  "go_a": "R1",
+  "go_b": "R5",
+  "sd_directions": [
+    {
+      "source": "R1",
+      "target": "R5",
+      "scheduled": 3,
+      "peer_request_received": 3,
+      "response_received_and_matched": 2,
+      "matched_via_mirror": 0,
+      "timeout": 1,
+      "censored_at_run_end": 0,
+      "loss_fraction": 0.3333333333333333,
+      "loss_denominator_completed_attempts": 3,
+      "rtt_ms_median": 24392.11988900024,
+      "rtt_ms_max": 32090.56153200072
+    },
+    {
+      "source": "R5",
+      "target": "R1",
+      "scheduled": 3,
+      "peer_request_received": 3,
+      "response_received_and_matched": 0,
+      "matched_via_mirror": 0,
+      "timeout": 2,
+      "censored_at_run_end": 1,
+      "loss_fraction": 1.0,
+      "loss_denominator_completed_attempts": 2,
+      "rtt_ms_median": null,
+      "rtt_ms_max": null
+    }
+  ],
+  "client": null,
+  "f2_1_evidence_complete": false,
+  "issues": [
+    "R5->R1: no end-to-end SD exchange"
+  ]
+}

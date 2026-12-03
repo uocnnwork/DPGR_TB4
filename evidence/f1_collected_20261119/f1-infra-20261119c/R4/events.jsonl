@@ -1,0 +1,3 @@
+{"schema_version":1,"run_id":"f1-infra-20261119c","robot_id":"R4","seq":1,"utc_ns":1753821125574327940,"monotonic_ns":2963919733956,"event":"AGENT_STARTED","mode":"F1_INFRASTRUCTURE","initial_role":"CLIENT"}
+{"schema_version":1,"run_id":"f1-infra-20261119c","robot_id":"R4","seq":6,"utc_ns":1753821137763843297,"monotonic_ns":2976109248627,"event":"RUN_DURATION_ELAPSED","configured_s":12}
+{"schema_version":1,"run_id":"f1-infra-20261119c","robot_id":"R4","seq":7,"utc_ns":1753821137768028122,"monotonic_ns":2976113435137,"event":"AGENT_STOPPED"}

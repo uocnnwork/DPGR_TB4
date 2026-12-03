@@ -1,0 +1,9 @@
+{
+  "ip": "10.11.57.174",
+  "probe": {
+    "serial": "100000006fcd8c34",
+    "rc": 0,
+    "stdout": "{\"command_mps\": 0.03, \"command_duration_s\": 0.753225265000026, \"odom_samples\": 16, \"displacement_m\": 0.01566854492568041, \"peak_reported_speed_mps\": 0.03153876844902028, \"motion_started\": true}\n",
+    "stderr": ""
+  }
+}

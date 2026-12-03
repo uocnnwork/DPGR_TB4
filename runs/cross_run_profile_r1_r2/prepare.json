@@ -1,0 +1,15 @@
+{
+  "run_id": "crossrun-r1r2-no-pbc-20261202b",
+  "code_sha256": "0afe954e9c7c0d46c85c6ebb250101e1319d79538243317f748e7097bd2d0071",
+  "runtime_sha256": "ba16f32ae69eb4af005bf44855a95a25951a6419c77a09a6f38e98f1d0362bf3",
+  "robots": {
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/crossrun-r1r2-no-pbc-20261202b-R1.json\", \"code_sha256\": \"0afe954e9c7c0d46c85c6ebb250101e1319d79538243317f748e7097bd2d0071\"}\r\n"
+    },
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/crossrun-r1r2-no-pbc-20261202b-R2.json\", \"code_sha256\": \"0afe954e9c7c0d46c85c6ebb250101e1319d79538243317f748e7097bd2d0071\"}\r\n"
+    }
+  }
+}

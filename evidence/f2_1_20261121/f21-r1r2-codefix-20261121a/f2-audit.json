@@ -1,0 +1,36 @@
+{
+  "run_id": "f21-r1r2-codefix-20261121a",
+  "go_a": "R1",
+  "go_b": "R2",
+  "sd_directions": [
+    {
+      "source": "R1",
+      "target": "R2",
+      "scheduled": 6,
+      "peer_request_received": 5,
+      "response_received_and_matched": 3,
+      "timeout": 2,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.4,
+      "loss_denominator_completed_attempts": 5,
+      "rtt_ms_median": 9460.726233999594,
+      "rtt_ms_max": 17284.596760000568
+    },
+    {
+      "source": "R2",
+      "target": "R1",
+      "scheduled": 6,
+      "peer_request_received": 5,
+      "response_received_and_matched": 3,
+      "timeout": 2,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.4,
+      "loss_denominator_completed_attempts": 5,
+      "rtt_ms_median": 14329.830787999526,
+      "rtt_ms_max": 14741.194928999903
+    }
+  ],
+  "client": null,
+  "f2_1_evidence_complete": true,
+  "issues": []
+}

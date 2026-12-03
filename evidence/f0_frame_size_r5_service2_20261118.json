@@ -1,0 +1,30 @@
+{
+  "ip": "10.11.57.175",
+  "probe": {
+    "rc": 0,
+    "frame": {
+      "start": {
+        "error": "service_unavailable",
+        "visible_oakd_services": [
+          "/robot5/oakd/start_camera",
+          "/robot5/oakd/stop_camera"
+        ],
+        "ros_domain_id": "0",
+        "rmw": "rmw_cyclonedds_cpp"
+      },
+      "frame": {
+        "error": "camera_start_failed"
+      },
+      "restore_stop": {
+        "error": "service_unavailable",
+        "visible_oakd_services": [
+          "/robot5/oakd/start_camera",
+          "/robot5/oakd/stop_camera"
+        ],
+        "ros_domain_id": "0",
+        "rmw": "rmw_cyclonedds_cpp"
+      }
+    },
+    "stderr": ""
+  }
+}

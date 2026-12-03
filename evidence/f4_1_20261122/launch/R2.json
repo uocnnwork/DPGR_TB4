@@ -1,0 +1,4 @@
+{
+  "rc": 0,
+  "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"run_id\": \"f41-static-20261122a\", \"rc\": 0, \"started_utc_ns\": 1795344145009903074, \"ended_utc_ns\": 1795344217340255611, \"manifest\": true, \"metrics\": true, \"console_tail\": \"[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/f4_1/2026-11-22-17-42-29-378459-[REDACTED]-4221\\n[INFO] [launch]: Default logging verbosity is set to INFO\\n[INFO] [dpgr_agent-1]: process started with pid [4225]\\n[INFO] [dpgr_agent-1]: process has finished cleanly [pid 4225]\\n\"}\r\n"
+}

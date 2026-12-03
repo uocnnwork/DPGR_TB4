@@ -1,0 +1,212 @@
+{
+  "run_id": "tb4-t32-range-20261128-072226",
+  "reported_positions_m": {
+    "R1": [
+      -3.0,
+      0.0
+    ],
+    "R2": [
+      -7.5,
+      10.2
+    ]
+  },
+  "estimated_separation_m": 11.149,
+  "nodes": {
+    "R1": {
+      "files": {
+        "session.log": true,
+        "summary.json": true,
+        "restore.json": true,
+        "phase_trace.json": false,
+        "evidence.json": true
+      },
+      "sha256": {
+        "session.log": "e80f7079733f3e96ff6b9c34bf4515421c1c0f3fca06aa1296ed869d05217ced",
+        "summary.json": "4d9173696bc53d85b314d4af6d73f30efa1450dcc7877ec4ac60404d0b8017f0",
+        "restore.json": "92c6b4871455a7ba95cf4038635e5dfb3a27d17c95445fcdfef15a05a77c8bc1",
+        "evidence.json": "32db2ff0f21f5960e511f1d6688a91d74ba919f15e5f4770f3ac4a8a651519b9"
+      },
+      "summary": {
+        "status": "passed",
+        "acceptance": "f2_sequence",
+        "role": "go",
+        "run_id": "tb4-t32-range-20261128-072226",
+        "attempts": [
+          {
+            "index": 0,
+            "route": "fresh_go_no_profile",
+            "status": "passed",
+            "elapsed_s": 28.534989,
+            "group": "p2p-wlan0-0",
+            "address": "10.77.1.1",
+            "addressing": "static"
+          }
+        ],
+        "all_attempts_passed": true,
+        "reason": null,
+        "restore_verified": true
+      },
+      "restore": {
+        "verified": true,
+        "errors": []
+      },
+      "key_events": [
+        {
+          "utc": "2026-11-28T07:23:36.847607+00:00",
+          "mono_ns": 18262444424928,
+          "run_id": "tb4-t32-range-20261128-072226",
+          "node_id": "r1-go",
+          "event": "TX_POWER_APPLIED",
+          "requested_dbm": 24.0,
+          "observed_dbm": 24.0
+        },
+        {
+          "utc": "2026-11-28T07:23:37.311439+00:00",
+          "mono_ns": 18262908263470,
+          "run_id": "tb4-t32-range-20261128-072226",
+          "node_id": "r1-go",
+          "event": "GROUP_STARTED",
+          "interface": "p2p-wlan0-0",
+          "role": "GO",
+          "ifindex": 12
+        },
+        {
+          "utc": "2026-11-28T07:23:37.386582+00:00",
+          "mono_ns": 18262983405261,
+          "run_id": "tb4-t32-range-20261128-072226",
+          "node_id": "r1-go",
+          "event": "GROUP_STARTED",
+          "interface": "p2p-wlan0-0",
+          "role": "GO",
+          "ifindex": 12
+        },
+        {
+          "utc": "2026-11-28T07:23:37.445074+00:00",
+          "mono_ns": 18263041888797,
+          "run_id": "tb4-t32-range-20261128-072226",
+          "node_id": "r1-go",
+          "event": "IP_READY",
+          "address": "10.77.1.1",
+          "interface": "p2p-wlan0-0"
+        },
+        {
+          "utc": "2026-11-28T07:25:21.220522+00:00",
+          "mono_ns": 18366817336590,
+          "run_id": "tb4-t32-range-20261128-072226",
+          "node_id": "r1-go",
+          "event": "TX_POWER_RESTORED",
+          "expected_dbm": 31.0,
+          "observed_dbm": 31.0
+        },
+        {
+          "utc": "2026-11-28T07:25:21.276737+00:00",
+          "mono_ns": 18366873558282,
+          "run_id": "tb4-t32-range-20261128-072226",
+          "node_id": "r1-go",
+          "event": "RESTORE_VERIFIED",
+          "original_uuid": "17a49e49-dcf5-3ed7-b087-7ea3318689e4"
+        }
+      ],
+      "passed": true
+    },
+    "R2": {
+      "files": {
+        "session.log": true,
+        "summary.json": true,
+        "restore.json": true,
+        "phase_trace.json": false,
+        "evidence.json": true
+      },
+      "sha256": {
+        "session.log": "b02c8f915160f7b7d7a0c09ab1daa39a67a8154cb047430e6e11b8f7921c8019",
+        "summary.json": "ac8f8ef7c99eb4f1fde6ddca86162464807f5ba665663eb7139deefb49eb38a6",
+        "restore.json": "92c6b4871455a7ba95cf4038635e5dfb3a27d17c95445fcdfef15a05a77c8bc1",
+        "evidence.json": "1920dd270f1dc5a01bee287466810a65b50830825bf4512e3c67dccbab79eafc"
+      },
+      "summary": {
+        "status": "passed",
+        "acceptance": "f2_sequence",
+        "role": "client",
+        "run_id": "tb4-t32-range-20261128-072226",
+        "attempts": [
+          {
+            "index": 0,
+            "route": "cold_supplicant_no_profile",
+            "status": "passed",
+            "elapsed_s": 27.797086,
+            "group": "p2p-wlan0-0",
+            "address": "10.77.1.2",
+            "addressing": "static",
+            "discovery_path": "channel_hint"
+          }
+        ],
+        "all_attempts_passed": true,
+        "reason": null,
+        "restore_verified": true
+      },
+      "restore": {
+        "verified": true,
+        "errors": []
+      },
+      "key_events": [
+        {
+          "utc": "2026-11-28T07:23:37.477842+00:00",
+          "mono_ns": 18360513674797,
+          "run_id": "tb4-t32-range-20261128-072226",
+          "node_id": "r2-client",
+          "event": "TX_POWER_APPLIED",
+          "requested_dbm": 24.0,
+          "observed_dbm": 24.0
+        },
+        {
+          "utc": "2026-11-28T07:24:04.688663+00:00",
+          "mono_ns": 18387724513223,
+          "run_id": "tb4-t32-range-20261128-072226",
+          "node_id": "r2-client",
+          "event": "GROUP_STARTED",
+          "interface": "p2p-wlan0-0",
+          "role": "client",
+          "ifindex": 15
+        },
+        {
+          "utc": "2026-11-28T07:24:04.767120+00:00",
+          "mono_ns": 18387802953501,
+          "run_id": "tb4-t32-range-20261128-072226",
+          "node_id": "r2-client",
+          "event": "GROUP_STARTED",
+          "interface": "p2p-wlan0-0",
+          "role": "client",
+          "ifindex": 15
+        },
+        {
+          "utc": "2026-11-28T07:24:04.781028+00:00",
+          "mono_ns": 18387816854996,
+          "run_id": "tb4-t32-range-20261128-072226",
+          "node_id": "r2-client",
+          "event": "IP_READY",
+          "address": "10.77.1.2",
+          "interface": "p2p-wlan0-0"
+        },
+        {
+          "utc": "2026-11-28T07:25:21.738158+00:00",
+          "mono_ns": 18464773986132,
+          "run_id": "tb4-t32-range-20261128-072226",
+          "node_id": "r2-client",
+          "event": "TX_POWER_RESTORED",
+          "expected_dbm": 31.0,
+          "observed_dbm": 31.0
+        },
+        {
+          "utc": "2026-11-28T07:25:21.791322+00:00",
+          "mono_ns": 18464827163608,
+          "run_id": "tb4-t32-range-20261128-072226",
+          "node_id": "r2-client",
+          "event": "RESTORE_VERIFIED",
+          "original_uuid": "17a49e49-dcf5-3ed7-b087-7ea3318689e4"
+        }
+      ],
+      "passed": true
+    }
+  },
+  "passed": true
+}

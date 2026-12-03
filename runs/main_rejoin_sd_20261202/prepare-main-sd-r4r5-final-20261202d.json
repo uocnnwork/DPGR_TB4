@@ -1,0 +1,15 @@
+{
+  "run_id": "main-sd-r4r5-final-20261202d",
+  "runtime_sha256": "1645819702fdf35a40633fbd166f65a16fbc40630550d57e2ae0346874f39ece",
+  "code_sha256": "7feb6bcf6d0f387bdd787140366d53b4bb964c9b9ab155816dbbeb4ad9429291",
+  "robots": {
+    "R4": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.174's  \r\n{\"robot_id\": \"R4\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/main-sd-r4r5-final-20261202d.yaml\", \"runtime_sha256\": \"1645819702fdf35a40633fbd166f65a16fbc40630550d57e2ae0346874f39ece\", \"code_sha256\": \"7feb6bcf6d0f387bdd787140366d53b4bb964c9b9ab155816dbbeb4ad9429291\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/main-sd-r4r5-final-20261202d-R4.json\"}\r\n"
+    },
+    "R5": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot_id\": \"R5\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/main-sd-r4r5-final-20261202d.yaml\", \"runtime_sha256\": \"1645819702fdf35a40633fbd166f65a16fbc40630550d57e2ae0346874f39ece\", \"code_sha256\": \"7feb6bcf6d0f387bdd787140366d53b4bb964c9b9ab155816dbbeb4ad9429291\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/main-sd-r4r5-final-20261202d-R5.json\"}\r\n"
+    }
+  }
+}

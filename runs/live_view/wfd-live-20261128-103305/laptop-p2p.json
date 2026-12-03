@@ -1,0 +1,6 @@
+{
+  "join_method": "Wi-Fi Direct P2P_CONNECT pbc join",
+  "go_device_name": "DPGR-236d482207e59ee5",
+  "laptop_ip": "10.77.1.100/24",
+  "url": "http://10.77.1.1:8088/"
+}

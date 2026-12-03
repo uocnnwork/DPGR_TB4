@@ -1,0 +1,47 @@
+[INFO] [1795781405.356131508] [robot2.planner_server]: 
+	planner_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1795781405.395462712] [robot2.planner_server]: Creating
+[INFO] [1795781405.474026547] [robot2.global_costmap.global_costmap]: 
+	global_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1795781405.480304869] [robot2.global_costmap.global_costmap]: Creating Costmap
+[INFO] [1795781410.844882571] [robot2.planner_server]: Configuring
+[INFO] [1795781410.845021829] [robot2.global_costmap.global_costmap]: Configuring
+[INFO] [1795781411.031804427] [robot2.global_costmap.global_costmap]: Using plugin "static_layer"
+[INFO] [1795781411.096225104] [robot2.global_costmap.global_costmap]: Subscribing to the map topic (/robot2/map) with transient local durability
+[INFO] [1795781411.112310551] [robot2.global_costmap.global_costmap]: Initialized plugin "static_layer"
+[INFO] [1795781411.112487715] [robot2.global_costmap.global_costmap]: Using plugin "obstacle_layer"
+[INFO] [1795781411.133679555] [robot2.global_costmap.global_costmap]: Subscribed to Topics: scan
+[INFO] [1795781411.219732529] [robot2.global_costmap.global_costmap]: Initialized plugin "obstacle_layer"
+[INFO] [1795781411.219863509] [robot2.global_costmap.global_costmap]: Using plugin "inflation_layer"
+[INFO] [1795781411.252594617] [robot2.global_costmap.global_costmap]: Initialized plugin "inflation_layer"
+[INFO] [1795781411.520646848] [robot2.global_costmap.global_costmap]: StaticLayer: Resizing costmap to 374 X 561 at 0.050000 m/pix
+[INFO] [1795781411.523991802] [robot2.planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[INFO] [1795781411.524148170] [robot2.planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[INFO] [1795781411.535936694] [robot2.planner_server]: Planner Server has GridBased  planners available.
+[INFO] [1795781415.704143208] [robot2.planner_server]: Activating
+[INFO] [1795781415.704286706] [robot2.global_costmap.global_costmap]: Activating
+[INFO] [1795781415.704343242] [robot2.global_costmap.global_costmap]: Checking transform
+[INFO] [1795781415.704533888] [robot2.global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1795781416.204633747] [robot2.global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[INFO] [1795781416.704776698] [robot2.global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1795781416.635828 but the earliest data is at time 1795781417.188225, when looking up transform from frame [base_link] to frame [map]
+[INFO] [1795781417.205179146] [robot2.global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1795781417.146098 but the earliest data is at time 1795781417.188225, when looking up transform from frame [base_link] to frame [map]
+[INFO] [1795781417.705068693] [robot2.global_costmap.global_costmap]: start
+[INFO] [1795781418.774892387] [robot2.planner_server]: Activating plugin GridBased of type NavfnPlanner
+[INFO] [1795781418.784287240] [robot2.planner_server]: Creating bond (planner_server) to lifecycle manager.
+[WARN] [1795781449.915899014] [robot2.planner_server]: No planners specified in action call. Server will use only plugin GridBased  in server. This warning will appear once.
+[INFO] [1795781461.085956789] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781461.086093361] [robot2.planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[INFO] [1795781461.086270655] [robot2.planner_server]: Deactivating
+[INFO] [1795781461.086403690] [robot2.global_costmap.global_costmap]: Deactivating
+[INFO] [1795781461.416180874] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795781461.706805630] [robot2.planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[INFO] [1795781461.706947257] [robot2.planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[INFO] [1795781461.807870158] [robot2.planner_server]: Cleaning up
+[INFO] [1795781462.865132190] [robot2.global_costmap.global_costmap]: Cleaning up
+[INFO] [1795781463.272212374] [robot2.planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[INFO] [1795781463.272534314] [robot2.planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[INFO] [1795781464.325765679] [robot2.planner_server]: Destroying bond (planner_server) to lifecycle manager.

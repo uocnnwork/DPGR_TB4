@@ -1,0 +1,19 @@
+{
+  "run_id": "r1r2-static-20261203a",
+  "robots": {
+    "R1": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "7bdc58aa198a2df4c39bca76a4a77508bf8e09ba3e40c411eb37c18cbc27092f",
+        "manifest.json": "b7d32fc1abacf94b0c0251029a872ae6344e4727ae570ac6ce1b7159fbba7acb",
+        "metrics.jsonl": "1f9cb477fe471a9970c8eb83664aad676f13db7a507495d1fcf0947a1c8d2536"
+      }
+    },
+    "R2": {
+      "verified": false,
+      "reason": "remote_hash_failed"
+    }
+  },
+  "complete": false
+}

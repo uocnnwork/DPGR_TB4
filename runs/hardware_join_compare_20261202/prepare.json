@@ -1,0 +1,15 @@
+{
+  "run_id": "hw-invite-r1r2-20261202b",
+  "code_sha256": "c58bfd5e052968450beb5676e4addf759eb873f9730b9b5e0aaa40318f0f6294",
+  "runtime_sha256": "95ec4bc41f861bf511419160c1fc605e9d7ed4f78a7d412e2651c528056a2463",
+  "robots": {
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/hw-invite-r1r2-20261202b-R1.json\", \"code_sha256\": \"c58bfd5e052968450beb5676e4addf759eb873f9730b9b5e0aaa40318f0f6294\"}\r\n"
+    },
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/hw-invite-r1r2-20261202b-R2.json\", \"code_sha256\": \"c58bfd5e052968450beb5676e4addf759eb873f9730b9b5e0aaa40318f0f6294\"}\r\n"
+    }
+  }
+}

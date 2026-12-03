@@ -1,0 +1,26 @@
+{
+  "status": "candidate_only_operator_review_required",
+  "map_sha256": "47d6d6a44d1f47a1a3c24276f255e4d4fafcb08a6d9f1e3fc9283261f5b3a283",
+  "frame_id": "map",
+  "clearance_from_nonfree_m": 0.6,
+  "polygon_m": [
+    [
+      4.411,
+      8.74
+    ],
+    [
+      6.375,
+      6.745
+    ],
+    [
+      -0.393,
+      0.078
+    ],
+    [
+      -2.358,
+      2.073
+    ]
+  ],
+  "rectangle_area_m2": 27.22,
+  "warning": "Not a surveyed arena; do not copy into config/arena.yaml before checking the floor, obstacles and TB4 footprint."
+}

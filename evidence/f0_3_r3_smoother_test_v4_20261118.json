@@ -1,0 +1,24 @@
+{
+  "ip": "10.11.57.173",
+  "probe": {
+    "serial": "100000001e29ae6f",
+    "isolated": true,
+    "alive": true,
+    "lifecycle": {
+      "rc": 0,
+      "out": "{\"transitions\": [1, 3]}\n"
+    },
+    "node_info": {
+      "rc": 0,
+      "out": "/robot3/velocity_smoother\n  Subscribers:\n    /parameter_events: rcl_interfaces/msg/ParameterEvent\n  Publishers:\n\n  Service Servers:\n\n  Service Clients:\n\n  Action Servers:\n\n  Action Clients:\n\n"
+    },
+    "param": {
+      "error": "timeout"
+    },
+    "stimulus": {
+      "rc": 0,
+      "out": "{\"samples\": 0, \"max_abs_linear\": null, \"max_abs_angular\": null}\n"
+    },
+    "log_tail": "y_smoother) to lifecycle manager.\n[INFO] [1794999928.327662333] [rclcpp]: signal_handler(signum=2)\n[INFO] [1794999928.328529546] [robot3.velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)\n[INFO] [1794999928.329008171] [robot3.velocity_smoother]: Deactivating\n[INFO] [1794999928.329166984] [robot3.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.\n[INFO] [1794999928.340583828] [robot3.velocity_smoother]: Cleaning up\n[INFO] [1794999928.340744326] [robot3.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.\n[INFO] [1794999928.361050300] [robot3.velocity_smoother]: Destroying\n[INFO] [1794999960.548119271] [robot3.velocity_smoother]: \n\tvelocity_smoother lifecycle node launched. \n\tWaiting on external lifecycle transitions to activate\n\tSee https://design.ros2.org/articles/node_lifecycle.html for more information.\n[INFO] [1794999966.560940094] [robot3.velocity_smoother]: Configuring velocity smoother\n[INFO] [1794999966.595763121] [robot3.velocity_smoother]: Activating\n[INFO] [1794999966.596021970] [robot3.velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.\n[INFO] [1794999991.076635129] [rclcpp]: signal_handler(signum=2)\n[INFO] [1794999991.077753006] [robot3.velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)\n[INFO] [1794999991.078873291] [robot3.velocity_smoother]: Deactivating\n[INFO] [1794999991.079027437] [robot3.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.\n[INFO] [1794999991.089503810] [robot3.velocity_smoother]: Cleaning up\n[INFO] [1794999991.089680549] [robot3.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.\n[INFO] [1794999991.110051707] [robot3.velocity_smoother]: Destroying\n"
+  }
+}

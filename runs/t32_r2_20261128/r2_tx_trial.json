@@ -1,0 +1,33 @@
+{
+  "robot": "R2",
+  "target_dbm": 24,
+  "arm": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.172's  \r\nSUDO_Running timer as unit: dpgr-t32-r2-tx-20261128.timer\r\nWill run service as unit: dpgr-t32-r2-tx-20261128.service\r\n"
+  },
+  "timer_active": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.172's  \r\nactive\r\n"
+  },
+  "set24": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.172's  \r\nSUDO_"
+  },
+  "read24": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.172's  \r\nInterface wlan0\r\n\tifindex 4\r\n\twdev 0x1\r\n\taddr d8:3a:dd:71:ce:6d\r\n\tssid UET-Wifi-Office-Free 5Ghz\r\n\ttype managed\r\n\twiphy 0\r\n\tchannel 40 (5200 MHz), width: 80 MHz, center1: 5210 MHz\r\n\ttxpower 24.00 dBm\r\n"
+  },
+  "restore_auto": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.172's  \r\nSUDO_"
+  },
+  "read_restored": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.172's  \r\nInterface wlan0\r\n\tifindex 4\r\n\twdev 0x1\r\n\taddr d8:3a:dd:71:ce:6d\r\n\tssid UET-Wifi-Office-Free 5Ghz\r\n\ttype managed\r\n\twiphy 0\r\n\tchannel 40 (5200 MHz), width: 80 MHz, center1: 5210 MHz\r\n\ttxpower 31.00 dBm\r\n4: wlan0    inet 10.11.57.172/20 brd 10.11.63.255 scope global noprefixroute wlan0\\       valid_lft forever preferred_lft forever\r\n"
+  },
+  "passed": true,
+  "stop_timer": {
+    "rc": 0,
+    "out": "\rubuntu@10.11.57.172's  \r\nSUDO_"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "expected_private_wfd_sha": "ac81e90f150b7143bd0f12d0b0a3690d4259b8379ab4b884e11663873d8f202e",
+  "robots": {
+    "R1": {
+      "tx_power_dbm": 24,
+      "range_m": 10,
+      "source_sha": "ac81e90f150b7143bd0f12d0b0a3690d4259b8379ab4b884e11663873d8f202e",
+      "installed_sha": "ac81e90f150b7143bd0f12d0b0a3690d4259b8379ab4b884e11663873d8f202e",
+      "installed_count": 1,
+      "passed": true
+    },
+    "R2": {
+      "tx_power_dbm": 24,
+      "range_m": 10,
+      "source_sha": "ac81e90f150b7143bd0f12d0b0a3690d4259b8379ab4b884e11663873d8f202e",
+      "installed_sha": "ac81e90f150b7143bd0f12d0b0a3690d4259b8379ab4b884e11663873d8f202e",
+      "installed_count": 1,
+      "passed": true
+    },
+    "R3": {
+      "tx_power_dbm": 24,
+      "range_m": 10,
+      "source_sha": "ac81e90f150b7143bd0f12d0b0a3690d4259b8379ab4b884e11663873d8f202e",
+      "installed_sha": "ac81e90f150b7143bd0f12d0b0a3690d4259b8379ab4b884e11663873d8f202e",
+      "installed_count": 1,
+      "passed": true
+    },
+    "R4": {
+      "tx_power_dbm": 24,
+      "range_m": 10,
+      "source_sha": "ac81e90f150b7143bd0f12d0b0a3690d4259b8379ab4b884e11663873d8f202e",
+      "installed_sha": "ac81e90f150b7143bd0f12d0b0a3690d4259b8379ab4b884e11663873d8f202e",
+      "installed_count": 1,
+      "passed": true
+    },
+    "R5": {
+      "tx_power_dbm": 24,
+      "range_m": 10,
+      "source_sha": "ac81e90f150b7143bd0f12d0b0a3690d4259b8379ab4b884e11663873d8f202e",
+      "installed_sha": "ac81e90f150b7143bd0f12d0b0a3690d4259b8379ab4b884e11663873d8f202e",
+      "installed_count": 1,
+      "passed": true
+    }
+  },
+  "passed": true
+}

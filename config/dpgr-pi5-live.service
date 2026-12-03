@@ -1,0 +1,16 @@
+[Unit]
+Description=DPGR Pi5 WFD frame receiver and wired live view
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=pi5
+WorkingDirectory=/home/pi5/DPGR_TB4/src/DPGR_TB4
+ExecStart=/usr/bin/python3 -u /home/pi5/DPGR_TB4/src/DPGR_TB4/tools/pi5_gallery_receiver.py --bind 0.0.0.0 --port 8088 --token-file /home/pi5/DPGR_TB4/state/pi5-live-token --photo-dir /home/pi5/DPGR_TB4/media/photos
+Restart=on-failure
+RestartSec=3s
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

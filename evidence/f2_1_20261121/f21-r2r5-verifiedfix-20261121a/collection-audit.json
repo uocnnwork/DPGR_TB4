@@ -1,0 +1,24 @@
+{
+  "run_id": "f21-r2r5-verifiedfix-20261121a",
+  "robots": {
+    "R2": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "f9d02aa52eaa4e92a2feb740b8e6b57a7b8ab7ff1ba824a75e5eed4c0d44608a",
+        "manifest.json": "c98e52a3c6129b711c41be1fa1de978a0bb43f234189f04724235b940c76383a",
+        "metrics.jsonl": "fff35f12e02da36e1ac59754384919a85cf5217931ed93e171a3be7dabf862ea"
+      }
+    },
+    "R5": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "b618ebcd2a0dcb17c1c480a539975cfe224f1a99aff4d07e2035d259da781da9",
+        "manifest.json": "3e01327187739af729801912d1e309f91cd600e077e5048ec580d3a1055c4eea",
+        "metrics.jsonl": "6ca648de6f7517ee03b6115d465a6383ba6162887044c46f0d7ac0eb46ddee5c"
+      }
+    }
+  },
+  "complete": true
+}

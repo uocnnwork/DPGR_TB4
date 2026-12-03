@@ -1,0 +1,24 @@
+{
+  "run_id": "wfd-s1-three-spin-20261128",
+  "mode": "scenario",
+  "code_sha256": "8ae1c8e1173f5d0f1ed39c835974411f5412f4a55f14a56d6c168893fb28b3d4",
+  "runtime_sha256": {
+    "R2": "066d4a4474c9f5e85f634440d7bfc6eecc0f220ba77252b78c282a5008d3cb11",
+    "R1": "066d4a4474c9f5e85f634440d7bfc6eecc0f220ba77252b78c282a5008d3cb11",
+    "R5": "b524b3a46ea76a6ccf9ed3741e5e0ebb4f493766e858c2a5b3987953675f809a"
+  },
+  "robots": {
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"code_sha256\": \"8ae1c8e1173f5d0f1ed39c835974411f5412f4a55f14a56d6c168893fb28b3d4\", \"runtime_sha256\": \"066d4a4474c9f5e85f634440d7bfc6eecc0f220ba77252b78c282a5008d3cb11\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/wfd-s1-three-spin-20261128-R2.json\"}\r\n"
+    },
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"code_sha256\": \"8ae1c8e1173f5d0f1ed39c835974411f5412f4a55f14a56d6c168893fb28b3d4\", \"runtime_sha256\": \"066d4a4474c9f5e85f634440d7bfc6eecc0f220ba77252b78c282a5008d3cb11\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/wfd-s1-three-spin-20261128-R1.json\"}\r\n"
+    },
+    "R5": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot_id\": \"R5\", \"code_sha256\": \"8ae1c8e1173f5d0f1ed39c835974411f5412f4a55f14a56d6c168893fb28b3d4\", \"runtime_sha256\": \"b524b3a46ea76a6ccf9ed3741e5e0ebb4f493766e858c2a5b3987953675f809a\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/wfd-s1-three-spin-20261128-R5.json\"}\r\n"
+    }
+  }
+}

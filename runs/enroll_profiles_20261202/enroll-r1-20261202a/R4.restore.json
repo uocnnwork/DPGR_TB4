@@ -1,0 +1,52 @@
+{
+  "robot_id": "R4",
+  "run_id": "enroll-r1-20261202a",
+  "serial": "100000006fcd8c34",
+  "started_utc_ns": 1796208401285740426,
+  "commands": {
+    "stop_find": {
+      "rc": 255,
+      "out": "Failed to connect to non-global ctrl_ifname: p2p-dev-wlan0  error: No such file or directory\n"
+    },
+    "cancel": {
+      "rc": 255,
+      "out": "Failed to connect to non-global ctrl_ifname: p2p-dev-wlan0  error: No such file or directory\n"
+    },
+    "p2p_managed": {
+      "rc": 0,
+      "out": ""
+    },
+    "wlan_managed": {
+      "rc": 0,
+      "out": ""
+    },
+    "up": {
+      "rc": 4,
+      "out": "Error: Connection activation failed: Connection 'netplan-wlan0-UET-Wifi-Office-Free 5Ghz' is not available on device wlan0 because device is not available\n"
+    },
+    "uuid_after": {
+      "rc": 0,
+      "out": "\n"
+    },
+    "ipv4_after": {
+      "rc": 0,
+      "out": "[{\"ifindex\":4,\"ifname\":\"wlan0\",\"flags\":[\"BROADCAST\",\"MULTICAST\",\"UP\",\"LOWER_UP\"],\"mtu\":1500,\"qdisc\":\"fq_codel\",\"operstate\":\"UP\",\"group\":\"default\",\"txqlen\":1000,\"addr_info\":[{\"family\":\"inet\",\"local\":\"10.11.57.174\",\"prefixlen\":20,\"broadcast\":\"10.11.63.255\",\"scope\":\"global\",\"noprefixroute\":true,\"label\":\"wlan0\",\"valid_life_time\":4294967295,\"preferred_life_time\":4294967295}]}]\n"
+    },
+    "release_artifacts": {
+      "rc": 0,
+      "out": ""
+    }
+  },
+  "agent_signal_sent": true,
+  "iw_verified": true,
+  "new_p2p_interfaces_remaining": [],
+  "txpower": {
+    "baseline_dbm": 31.0,
+    "before_dbm": 31.0,
+    "commands": [],
+    "after_dbm": 31.0,
+    "verified": true
+  },
+  "passed": false,
+  "finished_utc_ns": 1796208409059243545
+}

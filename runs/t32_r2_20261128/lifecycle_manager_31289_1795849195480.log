@@ -1,0 +1,15 @@
+[INFO] [1795849195.669672344] [robot2.lifecycle_manager_localization]: Creating
+[INFO] [1795849195.739591332] [robot2.lifecycle_manager_localization]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[INFO] [1795849197.746713041] [robot2.lifecycle_manager_localization]: Waiting for service map_server/get_state...
+[INFO] [1795849198.179072381] [robot2.lifecycle_manager_localization]: [34m[1mStarting managed nodes bringup...[0m[0m
+[INFO] [1795849198.179295008] [robot2.lifecycle_manager_localization]: [34m[1mConfiguring map_server[0m[0m
+[INFO] [1795849198.345965263] [robot2.lifecycle_manager_localization]: [34m[1mConfiguring amcl[0m[0m
+[INFO] [1795849198.564497568] [robot2.lifecycle_manager_localization]: [34m[1mActivating map_server[0m[0m
+[INFO] [1795849198.699471591] [robot2.lifecycle_manager_localization]: Server map_server connected with bond.
+[INFO] [1795849198.699622922] [robot2.lifecycle_manager_localization]: [34m[1mActivating amcl[0m[0m
+[INFO] [1795849198.823648261] [robot2.lifecycle_manager_localization]: Server amcl connected with bond.
+[INFO] [1795849198.823834333] [robot2.lifecycle_manager_localization]: [34m[1mManaged nodes are active[0m[0m
+[INFO] [1795849198.823879610] [robot2.lifecycle_manager_localization]: [34m[1mCreating bond timer...[0m[0m
+[INFO] [1795849647.157620171] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795849647.159615903] [robot2.lifecycle_manager_localization]: Running Nav2 LifecycleManager rcl preshutdown (lifecycle_manager_localization)
+[INFO] [1795849647.159791808] [robot2.lifecycle_manager_localization]: [34m[1mTerminating bond timer...[0m[0m

@@ -1,0 +1,42 @@
+{
+  "ip": "10.11.57.171",
+  "probe": {
+    "serial": "1000000034433c48",
+    "clock": {
+      "rc": 0,
+      "out": "2026-11-19T08:39:42Z\n"
+    },
+    "camera_log": {
+      "rc": 0,
+      "out": ""
+    },
+    "node_info": {
+      "rc": 1,
+      "out": "Unable to find node '/robot1/oakd'\n"
+    },
+    "service_type": {
+      "rc": 0,
+      "out": "std_srvs/srv/Trigger\n"
+    },
+    "camera_info": {
+      "rc": 0,
+      "out": "Type: sensor_msgs/msg/Image\n\nPublisher count: 0\n\nSubscription count: 1\n\nNode name: _NODE_NAME_UNKNOWN_\nNode namespace: _NODE_NAMESPACE_UNKNOWN_\nTopic type: sensor_msgs/msg/Image\nTopic type hash: RIHS01_d31d41a9a4c4bc8eae9be757b0beed306564f7526c88ea6a4588fb9582527d47\nEndpoint type: SUBSCRIPTION\nGID: 01.0f.e9.7b.79.05.d6.72.00.00.00.00.00.00.18.04\nQoS profile:\n  Reliability: BEST_EFFORT\n  History (Depth): UNKNOWN\n  Durability: VOLATILE\n  Lifespan: Infinite\n  Deadline: Infinite\n  Liveliness: AUTOMATIC\n  Liveliness lease duration: Infinite\n\n"
+    },
+    "components": {
+      "rc": 1,
+      "out": "Unable to find container node '/robot1/oakd_container'\n"
+    },
+    "launcher": {
+      "rc": 0,
+      "out": "ubuntu      1394    1355 19 09:13 ?        01:14:18      \\_ /opt/ros/jazzy/lib/create3_republisher/create3_republisher --ros-args -r __ns:=/robot1 --params-file /opt/ros/jazzy/share/turtlebot4_bringup/config/republisher.yaml --params-file /tmp/launch_params_vvx5jtdu -r cmd_vel:=cmd_vel_unstamped -r cmd_vel_stamped:=cmd_vel\nubuntu      1395    1355  0 09:13 ?        00:00:52      \\_ /opt/ros/jazzy/lib/joy_linux/joy_linux_node --ros-args -r __node:=joy_linux_node -r __ns:=/robot1 --params-file /tmp/launch_params_j2nja_nx -r /diagnostics:=diagnostics\nubuntu      1396    1355  0 09:13 ?        00:00:23      \\_ /opt/ros/jazzy/lib/teleop_twist_joy/teleop_node --ros-args -r __node:=teleop_twist_joy_node -r __ns:=/robot1 --params-file /tmp/tmp8zhlxbqa --params-file /tmp/launch_params_9w8p28iw\nubuntu      1397    1355  0 09:13 ?        00:00:57      \\_ /opt/ros/jazzy/lib/rplidar_ros/rplidar_composition --ros-args -r __node:=rplidar_composition -r __ns:=/robot1 --params-file /tmp/launch_params_4pel476k\nubuntu      1398    1355  0 09:13 ?        00:02:51      \\_ /opt/ros/jazzy/lib/robot_state_publisher/robot_state_publisher --ros-args -r __node:=robot_state_publisher -r __ns:=/robot1 --params-file /tmp/launch_params_atpszlzd --params-file /tmp/launch_params_j1tjb1fd -r /tf:=tf -r /tf_static:=tf_static\nubuntu      1399    1355  3 09:13 ?        00:11:57      \\_ /usr/bin/python3 /opt/ros/jazzy/lib/joint_state_publisher/joint_state_publisher --ros-args -r __node:=joint_state_publisher -r __ns:=/robot1 --params-file /tmp/launch_params_vzq501k3 -r /tf:=tf -r /tf_static:=tf_static\nubuntu      1400    1355  0 09:13 ?        00:01:03      \\_ /opt/ros/jazzy/lib/diagnostic_aggregator/aggregator_node --ros-args -r __ns:=/robot1 --params-file /tmp/tmpck069ae4 -r /diagnostics:=diagnostics -r /diagnostics_agg:=diagnostics_agg -r /diagnostics_toplevel_state:=diagnostics_toplevel_state\nubuntu      1401    1355 28 09:13 ?        01:49:59      \\_ /usr/bin/python3 /opt/ros/jazzy/lib/turtlebot4_diagnostics/diagnostics_updater --ros-args -r __ns:=/robot1 -r /diagnostics:=diagnostics -r /diagnostics_agg:=diagnostics_agg -r /diagnostics_toplevel_state:=diagnostics_toplevel_state\nubuntu      1562    1355  8 09:14 ?        00:31:48      \\_ /opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=oakd_container -r __ns:=/robot1\nroot        1148       1  0 09:13 ttyS0    00:00:00 /sbin/agetty -o -p -- \\u --keep-baud 115200,57600,38400,9600 - vt220\nroot        1152       1  0 09:13 tty1     00:00:00 /sbin/agetty -o -p -- \\u --noclear - linux\nroot        1640       1  0 09:28 ?        00:00:06 /usr/libexec/fwupd/fwupd\nroot        2994       1  0 15:26 ?        00:00:00 sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups\nroot        5151    2994  0 15:39 ?        00:00:00  \\_ sshd: ubuntu [priv]\nubuntu      5199    5151  0 15:39 ?        00:00:00      \\_ sshd: ubuntu@notty\nubuntu      5200    5199  0 15:39 ?        00:00:00          \\_ python3 -c exec(__import__(\"base64\").b64decode(\"CmltcG9ydCBqc29uLHBhdGhsaWIsc3VicHJvY2VzcwpzPXBhdGhsaWIuUGF0aCgnL3Byb2MvZGV2aWNlLXRyZWUvc2VyaWFsLW51bWJlcicpLnJlYWRfdGV4dCgpLnN0cmlwKCdceDAwXG4nKQppZiBzIT0nMTAwMDAwMDAzNDQzM2M0OCc6cmFpc2UgUnVudGltZUVycm9yKCdub3QgUjEnKQpkZWYgcnVuKGMsdD0xMik6CiB0cnk6CiAgcD1zdWJwcm9jZXNzLnJ1bihbJ2Jhc2gnLCctbGMnLCdzb3VyY2UgL2V0Yy90dXJ0bGVib3Q0L3NldHVwLmJhc2g7IGV4cG9ydCBST1NfTE9HX0RJUj0iJEhPTUUvRFBHUl9UQjQvbG9ncy9mMCIgUk9TMkNMSV9ESVNBQkxFX0RBRU1PTj0xIFJPU19TVVBFUl9DTElFTlQ9VHJ1ZTsgJytjXSxjYXB0dXJlX291dHB1dD1UcnVlLHRleHQ9VHJ1ZSx0aW1lb3V0PXQpCiAgcmV0dXJuIHsncmMnOnAucmV0dXJuY29kZSwnb3V0JzoocC5zdGRvdXQrcC5zdGRlcnIpWy03MDAwOl19CiBleGNlcHQgc3VicHJvY2Vzcy5UaW1lb3V0RXhwaXJlZDpyZXR1cm4geydyYyc6MTI0LCdvdXQnOid0aW1lb3V0J30KcHJpbnQoanNvbi5kdW1wcyh7J3NlcmlhbCc6cywKICdjbG9jayc6cnVuKCdkYXRlIC11ICslRlQlVFonKSwKICdjYW1lcmFfbG9nJzpydW4oJ2pvdXJuYWxjdGwgLXUgdHVydGxlYm90NC5zZXJ2aWNlIC0tbm8tcGFnZXIgLS1zaW5jZSAiLTE1IG1pbiIgfCBncmVwIC1FaSAib2FrfGNhbWVyYXxyZ2J8ZGVwdGhhaXxlcnJvcnxmYWlsIiB8IHRhaWwgLTgwJyw4KSwKICdub2RlX2luZm8nOnJ1bigncm9zMiBub2RlIGluZm8gL3JvYm90MS9vYWtkJywxMiksCiAnc2VydmljZV90eXBlJzpydW4oJ3JvczIgc2VydmljZSB0eXBlIC9yb2JvdDEvb2FrZC9zdGFydF9jYW1lcmEnLDEwKSwKICdjYW1lcmFfaW5mbyc6cnVuKCdyb3MyIHRvcGljIGluZm8gLXYgL3JvYm90MS9vYWtkL3JnYi9wcmV2aWV3L2ltYWdlX3JhdycsMTIpLAogJ2NvbXBvbmVudHMnOnJ1bigncm9zMiBjb21wb25lbnQgbGlzdCAvcm9ib3QxL29ha2RfY29udGFpbmVyJywxMiksCiAnbGF1bmNoZXInOnJ1bigncHMgLWVmIC0tZm9yZXN0IHwgZ3JlcCAtQiA4IC1BIDggIltvXWFrZF9jb250YWluZXIiIHwgaGVhZCAtNDUnLDUpLAogJ2pvdXJuYWxfdW5pdHMnOnJ1bignc3lzdGVtY3RsIGxpc3QtdW5pdHMgLS1hbGwgLS10eXBlPXNlcnZpY2UgLS1uby1wYWdlciB8IGdyZXAgLUVpICJ0dXJ0bGVib3R8b2FrfHJvYm90IiB8IGhlYWQgLTMwJyw1KSwKICdwcm9jZXNzJzpydW4oJ3BzIC1lZiB8IGdyZXAgLUUgIltvXWFrZHxbZF1lcHRoYWl8W2ZdYXN0LWRpc2NvdmVyeSIgfCBoZWFkIC0yMCcsNSl9LGVuc3VyZV9hc2NpaT1GYWxzZSkpCg==\"))\nubuntu      5712    5200  4 15:39 ?        00:00:00              \\_ bash -lc source /etc/turtlebot4/setup.bash; export ROS_LOG_DIR=\"$HOME/DPGR_TB4/logs/f0\" ROS2CLI_DISABLE_DAEMON=1 ROS_SUPER_CLIENT=True; ps -ef --forest | grep -B 8 -A 8 \"[o]akd_container\" | head -45\n"
+    },
+    "journal_units": {
+      "rc": 0,
+      "out": "  turtlebot4.service                                       loaded    active   running \"bringup turtlebot4\"\n"
+    },
+    "process": {
+      "rc": 0,
+      "out": "ubuntu      1332    1326  0 09:13 ?        00:00:36 /opt/ros/jazzy/bin/fast-discovery-server -i 1 -p 11811\nubuntu      1562    1355  8 09:14 ?        00:31:48 /opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=oakd_container -r __ns:=/robot1\n"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "R1": {
+    "transfer_rc": 0,
+    "verify_rc": 0,
+    "file_count": 3,
+    "verified": true,
+    "hashes": {
+      "metrics.jsonl": "4b416007f8866ea27283b51f37f38c377764576fa678c4ffe7fa6d491d212c02",
+      "events.jsonl": "b8a49f30dc16d0d56184793614757ca652ce4ebafa09757a848a209ddc415df2",
+      "manifest.json": "c079303cd13e03ef4e6305cc5a6dac0c8d890e724a9133515bf59c2acb5be855"
+    }
+  },
+  "R5": {
+    "transfer_rc": 0,
+    "verify_rc": 0,
+    "file_count": 3,
+    "verified": true,
+    "hashes": {
+      "metrics.jsonl": "96ac2e9f3819bd38843f86fdf6a14bcf911ff3985a8268b5190272470a326b54",
+      "events.jsonl": "1105561903594436f6ec4331fc0f9651e7996479b9f29af434c79a1d8306e931",
+      "manifest.json": "60ea186f7ddd413795d82bb5e4f4f7812b86f61d4ce3d096dec938e79532b8f3"
+    }
+  }
+}

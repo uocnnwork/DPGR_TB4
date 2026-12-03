@@ -1,0 +1,24 @@
+{
+  "run_id": "f21-r2r5-codefix-20261121a",
+  "robots": {
+    "R2": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "db8fb167ff08ca1e43027d98d4f02bbeab46f43c0b056d323ff2ef594b540fbd",
+        "manifest.json": "cda8be9cb3f03bf47beec8dc71d5e698363391bae3a49bbe3b2e5feb7e52f73c",
+        "metrics.jsonl": "f5a2501aa87c9dae104a069449b2c77682d623879c0cb7a600f746fcdc4e16b5"
+      }
+    },
+    "R5": {
+      "verified": true,
+      "files": 3,
+      "sha256": {
+        "events.jsonl": "01b5c2f92c267f9b552248c56a5489d9a234241965de1f75a81302aeba7d774f",
+        "manifest.json": "19f87f873cf09be7bf4e225818089d8ba53998748ab88ef7cb24f25ff62a13dc",
+        "metrics.jsonl": "d185206ee95c18c28c26aee3970ac1d129f9d029b965bc9733954bdd546aa3c9"
+      }
+    }
+  },
+  "complete": true
+}

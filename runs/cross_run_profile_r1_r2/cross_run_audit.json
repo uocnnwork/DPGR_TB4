@@ -1,0 +1,103 @@
+{
+  "pair": [
+    "R1",
+    "R2"
+  ],
+  "runs": [
+    {
+      "run_id": "crossrun-r1r2-first-20261202a",
+      "robots": {
+        "R1": {
+          "restore_passed": true,
+          "events_verified": true,
+          "profile_loaded": 0,
+          "profile_saved": 2,
+          "go_pbc_armed": 2,
+          "go_pbc_disabled": 0,
+          "invitation_requested": 0,
+          "invitation_result_success": 0,
+          "group_started": 1,
+          "application_status_received": 21,
+          "request_to_group_s": null
+        },
+        "R2": {
+          "restore_passed": true,
+          "events_verified": true,
+          "profile_loaded": 0,
+          "profile_saved": 2,
+          "go_pbc_armed": 0,
+          "go_pbc_disabled": 0,
+          "invitation_requested": 0,
+          "invitation_result_success": 0,
+          "group_started": 1,
+          "application_status_received": 0,
+          "request_to_group_s": 26.162
+        }
+      }
+    },
+    {
+      "run_id": "crossrun-r1r2-second-20261202a",
+      "robots": {
+        "R1": {
+          "restore_passed": true,
+          "events_verified": true,
+          "profile_loaded": 1,
+          "profile_saved": 2,
+          "go_pbc_armed": 2,
+          "go_pbc_disabled": 0,
+          "invitation_requested": 0,
+          "invitation_result_success": 0,
+          "group_started": 1,
+          "application_status_received": 26,
+          "request_to_group_s": null
+        },
+        "R2": {
+          "restore_passed": true,
+          "events_verified": true,
+          "profile_loaded": 1,
+          "profile_saved": 2,
+          "go_pbc_armed": 0,
+          "go_pbc_disabled": 0,
+          "invitation_requested": 0,
+          "invitation_result_success": 1,
+          "group_started": 1,
+          "application_status_received": 0,
+          "request_to_group_s": 12.067
+        }
+      }
+    },
+    {
+      "run_id": "crossrun-r1r2-no-pbc-20261202b",
+      "robots": {
+        "R1": {
+          "restore_passed": true,
+          "events_verified": true,
+          "profile_loaded": 1,
+          "profile_saved": 2,
+          "go_pbc_armed": 0,
+          "go_pbc_disabled": 1,
+          "invitation_requested": 0,
+          "invitation_result_success": 0,
+          "group_started": 1,
+          "application_status_received": 26,
+          "request_to_group_s": null
+        },
+        "R2": {
+          "restore_passed": true,
+          "events_verified": true,
+          "profile_loaded": 1,
+          "profile_saved": 2,
+          "go_pbc_armed": 0,
+          "go_pbc_disabled": 0,
+          "invitation_requested": 1,
+          "invitation_result_success": 1,
+          "group_started": 1,
+          "application_status_received": 0,
+          "request_to_group_s": 12.09
+        }
+      }
+    }
+  ],
+  "measurement": "R2 local monotonic timestamp: request to P2P-GROUP-STARTED",
+  "profiles_copied_to_host": false
+}

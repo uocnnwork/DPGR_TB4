@@ -1,0 +1,31 @@
+{
+  "ip": "10.11.57.171",
+  "probe": {
+    "robot_id": "R1",
+    "serial": "1000000034433c48",
+    "env": {
+      "rc": 0,
+      "out": "rmw_fastrtps_cpp\n32\n;127.0.0.1:11811;\nTrue\n"
+    },
+    "usb": {
+      "rc": 0,
+      "out": "Bus 001 Device 008: ID 03e7:2485 Intel Movidius MyriadX\n"
+    },
+    "camera_process": {
+      "rc": 0,
+      "out": "   1562 /opt/ros/jazzy/lib/rclcpp_components/component_container --ros-args -r __node:=oakd_container -r __ns:=/robot1\n"
+    },
+    "camera_topics": {
+      "rc": 0,
+      "out": ""
+    },
+    "camera_services": {
+      "rc": 0,
+      "out": "/robot1/oakd/start_camera [std_srvs/srv/Trigger]\n/robot1/oakd/stop_camera [std_srvs/srv/Trigger]\n"
+    },
+    "sample": {
+      "rc": 124,
+      "out": "timeout"
+    }
+  }
+}

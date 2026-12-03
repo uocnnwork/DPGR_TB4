@@ -1,0 +1,19 @@
+{
+  "run_id": "wfd-low1-20261128-194641",
+  "mode": "low_power",
+  "code_sha256": "c05e89b5fe2d1530aaa7d3992b3e5c13c56e00f1edb22c66843142bb0806427c",
+  "runtime_sha256": {
+    "R2": "ff8f6f0e30ea5073f4d02719ee638fd74e227440d0dd3f3c3e5bcd846529aa10",
+    "R1": "ff8f6f0e30ea5073f4d02719ee638fd74e227440d0dd3f3c3e5bcd846529aa10"
+  },
+  "robots": {
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"code_sha256\": \"c05e89b5fe2d1530aaa7d3992b3e5c13c56e00f1edb22c66843142bb0806427c\", \"runtime_sha256\": \"ff8f6f0e30ea5073f4d02719ee638fd74e227440d0dd3f3c3e5bcd846529aa10\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/wfd-low1-20261128-194641-R2.json\"}\r\n"
+    },
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"code_sha256\": \"c05e89b5fe2d1530aaa7d3992b3e5c13c56e00f1edb22c66843142bb0806427c\", \"runtime_sha256\": \"ff8f6f0e30ea5073f4d02719ee638fd74e227440d0dd3f3c3e5bcd846529aa10\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/wfd-low1-20261128-194641-R1.json\"}\r\n"
+    }
+  }
+}

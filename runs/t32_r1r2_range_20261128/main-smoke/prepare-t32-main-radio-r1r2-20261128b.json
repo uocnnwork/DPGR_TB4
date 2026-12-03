@@ -1,0 +1,15 @@
+{
+  "run_id": "t32-main-radio-r1r2-20261128b",
+  "runtime_sha256": "86e1b6b273d5a9ec56b0fef21729a65d4b2ba7733e473decde8d45d42550bf32",
+  "code_sha256": "efc642b0f4c471761684f25c9982c8bbd4e3260475947d190dc4020fdc153ba3",
+  "robots": {
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/t32-main-radio-r1r2-20261128b.yaml\", \"runtime_sha256\": \"86e1b6b273d5a9ec56b0fef21729a65d4b2ba7733e473decde8d45d42550bf32\", \"code_sha256\": \"efc642b0f4c471761684f25c9982c8bbd4e3260475947d190dc4020fdc153ba3\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/t32-main-radio-r1r2-20261128b-R1.json\"}\r\n"
+    },
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/t32-main-radio-r1r2-20261128b.yaml\", \"runtime_sha256\": \"86e1b6b273d5a9ec56b0fef21729a65d4b2ba7733e473decde8d45d42550bf32\", \"code_sha256\": \"efc642b0f4c471761684f25c9982c8bbd4e3260475947d190dc4020fdc153ba3\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/t32-main-radio-r1r2-20261128b-R2.json\"}\r\n"
+    }
+  }
+}

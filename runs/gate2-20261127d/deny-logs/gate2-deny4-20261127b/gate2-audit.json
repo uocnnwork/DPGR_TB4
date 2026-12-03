@@ -1,0 +1,55 @@
+{
+  "run_id": "gate2-deny4-20261127b",
+  "robots": [
+    "R1",
+    "R2",
+    "R4",
+    "R5"
+  ],
+  "passed": true,
+  "issues": [],
+  "sd": {
+    "accepted_requests": 9,
+    "paired_rx": 13,
+    "accepted_responses": 4,
+    "response_matched": 3
+  },
+  "images": {
+    "released": 0,
+    "delivered_at_destination": 0
+  },
+  "moves": {
+    "requests": 0
+  },
+  "error_categories": {
+    "camera": {
+      "JOB_REJECTED": 7
+    },
+    "pose": {},
+    "nav2": {},
+    "sd": {
+      "SD_REQUEST_REPLY_TIMEOUT": 2,
+      "SD_TIMEOUT": 6,
+      "SD_RESPONSE_REPLY_TIMEOUT": 4
+    },
+    "join": {
+      "WFD_INITIAL_JOIN_REPLY_TIMEOUT": 4
+    },
+    "app": {
+      "STATUS_SEND_FAILED": 1
+    },
+    "logging": {},
+    "policy": {}
+  },
+  "coverage": {
+    "sd": "observed",
+    "images": "not_exercised",
+    "move": "not_exercised",
+    "rollback": "not_exercised"
+  },
+  "limits": [
+    "STATUS has no message_id; exact STATUS TX/RX pairing is unavailable",
+    "Protocol checks require original logs from every participating robot",
+    "Cross-robot ordering relies on IDs and local sequence, not raw UTC"
+  ]
+}

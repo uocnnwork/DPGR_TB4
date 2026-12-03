@@ -1,0 +1,38 @@
+{
+  "run_id": "f21-r2r5-verifiedfix-20261121a",
+  "go_a": "R2",
+  "go_b": "R5",
+  "sd_directions": [
+    {
+      "source": "R2",
+      "target": "R5",
+      "scheduled": 4,
+      "peer_request_received": 3,
+      "response_received_and_matched": 0,
+      "timeout": 3,
+      "censored_at_run_end": 1,
+      "loss_fraction": 1.0,
+      "loss_denominator_completed_attempts": 3,
+      "rtt_ms_median": null,
+      "rtt_ms_max": null
+    },
+    {
+      "source": "R5",
+      "target": "R2",
+      "scheduled": 6,
+      "peer_request_received": 6,
+      "response_received_and_matched": 5,
+      "timeout": 0,
+      "censored_at_run_end": 1,
+      "loss_fraction": 0.0,
+      "loss_denominator_completed_attempts": 5,
+      "rtt_ms_median": 15945.27848799953,
+      "rtt_ms_max": 25482.263167999918
+    }
+  ],
+  "client": null,
+  "f2_1_evidence_complete": false,
+  "issues": [
+    "R2->R5: no end-to-end SD exchange"
+  ]
+}

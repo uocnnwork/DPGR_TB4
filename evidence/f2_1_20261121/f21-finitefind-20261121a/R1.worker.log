@@ -1,0 +1,11 @@
+{"started_utc_ns": 1795257023563934153, "robot_id": "R1", "run_id": "f21-finitefind-20261121a", "runtime_config": "/home/ubuntu/DPGR_TB4/config/f21-finitefind-20261121a.yaml"}
+{
+  "ready": true,
+  "issues": [],
+  "robot_id": "R1",
+  "run_id": "f21-finitefind-20261121a"
+}
+[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/f2_1_ros/2026-11-21-17-30-31-416156-turtlebot4-17444
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [dpgr_agent-1]: process started with pid [17538]
+[INFO] [dpgr_agent-1]: process has finished cleanly [pid 17538]

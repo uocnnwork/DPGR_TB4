@@ -1,0 +1,205 @@
+{
+  "matrix_complete": true,
+  "robots": {
+    "R1": {
+      "management_addresses": [
+        "10.11.57.171"
+      ],
+      "management_state": "100 (connected)\n17a49e49-dcf5-3ed7-b087-7ea3318689e4",
+      "private_session_active": false,
+      "profiles": {
+        "R1": {
+          "bytes": 366,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R2": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R3": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R4": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R5": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        }
+      },
+      "robot_id": "R1"
+    },
+    "R2": {
+      "management_addresses": [
+        "10.11.57.172"
+      ],
+      "management_state": "100 (connected)\n17a49e49-dcf5-3ed7-b087-7ea3318689e4",
+      "private_session_active": false,
+      "profiles": {
+        "R1": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R2": {
+          "bytes": 277,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R3": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R4": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R5": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        }
+      },
+      "robot_id": "R2"
+    },
+    "R3": {
+      "management_addresses": [
+        "10.11.57.173"
+      ],
+      "management_state": "100 (connected)\n17a49e49-dcf5-3ed7-b087-7ea3318689e4",
+      "private_session_active": false,
+      "profiles": {
+        "R1": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R2": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R3": {
+          "bytes": 312,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R4": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R5": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        }
+      },
+      "robot_id": "R3"
+    },
+    "R4": {
+      "management_addresses": [
+        "10.11.57.174"
+      ],
+      "management_state": "100 (connected)\n17a49e49-dcf5-3ed7-b087-7ea3318689e4",
+      "private_session_active": false,
+      "profiles": {
+        "R1": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R2": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R3": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R4": {
+          "bytes": 277,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R5": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        }
+      },
+      "robot_id": "R4"
+    },
+    "R5": {
+      "management_addresses": [
+        "10.11.57.175"
+      ],
+      "management_state": "100 (connected)\n17a49e49-dcf5-3ed7-b087-7ea3318689e4",
+      "private_session_active": false,
+      "profiles": {
+        "R1": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R2": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R3": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R4": {
+          "bytes": 323,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        },
+        "R5": {
+          "bytes": 277,
+          "mode": "0o600",
+          "network_count": 1,
+          "present": true
+        }
+      },
+      "robot_id": "R5"
+    }
+  }
+}

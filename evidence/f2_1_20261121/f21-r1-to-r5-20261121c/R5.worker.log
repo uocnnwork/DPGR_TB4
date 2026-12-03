@@ -1,0 +1,10 @@
+{"started_utc_ns": 1795252639530301029, "robot_id": "R5", "run_id": "f21-r1-to-r5-20261121c", "runtime_config": "/home/ubuntu/DPGR_TB4/config/f21-r1-to-r5-20261121c.yaml"}
+{
+  "ready": true,
+  "issues": [],
+  "robot_id": "R5",
+  "run_id": "f21-r1-to-r5-20261121c"
+}
+[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/f2_1_ros/2026-11-21-04-17-27-076643-turtlebot4-5024
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [dpgr_agent-1]: process started with pid [5045]

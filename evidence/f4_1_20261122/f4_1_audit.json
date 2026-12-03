@@ -1,0 +1,69 @@
+{
+  "run_id": "f41-static-20261122b",
+  "collection_valid": true,
+  "issues": [],
+  "common_code_sha256": "3c5747cb2cda95c853f342e257dc6dade81a996b2a2d2ec8e0f236d5d98f2063",
+  "common_config_sha256": {
+    "arena": "6f6be9140dbb67fb8f805b16f89559743bfbae119dfd46c99c947dbe42d717f4",
+    "robots": "0fa08c3be2490ba23e3ca418152e864922d96f311843a2179effbe2b0a96455a",
+    "runtime": "e5ca5588cd6910f80095a128e9a4b3754ef6a2dd0d365f8778ea002bb7e2a6f5"
+  },
+  "robots": {
+    "R1": {
+      "rows": 16,
+      "heartbeats": 13,
+      "heartbeat_max_gap_s": 5.000085476,
+      "heartbeat_median_gap_s": 4.999998745499999,
+      "clock_offset_from_collector_s": 0.529337862,
+      "clock_offset_uncertainty_s": 0.630450022,
+      "clock_step_between_run_and_probe_s": -2.56e-07,
+      "ntp": "NTPSynchronized=yes",
+      "requires_system_clock_repair": false
+    },
+    "R2": {
+      "rows": 29,
+      "heartbeats": 13,
+      "heartbeat_max_gap_s": 5.000269501,
+      "heartbeat_median_gap_s": 5.0000605595,
+      "clock_offset_from_collector_s": 0.565687921,
+      "clock_offset_uncertainty_s": 0.673677048,
+      "clock_step_between_run_and_probe_s": -5.18e-07,
+      "ntp": "NTPSynchronized=yes",
+      "requires_system_clock_repair": false
+    },
+    "R3": {
+      "rows": 29,
+      "heartbeats": 13,
+      "heartbeat_max_gap_s": 5.001776462,
+      "heartbeat_median_gap_s": 4.9999109355,
+      "clock_offset_from_collector_s": 0.573620505,
+      "clock_offset_uncertainty_s": 0.68104497,
+      "clock_step_between_run_and_probe_s": -2.03e-07,
+      "ntp": "NTPSynchronized=yes",
+      "requires_system_clock_repair": false
+    },
+    "R4": {
+      "rows": 29,
+      "heartbeats": 13,
+      "heartbeat_max_gap_s": 5.000353591,
+      "heartbeat_median_gap_s": 4.9999636125,
+      "clock_offset_from_collector_s": -41524352.757855564,
+      "clock_offset_uncertainty_s": 0.636451153,
+      "clock_step_between_run_and_probe_s": 7.41e-07,
+      "ntp": "NTPSynchronized=no",
+      "requires_system_clock_repair": true
+    },
+    "R5": {
+      "rows": 16,
+      "heartbeats": 13,
+      "heartbeat_max_gap_s": 5.000197012,
+      "heartbeat_median_gap_s": 4.999997608,
+      "clock_offset_from_collector_s": 0.536489191,
+      "clock_offset_uncertainty_s": 0.638222287,
+      "clock_step_between_run_and_probe_s": -7.68e-07,
+      "ntp": "NTPSynchronized=yes",
+      "requires_system_clock_repair": false
+    }
+  },
+  "interpretation": "Use per-robot monotonic time for gaps. Cross-robot UTC requires subtracting measured offset; uncertainty includes half SSH RTT. Unsynchronized system clocks must be repaired before a live protocol run."
+}

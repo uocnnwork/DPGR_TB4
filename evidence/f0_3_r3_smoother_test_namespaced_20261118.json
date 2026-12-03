@@ -1,0 +1,27 @@
+{
+  "ip": "10.11.57.173",
+  "probe": {
+    "serial": "100000001e29ae6f",
+    "isolated": true,
+    "rmw": "rmw_cyclonedds_cpp",
+    "ros_domain_id": 133,
+    "alive": true,
+    "lifecycle": {
+      "rc": 0,
+      "out": "{\"transitions\": [1, 3]}\n"
+    },
+    "node_info": {
+      "rc": 0,
+      "out": "/robot3/velocity_smoother\n  Subscribers:\n    /parameter_events: rcl_interfaces/msg/ParameterEvent\n    /robot3/bond: bond/msg/Status\n    /robot3/dpgr/f0_3_test_input: geometry_msgs/msg/TwistStamped\n  Publishers:\n    /parameter_events: rcl_interfaces/msg/ParameterEvent\n    /robot3/bond: bond/msg/Status\n    /robot3/dpgr/f0_3_test_output: geometry_msgs/msg/TwistStamped\n    /robot3/velocity_smoother/transition_event: lifecycle_msgs/msg/TransitionEvent\n    /rosout: rcl_interfaces/msg/Log\n  Service Servers:\n    /robot3/velocity_smoother/change_state: lifecycle_msgs/srv/ChangeState\n    /robot3/velocity_smoother/describe_parameters: rcl_interfaces/srv/DescribeParameters\n    /robot3/velocity_smoother/get_available_states: lifecycle_msgs/srv/GetAvailableStates\n    /robot3/velocity_smoother/get_available_transitions: lifecycle_msgs/srv/GetAvailableTransitions\n    /robot3/velocity_smoother/get_parameter_types: rcl_interfaces/srv/GetParameterTypes\n    /robot3/velocity_smoother/get_parameters: rcl_interfaces/srv/GetParameters\n    /robot3/velocity_smoother/get_state: lifecycle_msgs/srv/GetState\n    /robot3/velocity_smoother/get_transition_graph: lifecycle_msgs/srv/GetAvailableTransitions\n    /robot3/velocity_smoother/get_type_description: type_description_interfaces/srv/GetTypeDescription\n    /robot3/velocity_smoother/list_parameters: rcl_interfaces/srv/ListParameters\n    /robot3/velocity_smoother/set_parameters: rcl_interfaces/srv/SetParameters\n    /robot3/velocity_smoother/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically\n  Service Clients:\n\n  Action Servers:\n\n  Action Clients:\n\n"
+    },
+    "param": {
+      "rc": 0,
+      "out": "Double values are: [0.05, 0.0, 0.2]\nDouble values are: [-0.05, 0.0, -0.2]\nBoolean value is: True\n"
+    },
+    "stimulus": {
+      "rc": 0,
+      "out": "{\"samples\": 41, \"max_abs_linear\": 0.05, \"max_abs_angular\": 0.2}\n"
+    },
+    "log_tail": "y_smoother) to lifecycle manager.\n[INFO] [1795000116.456988204] [rclcpp]: signal_handler(signum=2)\n[INFO] [1795000116.457707715] [robot3.velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)\n[INFO] [1795000116.458038138] [robot3.velocity_smoother]: Deactivating\n[INFO] [1795000116.458117618] [robot3.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.\n[INFO] [1795000116.468920450] [robot3.velocity_smoother]: Cleaning up\n[INFO] [1795000116.469717109] [robot3.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.\n[INFO] [1795000116.478883365] [robot3.velocity_smoother]: Destroying\n[INFO] [1795000167.036426925] [robot3.velocity_smoother]: \n\tvelocity_smoother lifecycle node launched. \n\tWaiting on external lifecycle transitions to activate\n\tSee https://design.ros2.org/articles/node_lifecycle.html for more information.\n[INFO] [1795000172.334835830] [robot3.velocity_smoother]: Configuring velocity smoother\n[INFO] [1795000172.344973595] [robot3.velocity_smoother]: Activating\n[INFO] [1795000172.345203574] [robot3.velocity_smoother]: Creating bond (velocity_smoother) to lifecycle manager.\n[INFO] [1795000196.717731932] [rclcpp]: signal_handler(signum=2)\n[INFO] [1795000196.718336666] [robot3.velocity_smoother]: Running Nav2 LifecycleNode rcl preshutdown (velocity_smoother)\n[INFO] [1795000196.718592367] [robot3.velocity_smoother]: Deactivating\n[INFO] [1795000196.718671607] [robot3.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.\n[INFO] [1795000196.729080758] [robot3.velocity_smoother]: Cleaning up\n[INFO] [1795000196.729293608] [robot3.velocity_smoother]: Destroying bond (velocity_smoother) to lifecycle manager.\n[INFO] [1795000196.735160380] [robot3.velocity_smoother]: Destroying\n"
+  }
+}

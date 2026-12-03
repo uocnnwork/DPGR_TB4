@@ -1,0 +1,14 @@
+[INFO] [1795849195.849318200] [robot2.map_server]: 
+	map_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1795849195.849691898] [robot2.map_server]: Creating
+[INFO] [1795849198.183316694] [robot2.map_server]: Configuring
+[INFO] [1795849198.565513406] [robot2.map_server]: Activating
+[INFO] [1795849198.568013427] [robot2.map_server]: Creating bond (map_server) to lifecycle manager.
+[INFO] [1795849647.169105329] [rclcpp]: signal_handler(signum=2)
+[INFO] [1795849647.174698567] [robot2.map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[INFO] [1795849647.175016359] [robot2.map_server]: Deactivating
+[INFO] [1795849647.175097006] [robot2.map_server]: Destroying bond (map_server) to lifecycle manager.
+[INFO] [1795849647.219119495] [robot2.map_server]: Cleaning up
+[INFO] [1795849647.219447379] [robot2.map_server]: Destroying bond (map_server) to lifecycle manager.

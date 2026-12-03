@@ -1,0 +1,45 @@
+schema_version: 1
+log_root: ~/DPGR_TB4/logs
+spool_root: ~/DPGR_TB4/spool
+run_duration_s: 58
+heartbeat_period_s: 5
+job:
+  enabled: false
+  mean_interval_s: 45
+  deadline_s: 180
+  jpeg_quality: 80
+  max_frame_age_s: 0.5
+  max_image_bytes: 5000000
+transport:
+  enabled: false
+  tcp_port: 42371
+  bind_interface: auto
+  bind_address: auto
+  max_payload_bytes: 5000000
+  socket_timeout_s: 15
+radio:
+  enabled: false
+  auto_form_initial_group: false
+  mode: private
+  control_directory: /run/wpa_supplicant
+  p2p_device: null
+  frequency_mhz: 5200
+  discovery_mode: channel_hint
+  sd_max_payload_bytes: 768
+  sd_timeout_s: 35
+  sd_find_period_s: 15
+  go_sd_holdoff_s: 60
+features:
+  mobility: true
+  move: false
+  role_change: false
+  relay: false
+relay:
+  radio_range_m: 17
+  safety_margin_m: 2
+  min_time_budget_s: 45
+  position_max_age_s: 5
+  trial_force_case4: false
+safety:
+  restore_audit_path: null
+  motion_verified: true

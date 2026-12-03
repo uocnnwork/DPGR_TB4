@@ -1,0 +1,19 @@
+{
+  "robot_id": "R3",
+  "stage": "prepare",
+  "run_id": "f05-20261122a",
+  "started_utc_ns": 1795341904781602308,
+  "baseline": {
+    "robot_id": "R3",
+    "run_id": "f05-20261122a",
+    "serial": "100000001e29ae6f",
+    "management_uuid": "17a49e49-dcf5-3ed7-b087-7ea3318689e4",
+    "management_ip": "10.11.57.173",
+    "txpower_dbm": 31.0,
+    "p2p_interfaces_before": [],
+    "boot_id": "bb712f26-8859-45d2-b981-70840a28be4d",
+    "created_utc_ns": 1795341911325992242
+  },
+  "passed": true,
+  "finished_utc_ns": 1795341911466462459
+}

@@ -1,0 +1,22 @@
+{
+  "run_id": "onegroup-r1235-roam-20261130a",
+  "robots": [
+    "R3",
+    "R5",
+    "R1",
+    "R2"
+  ],
+  "pi5_go": "R3",
+  "duration_s": 0,
+  "token_staged": true,
+  "restore_armed": true,
+  "stationary": true,
+  "pilot": true,
+  "manual_stop": true,
+  "tx_power": "radio_default",
+  "lidar_roam": [
+    "R1",
+    "R2"
+  ],
+  "movement_mode": "LiDAR obstacle avoidance without map"
+}

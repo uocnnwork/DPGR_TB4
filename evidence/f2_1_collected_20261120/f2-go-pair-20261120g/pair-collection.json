@@ -1,0 +1,26 @@
+{
+  "R1": {
+    "transfer_rc": 0,
+    "verify_rc": 0,
+    "file_count": 4,
+    "verified": true,
+    "hashes": {
+      "metrics.jsonl": "67d929e580d36bb5028e354d1ea2672b238a6d193a6927e1e71f962759f71a56",
+      "supplicant_sd.log": "2f1a05bbeb75a9e1340324f7f03fa505e19cc349e8d5f5a443beaee3af677fbd",
+      "events.jsonl": "93e3b019c947768f591912de832b5e81570c09f2e7c6afcfe8541b9c5c98ee02",
+      "manifest.json": "c1337ca74ddb281d6c94ad19f129943b31319ce20862f4bb3387fe5dd86e294e"
+    }
+  },
+  "R5": {
+    "transfer_rc": 0,
+    "verify_rc": 0,
+    "file_count": 4,
+    "verified": true,
+    "hashes": {
+      "metrics.jsonl": "48146e217ea4e9586caddba03688db2b0e92f4abba89abd174fa01bf99576dab",
+      "supplicant_sd.log": "4df741a1c0f70e57e8c91a670c97d8b98157b42dcd01dba42029aa4121d9e53a",
+      "events.jsonl": "091e14c0d55150d2e4770c8d38cced7c80545213a7f17de8f57962e8987bd1e6",
+      "manifest.json": "b4f9d169ee3f1a84a37babb5ac12b410660df4b6487d407262513f1644d28909"
+    }
+  }
+}

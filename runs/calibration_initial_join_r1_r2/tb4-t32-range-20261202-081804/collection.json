@@ -1,0 +1,122 @@
+{
+  "run_id": "tb4-t32-range-20261202-081804",
+  "protocol": "fresh GO + WPS PBC client, 5200 MHz, 24 dBm",
+  "nodes": {
+    "R1": {
+      "copied": {
+        "session.log": true,
+        "summary.json": true,
+        "restore.json": true,
+        "evidence.json": true,
+        "phase-trace.jsonl": true,
+        "phase_trace.json": false,
+        "manifest.json": true
+      },
+      "complete": true,
+      "status": "passed",
+      "restore_verified": true,
+      "intervals_s": {
+        "go_create_to_group_s": 0.244,
+        "go_create_to_ip_s": 0.372,
+        "go_create_to_udp_stable_s": 27.509
+      },
+      "event_utc": {
+        "F2_ATTEMPT_START": "2026-12-02T08:19:15.572885+00:00",
+        "F2_GO_CREATE_REQUESTED": "2026-12-02T08:19:15.238867+00:00",
+        "GROUP_STARTED": "2026-12-02T08:19:15.483302+00:00",
+        "IP_READY": "2026-12-02T08:19:15.611037+00:00",
+        "UDP_STABLE": "2026-12-02T08:19:42.747628+00:00",
+        "RESTORE_VERIFIED": "2026-12-02T08:20:59.559820+00:00"
+      },
+      "sha256": {
+        "session.log": "b2039e6f5d03292faca4c91cbe438394595c1a5776701dbf01c08b400ea36aa1",
+        "summary.json": "a56cfc351a4e1257cb4ff7a5da05492d8199a0ce0d9ae5ab888137353604a02b",
+        "restore.json": "92c6b4871455a7ba95cf4038635e5dfb3a27d17c95445fcdfef15a05a77c8bc1",
+        "evidence.json": "684d09fe686f8f883b1bd2a08d5ad4bc7a9cf825ab8213a7b5eb6e0fe11a32f7",
+        "phase-trace.jsonl": "7c20cedfca8b8e3af71922b935b7d706df5fea3a02e04baf2d7860b553ba5132",
+        "manifest.json": "e8603833e8046db0e5dd42857a691c130aea817450cdb6e1a68eb045f9871b01"
+      },
+      "summary": {
+        "status": "passed",
+        "acceptance": "f2_sequence",
+        "role": "go",
+        "run_id": "tb4-t32-range-20261202-081804",
+        "attempts": [
+          {
+            "index": 0,
+            "route": "fresh_go_no_profile",
+            "status": "passed",
+            "elapsed_s": 27.224287,
+            "group": "p2p-wlan0-0",
+            "address": "10.77.1.1",
+            "addressing": "static"
+          }
+        ],
+        "all_attempts_passed": true,
+        "reason": null,
+        "restore_verified": true
+      }
+    },
+    "R2": {
+      "copied": {
+        "session.log": true,
+        "summary.json": true,
+        "restore.json": true,
+        "evidence.json": true,
+        "phase-trace.jsonl": true,
+        "phase_trace.json": false,
+        "manifest.json": true
+      },
+      "complete": true,
+      "status": "passed",
+      "restore_verified": true,
+      "intervals_s": {
+        "attempt_to_join_request_s": 0.301,
+        "join_request_to_group_s": 25.893,
+        "join_request_to_ip_s": 25.988,
+        "join_request_to_udp_stable_s": 27.138,
+        "group_to_ip_s": 0.096,
+        "ip_to_udp_stable_s": 1.15,
+        "attempt_to_udp_stable_s": 27.44
+      },
+      "event_utc": {
+        "F2_ATTEMPT_START": "2026-12-02T08:19:15.330229+00:00",
+        "F2_JOIN_REQUESTED": "2026-12-02T08:19:15.631541+00:00",
+        "GROUP_STARTED": "2026-12-02T08:19:41.524181+00:00",
+        "IP_READY": "2026-12-02T08:19:41.619742+00:00",
+        "UDP_STABLE": "2026-12-02T08:19:42.769852+00:00",
+        "RESTORE_VERIFIED": "2026-12-02T08:20:59.284077+00:00"
+      },
+      "sha256": {
+        "session.log": "59a5a815884c9277924257dfffdc7d5bd23bbc4d176398d1b6606b5ca2be9f5b",
+        "summary.json": "7779d8c610d4883ddd3436915632e1c8f1a9ec04f1cce0848d823fb951b36abb",
+        "restore.json": "92c6b4871455a7ba95cf4038635e5dfb3a27d17c95445fcdfef15a05a77c8bc1",
+        "evidence.json": "8b21d203543e316c6373be6c1c3498acbfb078029bb5377e75c1dbb9b521d086",
+        "phase-trace.jsonl": "366d25ca3b75cfa8bae8938b0bdff54e92d768205c5b840d5de5888bec6bb719",
+        "manifest.json": "66347b5ea8ae5d51b324f6628c33f43aebed5d7e8a0923bc53543fa597637dda"
+      },
+      "summary": {
+        "status": "passed",
+        "acceptance": "f2_sequence",
+        "role": "client",
+        "run_id": "tb4-t32-range-20261202-081804",
+        "attempts": [
+          {
+            "index": 0,
+            "route": "cold_supplicant_no_profile",
+            "status": "passed",
+            "elapsed_s": 27.486714,
+            "group": "p2p-wlan0-0",
+            "address": "10.77.1.2",
+            "addressing": "static",
+            "discovery_path": "channel_hint"
+          }
+        ],
+        "all_attempts_passed": true,
+        "reason": null,
+        "restore_verified": true
+      }
+    }
+  },
+  "measurement_definition": "monotonic local host observation times"
+}

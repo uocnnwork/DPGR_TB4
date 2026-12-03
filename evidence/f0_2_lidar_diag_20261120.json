@@ -1,0 +1,107 @@
+[
+  [
+    1,
+    {
+      "services": {
+        "rc": 1,
+        "out": ""
+      },
+      "process": {
+        "rc": 0,
+        "out": "8382 /opt/ros/jazzy/lib/create3_republisher/create3_republisher --ros-args -r __ns:=/robot1 --params-file /opt/ros/jazzy/share/turtlebot4_bringup/config/republisher.yaml --params-file /tmp/launch_params_prkw8jgw -r cmd_vel:=cmd_vel_unstamped -r cmd_vel_stamped:=cmd_vel\n8385 /opt/ros/jazzy/lib/rplidar_ros/rplidar_composition --ros-args -r __node:=rplidar_composition -r __ns:=/robot1 --params-file /tmp/launch_params_d98h5yr_\n"
+      },
+      "dev": {
+        "rc": 2,
+        "out": "ls: cannot access '/dev/rplidar*': No such file or directory\ncrw-rw-rw- 1 root dialout 188, 0 Nov 20 13:56 /dev/ttyUSB0\n"
+      },
+      "logs": {
+        "rc": 0,
+        "out": ""
+      }
+    }
+  ],
+  [
+    2,
+    {
+      "services": {
+        "rc": 1,
+        "out": ""
+      },
+      "process": {
+        "rc": 0,
+        "out": "1511 /opt/ros/jazzy/lib/create3_republisher/create3_republisher --ros-args -r __ns:=/robot2 --params-file /opt/ros/jazzy/share/turtlebot4_bringup/config/republisher.yaml --params-file /tmp/launch_params_u8ewq0hl -r cmd_vel:=cmd_vel_unstamped -r cmd_vel_stamped:=cmd_vel\n1514 /opt/ros/jazzy/lib/rplidar_ros/rplidar_composition --ros-args -r __node:=rplidar_composition -r __ns:=/robot2 --params-file /tmp/launch_params_kofbite_\n"
+      },
+      "dev": {
+        "rc": 2,
+        "out": "ls: cannot access '/dev/rplidar*': No such file or directory\ncrw-rw-rw- 1 root dialout 188, 0 Nov 20 13:58 /dev/ttyUSB0\n"
+      },
+      "logs": {
+        "rc": 0,
+        "out": ""
+      }
+    }
+  ],
+  [
+    3,
+    {
+      "services": {
+        "rc": 1,
+        "out": ""
+      },
+      "process": {
+        "rc": 0,
+        "out": "1512 /opt/ros/jazzy/lib/create3_republisher/create3_republisher --ros-args -r __ns:=/robot3 --params-file /opt/ros/jazzy/share/turtlebot4_bringup/config/republisher.yaml --params-file /tmp/launch_params_tl76w26n -r cmd_vel:=cmd_vel_unstamped -r cmd_vel_stamped:=cmd_vel\n1515 /opt/ros/jazzy/lib/rplidar_ros/rplidar_composition --ros-args -r __node:=rplidar_composition -r __ns:=/robot3 --params-file /tmp/launch_params_e6t7mtyv\n"
+      },
+      "dev": {
+        "rc": 2,
+        "out": "ls: cannot access '/dev/rplidar*': No such file or directory\ncrw-rw-rw- 1 root dialout 188, 0 Nov 20 13:30 /dev/ttyUSB0\n"
+      },
+      "logs": {
+        "rc": 0,
+        "out": ""
+      }
+    }
+  ],
+  [
+    4,
+    {
+      "services": {
+        "rc": 0,
+        "out": "/robot4/rplidar_composition/describe_parameters [rcl_interfaces/srv/DescribeParameters]\n/robot4/rplidar_composition/get_parameter_types [rcl_interfaces/srv/GetParameterTypes]\n/robot4/rplidar_composition/get_parameters [rcl_interfaces/srv/GetParameters]\n/robot4/rplidar_composition/get_type_description [type_description_interfaces/srv/GetTypeDescription]\n/robot4/rplidar_composition/list_parameters [rcl_interfaces/srv/ListParameters]\n/robot4/rplidar_composition/set_parameters [rcl_interfaces/srv/SetParameters]\n/robot4/rplidar_composition/set_parameters_atomically [rcl_interfaces/srv/SetParametersAtomically]\n/robot4/start_motor [std_srvs/srv/Empty]\n/robot4/stop_motor [std_srvs/srv/Empty]\n"
+      },
+      "process": {
+        "rc": 0,
+        "out": "12045 /opt/ros/jazzy/lib/create3_republisher/create3_republisher --ros-args -r __ns:=/robot4 --params-file /opt/ros/jazzy/share/turtlebot4_bringup/config/republisher.yaml --params-file /tmp/launch_params_9atucr7h -r cmd_vel:=cmd_vel_unstamped -r cmd_vel_stamped:=cmd_vel\n12048 /opt/ros/jazzy/lib/rplidar_ros/rplidar_composition --ros-args -r __node:=rplidar_composition -r __ns:=/robot4 --params-file /tmp/launch_params_5i9sop1i\n"
+      },
+      "dev": {
+        "rc": 2,
+        "out": "ls: cannot access '/dev/rplidar*': No such file or directory\ncrw-rw-rw- 1 root dialout 188, 0 Nov 20 16:57 /dev/ttyUSB0\n"
+      },
+      "logs": {
+        "rc": 0,
+        "out": ""
+      }
+    }
+  ],
+  [
+    5,
+    {
+      "services": {
+        "rc": 0,
+        "out": "/robot5/rplidar_composition/describe_parameters [rcl_interfaces/srv/DescribeParameters]\n/robot5/rplidar_composition/get_parameter_types [rcl_interfaces/srv/GetParameterTypes]\n/robot5/rplidar_composition/get_parameters [rcl_interfaces/srv/GetParameters]\n/robot5/rplidar_composition/get_type_description [type_description_interfaces/srv/GetTypeDescription]\n/robot5/rplidar_composition/list_parameters [rcl_interfaces/srv/ListParameters]\n/robot5/rplidar_composition/set_parameters [rcl_interfaces/srv/SetParameters]\n/robot5/rplidar_composition/set_parameters_atomically [rcl_interfaces/srv/SetParametersAtomically]\n/robot5/start_motor [std_srvs/srv/Empty]\n/robot5/stop_motor [std_srvs/srv/Empty]\n"
+      },
+      "process": {
+        "rc": 0,
+        "out": "1195 /opt/ros/jazzy/lib/create3_republisher/create3_republisher --ros-args -r __ns:=/robot5 --params-file /opt/ros/jazzy/share/turtlebot4_bringup/config/republisher.yaml --params-file /tmp/launch_params_4yutx37x -r cmd_vel:=cmd_vel_unstamped -r cmd_vel_stamped:=cmd_vel\n1198 /opt/ros/jazzy/lib/rplidar_ros/rplidar_composition --ros-args -r __node:=rplidar_composition -r __ns:=/robot5 --params-file /tmp/launch_params_089xxocj\n"
+      },
+      "dev": {
+        "rc": 2,
+        "out": "ls: cannot access '/dev/rplidar*': No such file or directory\ncrw-rw-rw- 1 root dialout 188, 0 Nov 20 01:31 /dev/ttyUSB0\n"
+      },
+      "logs": {
+        "rc": 0,
+        "out": ""
+      }
+    }
+  ]
+]

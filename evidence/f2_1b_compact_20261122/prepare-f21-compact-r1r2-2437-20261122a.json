@@ -1,0 +1,15 @@
+{
+  "run_id": "f21-compact-r1r2-2437-20261122a",
+  "runtime_sha256": "4d6a4a9e0a4fbd4d1412b17243fd9ca40c6a9c47629d6a3d1de344e6f1a89899",
+  "code_sha256": "1aa7c4886d1b22f5b83d26ef0dc62d4399532245ced8d81e1409fca71077fe50",
+  "robots": {
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/f21-compact-r1r2-2437-20261122a.yaml\", \"runtime_sha256\": \"4d6a4a9e0a4fbd4d1412b17243fd9ca40c6a9c47629d6a3d1de344e6f1a89899\", \"code_sha256\": \"1aa7c4886d1b22f5b83d26ef0dc62d4399532245ced8d81e1409fca71077fe50\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f21-compact-r1r2-2437-20261122a-R1.json\"}\r\n"
+    },
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"runtime\": \"/home/ubuntu/DPGR_TB4/config/f21-compact-r1r2-2437-20261122a.yaml\", \"runtime_sha256\": \"4d6a4a9e0a4fbd4d1412b17243fd9ca40c6a9c47629d6a3d1de344e6f1a89899\", \"code_sha256\": \"1aa7c4886d1b22f5b83d26ef0dc62d4399532245ced8d81e1409fca71077fe50\", \"audit\": \"/home/ubuntu/DPGR_TB4/state/f2-1-restore-audit.json\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/f21-compact-r1r2-2437-20261122a-R2.json\"}\r\n"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "R2": {
+    "transfer_rc": 0,
+    "verify_rc": 0,
+    "file_count": 3,
+    "verified": true,
+    "hashes": {
+      "metrics.jsonl": "3915d9464cde0ac6aea394ad36f85ac497ff42771b31bed574cc8f77ac2bcc91",
+      "events.jsonl": "a842af0fbd52f98f7a1dc396e72c1afca4cf00542b89239be384439998dc0e9f",
+      "manifest.json": "840da360d315ff118ae4c8f9e904172bd46cc535e72db2d0513e4ed35ed07533"
+    }
+  },
+  "R1": {
+    "transfer_rc": 0,
+    "verify_rc": 0,
+    "file_count": 3,
+    "verified": true,
+    "hashes": {
+      "metrics.jsonl": "f87dadcb54d81719ce94d6a296358d747cef45b530d9ab3ffef0cb4a1423e218",
+      "events.jsonl": "a1d349334f0b3f96ef1aea61e57017a67c5e7c93ece00074e983a4bcf7936316",
+      "manifest.json": "8a31ab13ad8d728b6af6c44b74b1062530725bad81d1d7e68d2169e82213eff0"
+    }
+  },
+  "R5": {
+    "transfer_rc": 0,
+    "verify_rc": 0,
+    "file_count": 3,
+    "verified": true,
+    "hashes": {
+      "metrics.jsonl": "21548d40a5ecae2bd47d0ff4e77bef202f90976ad9cb089f8df7bf22856af183",
+      "events.jsonl": "a17decb6e45bdf07c82ed4e020847d4afa05e8f7ee616a130448049a48d3de75",
+      "manifest.json": "bd5a5a0a792e36a35390980448fef726895c8509a801856c992fb5917a879e99"
+    }
+  }
+}

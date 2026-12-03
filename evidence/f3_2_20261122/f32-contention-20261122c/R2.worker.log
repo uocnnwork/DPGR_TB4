@@ -1,0 +1,11 @@
+{"started_utc_ns": 1795348171880991182, "robot_id": "R2", "run_id": "f32-contention-20261122c"}
+{
+  "ready": true,
+  "issues": [],
+  "robot_id": "R2",
+  "run_id": "f32-contention-20261122c"
+}
+[INFO] [launch]: All log files can be found below /home/ubuntu/DPGR_TB4/logs/f1_4_ros/2026-11-22-18-49-40-536794-turtlebot4-9453
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [dpgr_agent-1]: process started with pid [9547]
+[INFO] [dpgr_agent-1]: process has finished cleanly [pid 9547]

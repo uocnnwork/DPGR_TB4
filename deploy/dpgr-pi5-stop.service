@@ -1,0 +1,7 @@
+[Unit]
+Description=Stop DPGR WFD pilot and restore management Wi-Fi
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /home/pi5/DPGR_TB4/src/DPGR_TB4/tools/pi5_stop_request.py
+TimeoutStartSec=45

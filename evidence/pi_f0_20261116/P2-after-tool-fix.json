@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "robot_id": "P2",
+  "observed_hostname": "uoc03-desktop",
+  "configured_hostname": "uoc03-desktop",
+  "hostname_mismatch": false,
+  "utc_unix_s": 1794816143.7084708,
+  "monotonic_s": 1033253.018121579,
+  "kernel": "6.8.0-1064-raspi",
+  "network_backend": "NetworkManager",
+  "inventory_complete": true,
+  "commands": {
+    "os_release": {
+      "available": true,
+      "returncode": 0,
+      "output": "PRETTY_NAME=\"Ubuntu 24.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"24.04\"\nVERSION=\"24.04.5 LTS (Noble Numbat)\"\nVERSION_CODENAME=noble\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=noble\nLOGO=ubuntu-logo"
+    },
+    "ros_distro": {
+      "value": null
+    },
+    "ros_version": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "radio_driver": {
+      "available": true,
+      "returncode": 0,
+      "output": "/sys/bus/sdio/drivers/brcmfmac"
+    },
+    "radio_interface": {
+      "available": true,
+      "returncode": 0,
+      "output": "DEVICE         TYPE      STATE                   CONNECTION    \nwlan0          wifi      connected               room 315 - G2 \ntailscale0     tun       connected (externally)  tailscale0    \nlo             loopback  connected (externally)  lo            \np2p-dev-wlan0  wifi-p2p  disconnected            --            \neth0           ethernet  unavailable             --"
+    },
+    "active_connection_uuid": {
+      "available": true,
+      "returncode": 0,
+      "output": "3ce75a03-404e-42b7-b0fb-6ac5fc80f188"
+    },
+    "networkctl_status": {
+      "available": true,
+      "returncode": 0,
+      "output": "systemd-networkd is not running, output might be incomplete.\nFailed to query link bit rates: Unit dbus-org.freedesktop.network1.service not found.\nFailed to query link DHCP leases: Unit dbus-org.freedesktop.network1.service not found.\n● 3: wlan0\n                   Link File: /usr/lib/systemd/network/99-default.link\n                Network File: n/a\n                       State: n/a (unmanaged)\n                Online state: unknown\n                        Type: wlan\n                        Path: platform-1001100000.mmc\n                      Driver: brcmfmac\n            Hardware Address: 2c:cf:67:63:3c:6c\n                         MTU: 1500 (min: 68, max: 1500)\n                       QDisc: fq_codel\nIPv6 Address Generation Mode: none\n          Wi-Fi access point: room 315 - G2 (f2:74:8d:81:f3:53)\n    Number of Queues (Tx/Rx): 1/1\n                     Address: 10.10.127.10\n                              fe80::4ebf:a021:dcd3:7ef5\n                     Gateway: 10.10.126.1\n                              fe80::1\n\nNov 15 23:42:45 uoc03-desktop systemd-resolved[976]: wlan0: Bus client reset DNS server list.\nNov 15 23:43:11 uoc03-desktop systemd-resolved[976]: wlan0: Bus client set search domain list to: uet.edu.vn\nNov 15 23:43:11 uoc03-desktop systemd-resolved[976]: wlan0: Bus client set default route setting: yes\nNov 15 23:43:11 uoc03-desktop systemd-resolved[976]: wlan0: Bus client set DNS server list to: 10.10.0.7\nNov 16 00:09:45 uoc03-desktop systemd-resolved[976]: wlan0: Bus client reset search domain list.\nNov 16 00:09:45 uoc03-desktop systemd-resolved[976]: wlan0: Bus client set default route setting: no\nNov 16 00:09:45 uoc03-desktop systemd-resolved[976]: wlan0: Bus client reset DNS server list.\nNov 16 00:10:04 uoc03-desktop systemd-resolved[976]: wlan0: Bus client set search domain list to: uet.edu.vn\nNov 16 00:10:04 uoc03-desktop systemd-resolved[976]: wlan0: Bus client set default route setting: yes\nNov 16 00:10:04 uoc03-desktop systemd-resolved[976]: wlan0: Bus client set DNS server list to: 10.10.0.7"
+    },
+    "iw_interfaces": {
+      "available": true,
+      "returncode": 0,
+      "output": "phy#0\n\tUnnamed/non-netdev interface\n\t\twdev 0x191\n\t\taddr 2e:cf:67:63:3c:6c\n\t\ttype P2P-device\n\t\ttxpower 31.00 dBm\n\tInterface wlan0\n\t\tifindex 3\n\t\twdev 0x1\n\t\taddr 2c:cf:67:63:3c:6c\n\t\tssid room 315 - G2\n\t\ttype managed\n\t\tchannel 100 (5500 MHz), width: 80 MHz, center1: 5530 MHz\n\t\ttxpower 31.00 dBm"
+    },
+    "camera_topics": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "camera_qos": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "nav2_actions": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "tf_topics": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "pose_sample": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "battery_topic": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "battery_sample": {
+      "available": false,
+      "returncode": null,
+      "output": ""
+    },
+    "disk": {
+      "available": true,
+      "returncode": 0,
+      "output": "Filesystem     1024-blocks    Used Available Capacity Mounted on\n/dev/mmcblk0p2    14692516 9280292   4706540      67% /"
+    },
+    "memory": {
+      "available": true,
+      "returncode": 0,
+      "output": "total        used        free      shared  buff/cache   available\nMem:            3983         722         842          18        2529        3261\nSwap:           1023           0        1023"
+    },
+    "cpu_model": {
+      "available": true,
+      "returncode": 0,
+      "output": "Raspberry Pi 5 Model B Rev 1.0\u0000"
+    },
+    "board_serial": {
+      "available": true,
+      "returncode": 0,
+      "output": "90385ecf54288bfe\u0000"
+    }
+  },
+  "ready_for_radio_trial": true
+}
