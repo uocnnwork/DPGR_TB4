@@ -1,0 +1,7 @@
+trial,run_id,job_id,source,destination,protocol_order_valid,source_to_go_s,GO nhận → đề nghị chuyển,Đề nghị → chấp thuận SD,Chấp thuận → bắt đầu tách,Tách → thấy liên kết mới,Liên kết → gia nhập cụm,Gia nhập → dữ liệu tới đích,go_to_delivery_s,release_to_delivery_s
+F2.3a,f23-move-20261122a,808dc7a0f35cdbae3a434877,R5,R1,True,21.416,34.293,85.102,5.489,26.198,1.214,3.170,155.465,176.881
+F2.3b*,f23-move-20261122b,b3d6196a7e5d1719eeee78cb,R5,R1,False,7.759,46.713,18.662,5.915,16.316,1.114,0.925,89.645,97.404
+F2.3c,f23-move-20261122c,8b0189eb0ead5121af4df75d,R5,R1,True,25.329,37.907,37.362,5.203,16.376,2.065,2.908,101.820,127.149
+F3.2,f32-contention-20261122c,9762d51a75c216347e6138c1,R5,R1,True,2.600,0.000,9.189,15.394,16.642,0.785,1.008,43.018,45.618
+WFD 2,wfd-s2-r3-20261128a,ee46f0f0ebdd34e680d93ed3,R3,R1,True,1.184,29.989,28.879,5.832,16.311,1.987,1.202,84.200,85.385
+5 robot tĩnh,static-bin-20261202b,bb1f47a308fe3d4b65d76a2d,R3,R2,True,1.941,0.000,78.169,5.210,25.667,1.340,1.283,111.669,113.609

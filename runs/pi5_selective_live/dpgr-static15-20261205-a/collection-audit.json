@@ -1,0 +1,27 @@
+{
+  "run_id": "dpgr-static15-20261205-a",
+  "robots": {
+    "R1": {
+      "verified": false,
+      "restored": false
+    },
+    "R2": {
+      "verified": true,
+      "restored": true
+    },
+    "R3": {
+      "verified": true,
+      "restored": true
+    },
+    "R4": {
+      "verified": true,
+      "restored": true
+    },
+    "R5": {
+      "verified": false,
+      "restored": false
+    }
+  },
+  "complete": false,
+  "pi5_media_log": true
+}

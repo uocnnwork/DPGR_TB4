@@ -1,0 +1,4 @@
+ubuntu@10.11.57.175's  
+Some, but not all, publishers are offering QoSDurabilityPolicy.TRANSIENT_LOCAL. Falling back to QoSDurabilityPolicy.VOLATILE as it will connect to all publishers
+0.23000000417232513
+---

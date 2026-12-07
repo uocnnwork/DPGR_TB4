@@ -1,0 +1,19 @@
+{
+  "run_id": "dpgr-pair-synth-20261204a",
+  "robots": [
+    "R1",
+    "R2"
+  ],
+  "pi5_go": "R1",
+  "duration_s": 180,
+  "token_staged": true,
+  "restore_armed": true,
+  "stationary": true,
+  "pilot": false,
+  "manual_stop": false,
+  "full_experiment": false,
+  "synthetic_pair": true,
+  "tx_power": "configured",
+  "lidar_roam": [],
+  "movement_mode": "agent"
+}

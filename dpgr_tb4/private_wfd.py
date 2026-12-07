@@ -43,6 +43,16 @@ def _control_ready(directory, interface, deadline):
     raise RuntimeError('private WFD control socket not ready: ' + interface)
 
 
+def restore_guard_seconds(runtime):
+    """Keep the radio through startup wait, the active run, and cleanup grace."""
+    duration = float(runtime['run_duration_s'])
+    if duration == 0 and runtime.get('live', {}).get('pilot_photo_enabled'):
+        return 10800
+    gate = runtime.get('startup_gate', {})
+    startup_wait = float(gate.get('max_wait_s', 0)) if gate.get('enabled') else 0
+    return duration + startup_wait + 60
+
+
 class PrivateWfdSession:
     def __init__(self, settings, telemetry):
         self.settings = settings
@@ -129,9 +139,7 @@ class PrivateWfdSession:
         self.marker.write_text(json.dumps({'manifest': str(self.manifest)}) + '\n')
         # A manual-stop pilot has no scheduled experiment end. Retain a
         # separate three-hour recovery guard in case the control path fails.
-        delay = (10800 if self.settings.runtime['run_duration_s'] == 0 and
-                 self.settings.runtime.get('live', {}).get('pilot_photo_enabled')
-                 else float(self.settings.runtime['run_duration_s']) + 60)
+        delay = restore_guard_seconds(self.settings.runtime)
         unit = 'dpgr-wfd-' + hashlib.sha256(str(self.manifest).encode()).hexdigest()[:10]
         try:
             run('systemd-run', '--quiet', '--collect', '--unit=' + unit + '-restore',
@@ -148,8 +156,8 @@ class PrivateWfdSession:
             if run('systemctl', 'is-active', 'wpa_supplicant.service', check=False) == 'active':
                 raise RuntimeError('shared supplicant still owns radio')
             target_power = self.cfg.get('tx_power_dbm')
+            iw = shutil.which('iw') or str(BASE / 'pi_wfd_verify/bin/iw')
             if target_power is not None:
-                iw = shutil.which('iw') or str(BASE / 'pi_wfd_verify/bin/iw')
                 run(iw, 'phy', 'phy0', 'set', 'txpower', 'fixed',
                     str(round(float(target_power) * 100)), timeout=5)
                 observed_power = self._measured_tx_power()
@@ -157,6 +165,10 @@ class PrivateWfdSession:
                                observed_dbm=observed_power)
                 if abs(observed_power - float(target_power)) > 0.11:
                     raise RuntimeError('WFD TX power readback differs from configuration')
+            else:
+                run(iw, 'phy', 'phy0', 'set', 'txpower', 'auto', timeout=5)
+                self.log.event('WFD_TX_POWER_AUTO',
+                               observed_dbm=self._measured_tx_power())
             self.control_dir.mkdir(mode=0o700, exist_ok=False)
             name = ('DPGR-' + hashlib.sha256(
                 (self.settings.run_id + ':' + self.settings.robot_id).encode()).hexdigest()[:16])

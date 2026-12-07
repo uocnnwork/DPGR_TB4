@@ -1,0 +1,4 @@
+{"event":"OBSERVER_MEDIA_RX","media_type":"photo","media_class":"observer_photo","source":"R2","bytes":14557,"capture_ns":1796415640362497682,"received_ns":1796415640524490736,"run_id":"dpgr-full-20261205-c","group_id":"3dc11f3aacd9d33c84a3"}
+{"event":"OBSERVER_MEDIA_RX","media_type":"photo","media_class":"observer_photo","source":"R5","bytes":33638,"capture_ns":1796415671380149214,"received_ns":1796415671470599826,"run_id":"dpgr-full-20261205-c","group_id":"3dc11f3aacd9d33c84a3"}
+{"event":"OBSERVER_MEDIA_RX","media_type":"photo","media_class":"observer_photo","source":"R2","bytes":16234,"capture_ns":1796415678357303036,"received_ns":1796415678420736554,"run_id":"dpgr-full-20261205-c","group_id":"3dc11f3aacd9d33c84a3"}
+{"event":"OBSERVER_MEDIA_RX","media_type":"photo","media_class":"observer_photo","source":"R2","bytes":18614,"capture_ns":1796415738949425553,"received_ns":1796415739001596755,"run_id":"dpgr-full-20261205-c","group_id":"3dc11f3aacd9d33c84a3"}

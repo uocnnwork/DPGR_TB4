@@ -100,7 +100,8 @@ class ImageTransport:
                  timeout_s=15, member_admission=None, on_status=None,
                  test_drop_first_app_ack=False, test_image_ack_delay_s=0,
                  on_image_ack_sent=None, custody_store=None,
-                 custody_admission=None):
+                 custody_admission=None, go_pose_provider=None,
+                 payload_allowed=None, startup_ready_provider=None):
         if not interface or not bind_address:
             raise ValueError('WFD interface and address required')
         if not interface_has_address(interface, bind_address):
@@ -117,6 +118,9 @@ class ImageTransport:
         self.received = {}
         self.member_admission = member_admission
         self.on_status = on_status
+        self.go_pose_provider = go_pose_provider
+        self.startup_ready_provider = startup_ready_provider
+        self.payload_allowed = payload_allowed
         self.on_image_ack_sent = on_image_ack_sent
         self.custody_store = custody_store
         self.custody_admission = custody_admission
@@ -219,6 +223,11 @@ class ImageTransport:
                 if header.get('type') == 'STATUS':
                     response = self._status(header, peer_ip)
                 elif header.get('type') in ('IMAGE', 'CUSTODY'):
+                    if self.payload_allowed and not self.payload_allowed(
+                            header.get('source')):
+                        send_header(conn, {'ok': False, 'type': 'DEFER',
+                                           'reason': 'outside_virtual_coverage'})
+                        return
                     participants = ({header.get('source'), header.get('relay')}
                                     if header['type'] == 'CUSTODY' else
                                     {header.get('source'), header.get('destination')})
@@ -305,8 +314,14 @@ class ImageTransport:
         response = {'ok': True, 'type': 'STATUS_ACK', 'group_id': state.group_id,
                     'epoch': state.epoch,
                     'members': sorted(set(state.members) | {self.robot_id})}
+        if self.startup_ready_provider is not None:
+            response['startup_ready'] = bool(self.startup_ready_provider())
         if control:
             response['move'] = control
+        if self.go_pose_provider:
+            go_pose = self.go_pose_provider()
+            if go_pose is not None:
+                response['go_pose'] = go_pose
         return response
 
     def _image(self, header, conn, peer_ip):
@@ -473,6 +488,9 @@ class ImageTransport:
 
     def send_image(self, job, data, *, origin_source=None, custody_tx=None):
         state = self.membership.get()
+        if (getattr(self, 'payload_allowed', None) and
+                not self.payload_allowed(job.destination)):
+            raise DeferredTransfer('outside virtual coverage or pose not verified')
         if not state.group_id or not state.same_group(job.destination):
             raise ValueError('job destination not in current group')
         if hashlib.sha256(data).hexdigest() != job.sha256:
@@ -521,6 +539,9 @@ class ImageTransport:
     def send_custody(self, job, relay, transaction_id, old_go, target_go,
                      target_epoch, data):
         state = self.membership.get()
+        if (getattr(self, 'payload_allowed', None) and
+                not self.payload_allowed(relay)):
+            raise DeferredTransfer('outside virtual coverage or pose not verified')
         if (state.role not in ('GO', 'CLIENT') or state.go_id != old_go or
                 not state.same_group(relay) or relay == self.robot_id or
                 type(target_epoch) is not int or target_epoch < 0 or

@@ -8,8 +8,15 @@ from unittest.mock import Mock, patch
 
 from dpgr_tb4.agent import Agent
 from dpgr_tb4.protocol import MessageFactory
-from dpgr_tb4.radio import RadioOwner
-from dpgr_tb4.private_wfd import PrivateWfdSession
+from dpgr_tb4.radio import RadioOwner, device_name
+from dpgr_tb4.private_wfd import PrivateWfdSession, restore_guard_seconds
+
+
+def test_restore_guard_includes_startup_gate_wait():
+    runtime = {'run_duration_s': 120,
+               'startup_gate': {'enabled': True, 'max_wait_s': 300}}
+    assert restore_guard_seconds(runtime) == 480
+    assert restore_guard_seconds({'run_duration_s': 120}) == 180
 from dpgr_tb4.transport import GroupSnapshot, Membership
 
 
@@ -117,6 +124,31 @@ class InvitationRejoinTest(unittest.TestCase):
         self.assertEqual(radio.command.commands,
                          ['P2P_GROUP_REMOVE p2p-wlan0-0'])
 
+    def test_virtual_range_removes_real_group_then_scans_another_go(self):
+        radio = self.make_radio()
+        radio.cfg['virtual_coverage'] = {'range_m': 6, 'rejoin_m': 5.5,
+                                         'position_max_age_s': 5,
+                                         'exit_samples': 1}
+        radio.settings.robots = ({'robot_id': 'R1'}, {'robot_id': 'R2'},
+                                 {'robot_id': 'R3'})
+        radio.role = 'CLIENT'
+        radio.group_interface = 'p2p-wlan0-0'
+        radio.leave_out_of_range('R1')
+        self.assertEqual(radio.command.commands,
+                         ['P2P_GROUP_REMOVE p2p-wlan0-0'])
+        radio._handle('P2P-GROUP-REMOVED p2p-wlan0-0 client reason=REQUESTED')
+        self.assertEqual(radio.role, 'DISCONNECTED')
+        self.assertIn('P2P_FIND freq=5200 delay=500', radio.command.commands)
+        for rid, mac in [('R1', '02:aa:bb:cc:dd:01'),
+                         ('R3', '02:aa:bb:cc:dd:03')]:
+            radio._handle(f"P2P-DEVICE-FOUND {mac} p2p_dev_addr={mac} "
+                          f"name='{device_name('test', rid)}' group_capab=0x01")
+        self.assertEqual(radio.initial_go_id, 'R3')
+        self.assertIn('P2P_CONNECT 02:aa:bb:cc:dd:03 pbc persistent '
+                      'join freq=5200', radio.command.commands)
+        self.assertFalse(any('02:aa:bb:cc:dd:01 pbc' in command
+                             for command in radio.command.commands))
+
     def test_go_rearms_pbc_after_departure_without_move_feature(self):
         radio = self.make_radio()
         radio.role = 'GO'
@@ -184,6 +216,17 @@ class InvitationRejoinTest(unittest.TestCase):
         self.assertEqual(radio.command.commands, [
             'P2P_INVITE persistent=3 peer=02:aa:bb:cc:dd:ee freq=5200'])
         self.assertTrue(radio.cross_run_invite_attempted)
+
+    def test_initial_join_uses_pbc_only_after_two_unverified_invitations(self):
+        radio = self.make_radio()
+        radio.cfg['initial_join_invitation_required'] = True
+        radio.cross_run_profile_id = '3'
+        radio.cross_run_invite_attempted = True
+        radio.initial_invite_attempts = 2
+        radio._handle("P2P-DEVICE-FOUND 02:aa:bb:cc:dd:ee p2p_dev_addr=02:aa:bb:cc:dd:ee name='DPGR-" +
+                      __import__('hashlib').sha256(b'test:R1').hexdigest()[:16] + "' group_capab=0x01")
+        self.assertEqual(radio.command.commands, [
+            'P2P_CONNECT 02:aa:bb:cc:dd:ee pbc persistent join freq=5200'])
 
     def test_invitation_requires_source_departure_notice_and_live_reservation(self):
         member = Membership()

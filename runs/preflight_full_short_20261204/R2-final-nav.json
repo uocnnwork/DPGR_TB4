@@ -1,0 +1,53 @@
+{
+  "rc": 124,
+  "data": {
+    "robot": 2,
+    "map_pose_tf": {
+      "x_m": -4.5688,
+      "y_m": 7.9991,
+      "yaw_rad": 2.069
+    },
+    "received_ages_s": {
+      "odom": 0.0,
+      "odom_base": 0.004,
+      "scan": 0.074,
+      "map_odom": 0.14
+    },
+    "stationary_pose_drift_m": 0.0,
+    "pose_samples": [
+      {
+        "x_m": -4.5688,
+        "y_m": 7.9991,
+        "yaw_rad": 2.069
+      },
+      {
+        "x_m": -4.5688,
+        "y_m": 7.9991,
+        "yaw_rad": 2.069
+      },
+      {
+        "x_m": -4.5688,
+        "y_m": 7.9991,
+        "yaw_rad": 2.069
+      },
+      {
+        "x_m": -4.5688,
+        "y_m": 7.9991,
+        "yaw_rad": 2.069
+      },
+      {
+        "x_m": -4.5688,
+        "y_m": 7.9991,
+        "yaw_rad": 2.069
+      },
+      {
+        "x_m": -4.5688,
+        "y_m": 7.9991,
+        "yaw_rad": 2.069
+      }
+    ],
+    "fresh_tf_pose_for_review": true,
+    "issues": []
+  },
+  "raw": "\rubuntu@10.11.57.172's  \r\n{\"robot\": 2, \"map_pose_tf\": {\"x_m\": -4.5688, \"y_m\": 7.9991, \"yaw_rad\": 2.069}, \"received_ages_s\": {\"odom\": 0.0, \"odom_base\": 0.004, \"scan\": 0.074, \"map_odom\": 0.14}, \"stationary_pose_drift_m\": 0.0, \"pose_samples\": [{\"x_m\": -4.5688, \"y_m\": 7.9991, \"yaw_rad\": 2.069}, {\"x_m\": -4.5688, \"y_m\": 7.9991, \"yaw_rad\": 2.069}, {\"x_m\": -4.5688, \"y_m\": 7.9991, \"yaw_rad\": 2.069}, {\"x_m\": -4.5688, \"y_m\": 7.9991, \"yaw_rad\": 2.069}, {\"x_m\": -4.5688, \"y_m\": 7.9991, \"yaw_rad\": 2.069}, {\"x_m\": -4.5688, \"y_m\": 7.9991, \"yaw_rad\": 2.069}], \"fresh_tf_pose_for_review\": true, \"issues\": []}\r\nDouble value is: 0.05\r\nDouble values are: [0.05, 0.0, 0.2]\r\nactive [3]\r\n"
+}

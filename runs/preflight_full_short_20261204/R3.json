@@ -1,0 +1,75 @@
+{
+  "tf": {
+    "rc": 0,
+    "data": {
+      "robot": 3,
+      "map_pose_tf": {
+        "x_m": -4.5059,
+        "y_m": 6.0452,
+        "yaw_rad": 1.9765
+      },
+      "received_ages_s": {
+        "odom": 0.041,
+        "odom_base": 0.047,
+        "map_odom": 0.04,
+        "scan": 0.119
+      },
+      "stationary_pose_drift_m": 0.0,
+      "pose_samples": [
+        {
+          "x_m": -4.5059,
+          "y_m": 6.0452,
+          "yaw_rad": 1.9765
+        },
+        {
+          "x_m": -4.5059,
+          "y_m": 6.0452,
+          "yaw_rad": 1.9765
+        },
+        {
+          "x_m": -4.5059,
+          "y_m": 6.0452,
+          "yaw_rad": 1.9765
+        },
+        {
+          "x_m": -4.5059,
+          "y_m": 6.0452,
+          "yaw_rad": 1.9765
+        },
+        {
+          "x_m": -4.5059,
+          "y_m": 6.0452,
+          "yaw_rad": 1.9765
+        },
+        {
+          "x_m": -4.5059,
+          "y_m": 6.0452,
+          "yaw_rad": 1.9765
+        },
+        {
+          "x_m": -4.5059,
+          "y_m": 6.0452,
+          "yaw_rad": 1.9765
+        },
+        {
+          "x_m": -4.5059,
+          "y_m": 6.0452,
+          "yaw_rad": 1.9765
+        }
+      ],
+      "fresh_tf_pose_for_review": true,
+      "issues": []
+    },
+    "tail": null
+  },
+  "amcl": {
+    "rc": 1,
+    "data": {
+      "robot": 3,
+      "service_available": true,
+      "service_accepted": false,
+      "pose_count": 0
+    },
+    "tail": null
+  }
+}

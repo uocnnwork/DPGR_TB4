@@ -17,9 +17,11 @@ rest_interval_s: 5 # provisional pause between waypoints
 pose_max_age_s: 2 # conservative freshness gate for motion; test on stationary AMCL
 pose_max_covariance_xy_m2: 0.5 # provisional sum of x/y variances; validate on real poses
 initial_pose:
-  R1: null # must be measured again at the start of the next run
-  R2: null
-  R3: null
-  R4: null
-  R5: null
+  # Planned placement, in map metres. Yaw points toward the agreed (-7, 12)
+  # reference; verify each physical pose and AMCL before a mobile run.
+  R1: [-6.0, 7.0, 1.768]
+  R2: [-4.5, 8.0, 2.129]
+  R3: [-4.5, 6.0, 1.966]
+  R4: [-4.5, 3.0, 1.842]
+  R5: [-2.5, 4.0, 2.083]
 requires_operator_estop: true

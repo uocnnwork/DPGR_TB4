@@ -1,0 +1,18 @@
+{
+  "run_id": "dpgr-pair-synth-20261204a",
+  "result": "PASS",
+  "topology": "R1 GO; R2 and Pi5 WFD Clients",
+  "payload_kind": "synthetic_binary",
+  "bytes": 65536,
+  "sha256": "b039daaad4eeecfdff584d6c8cfe3381c858df431cf2e37868ff45886beee654",
+  "job_id": "eeb9f544cadeb88eb3d775cd",
+  "wfd_client_join_request_to_group_s": 12.539,
+  "go_group_create_to_member_admitted_s": 34.75,
+  "demand_trigger_to_destination_verified_s": 1.078,
+  "payload_tx_to_destination_verified_s": 0.051,
+  "payload_tx_to_ack_s": 0.056,
+  "robot_hash_and_restore_verified": true,
+  "virtual_coverage_enabled": false,
+  "camera_enabled": false,
+  "mobility_enabled": false
+}

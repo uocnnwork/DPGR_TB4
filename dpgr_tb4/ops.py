@@ -38,8 +38,9 @@ def local_preflight(s):
                 issues.append('serial_does_not_match_manifest')
         except OSError:
             issues.append('serial_unavailable')
-    if s.runtime['job']['enabled'] and (not s.robot.get('camera_topic') or
-                                        not s.robot.get('camera_type')):
+    if (s.runtime['job']['enabled'] and
+            s.runtime['job'].get('payload_mode', 'camera') == 'camera' and
+            (not s.robot.get('camera_topic') or not s.robot.get('camera_type'))):
         issues.append('camera_topic_or_type_unverified')
     if s.runtime['features']['mobility'] and not s.robot.get('pose_topic'):
         issues.append('pose_topic_unverified')

@@ -113,6 +113,7 @@ def expected_response(request_kind, response_kind):
     return response_kind in {
         'GO_HELLO': ('GO_HELLO',),
         'MOVE_REQUEST': ('MOVE_ACCEPT', 'MOVE_DENY'),
+        'ROLE_MERGE_REQUEST': ('ROLE_MERGE_ACCEPT', 'ROLE_MERGE_DENY'),
         'POST_VERIFY': ('POST_VERIFY',),
         'INVITE_READY': ('INVITE_READY',),
     }.get(request_kind, ())
@@ -164,9 +165,11 @@ class WpaControl:
 
 class RadioOwner:
     """Only this object may issue P2P control commands for the agent process."""
-    def __init__(self, settings, telemetry, on_sd_message, on_group_event=None):
+    def __init__(self, settings, telemetry, on_sd_message, on_group_event=None,
+                 can_join_go=None):
         self.settings, self.log, self.on_sd_message = settings, telemetry, on_sd_message
         self.on_group_event = on_group_event
+        self.can_join_go = can_join_go
         self.run_id, self.robot_id = settings.run_id, settings.robot_id
         self.cfg = settings.runtime['radio']
         self.command = self.events = self.group_events = None
@@ -207,6 +210,12 @@ class RadioOwner:
         self.cross_run_profile_id = None
         self.initial_profile_id = None
         self.cross_run_invite_attempted = False
+        self.initial_invite_attempts = 0
+        self.range_scan_active = False
+        self.range_excluded_go = None
+        self.range_excluded_until = 0.0
+        self.next_virtual_admission = 0.0
+        self.promoted_go = False
 
     def _saved_persistent_id(self):
         """Find a loaded persistent network without exposing its credentials."""
@@ -349,6 +358,95 @@ class RadioOwner:
         self.log.event('MOVE_DETACH_REQUESTED', old_interface=old_interface,
                        target_go=target_go,
                        transaction_id=guard.transaction_id if guard else None)
+
+    def promote_client(self, old_go):
+        """After an in-group commit, leave the sole Client radio and form a GO."""
+        if (self.role != 'CLIENT' or not self.group_interface or
+                self.initial_go_id != old_go):
+            raise RuntimeError('promotion requires current Client group')
+        old_interface = self.group_interface
+        with self.command_lock:
+            self.initial_role = 'GO'
+            self.promoted_go = True
+            self.initial_go_id = None
+            self.move_target = None
+            self.cross_run_profile_id = None
+            self.initial_join_started = None
+            try:
+                self._p2p_ops().request('P2P_GROUP_REMOVE ' + old_interface)
+            except TimeoutError:
+                self.log.event('WFD_ROLE_REMOVE_REPLY_TIMEOUT', action='PROMOTE')
+            except (OSError, RuntimeError):
+                self.initial_role, self.initial_go_id = 'CLIENT', old_go
+                self.promoted_go = False
+                raise
+        self.log.event('WFD_ROLE_PROMOTE_DETACH', old_go=old_go)
+
+    def demote_empty_go(self, target_go):
+        """An empty GO may become a Client only after target SD admission."""
+        if (self.role != 'GO' or not self.group_interface or
+                self.associated_macs or not target_go or
+                target_go == self.robot_id):
+            raise RuntimeError('demotion requires an empty GO and target')
+        old_interface = self.group_interface
+        with self.command_lock:
+            self.initial_role = 'CLIENT'
+            self.promoted_go = False
+            self.initial_go_id = target_go
+            self.move_target = None
+            self.cross_run_profile_id = None
+            self.initial_join_started = None
+            try:
+                self._p2p_ops().request('P2P_GROUP_REMOVE ' + old_interface)
+            except TimeoutError:
+                self.log.event('WFD_ROLE_REMOVE_REPLY_TIMEOUT', action='MERGE')
+            except (OSError, RuntimeError):
+                self.initial_role, self.initial_go_id = 'GO', None
+                raise
+        self.log.event('WFD_ROLE_MERGE_DETACH', target_go=target_go)
+
+    def recover_role(self, role, go_id=None):
+        """Recover only while disconnected; never create a second WFD group."""
+        if self.role != 'DISCONNECTED' or role not in ('GO', 'CLIENT'):
+            raise RuntimeError('role recovery requires disconnected radio')
+        with self.command_lock:
+            self.initial_role = role
+            self.promoted_go = False
+            self.initial_go_id = go_id if role == 'CLIENT' else None
+            self.move_target = None
+            self.cross_run_profile_id = None
+            self.initial_join_started = None
+            self.bootstrap_initial_group()
+        self.log.event('WFD_ROLE_RECOVERY_STARTED', role=role, go_id=go_id)
+
+    def leave_out_of_range(self, old_go):
+        """Physically remove the Client group, then discover another WFD GO."""
+        if (not self.cfg.get('virtual_coverage') or self.role != 'CLIENT' or
+                not self.group_interface or self.initial_go_id != old_go):
+            raise RuntimeError('range detach requires the current Client group')
+        old_interface = self.group_interface
+        with self.command_lock:
+            self.range_scan_active = True
+            self.range_excluded_go = old_go
+            self.range_excluded_until = time.monotonic() + 30
+            self.initial_go_id = None
+            self.move_target = None
+            self.move_join_blocked = False
+            self.initial_join_started = None
+            self.invitation_wait_until = 0.0
+            self.cross_run_profile_id = None
+            try:
+                self._p2p_ops().request('P2P_GROUP_REMOVE ' + old_interface)
+            except TimeoutError:
+                self.log.event('WFD_RANGE_REMOVE_REPLY_TIMEOUT',
+                               interface=old_interface)
+            except (OSError, RuntimeError):
+                self.initial_go_id = old_go
+                self.range_scan_active = False
+                self.range_excluded_go = None
+                raise
+        self.log.event('WFD_RANGE_REMOVE_REQUESTED', old_go=old_go,
+                       interface=old_interface)
 
     def rejoin_current_go_for_trial(self):
         """Bounded calibration: leave and rejoin the existing persistent GO."""
@@ -598,6 +696,26 @@ class RadioOwner:
             if self.invitation_wait_until and now >= self.invitation_wait_until:
                 self.invitation_wait_until = 0.0
                 if self.role == 'DISCONNECTED' and self.initial_go_id:
+                    if (self.cfg.get('initial_join_invitation_required', False) and
+                            self.initial_invite_attempts < 2):
+                        self.initial_join_started = None
+                        self.cross_run_invite_attempted = False
+                        self.link_retry_after = now + 5
+                        self.log.event('WFD_INITIAL_INVITATION_RETRY',
+                                       target_go=self.initial_go_id)
+                        try:
+                            with self.command_lock:
+                                self._p2p_ops().request('P2P_CANCEL')
+                                self._p2p_ops().request(self._find_command())
+                        except (OSError, RuntimeError, TimeoutError) as exc:
+                            self.log.event('WFD_INITIAL_INVITATION_RETRY_ERROR',
+                                           reason=type(exc).__name__)
+                        continue
+                    if (self.cfg.get('initial_join_invitation_required', False) and
+                            self.initial_invite_attempts >= 2):
+                        self.log.event('WFD_INITIAL_INVITATION_FALLBACK_PBC',
+                                       target_go=self.initial_go_id,
+                                       attempts=self.initial_invite_attempts)
                     if (self.cfg.get('cross_run_no_pbc', False) and
                             self.cross_run_profile_id is not None):
                         self.log.event('WFD_CROSS_RUN_INVITE_EXPIRED',
@@ -657,6 +775,7 @@ class RadioOwner:
                                        reason=type(exc).__name__)
             if (self.cfg.get('auto_form_initial_group', False) and
                     self.initial_role == 'CLIENT' and self.role == 'DISCONNECTED' and
+                    (self.initial_go_id or self.range_scan_active) and
                     now >= next_client_find and
                     (self.initial_join_started is None or
                      now - self.initial_join_started >= 60) and
@@ -670,6 +789,17 @@ class RadioOwner:
                 except (OSError, RuntimeError, TimeoutError) as exc:
                     self.log.event('WFD_INITIAL_FIND_ERROR', reason=type(exc).__name__)
                 next_client_find = now + self.cfg.get('sd_find_period_s', 15)
+            if (self.role == 'GO' and self.group_interface and
+                    self.cfg.get('virtual_coverage') and self.private and
+                    now >= self.next_virtual_admission):
+                self.next_virtual_admission = now + 60
+                try:
+                    with self.command_lock:
+                        self.private.arm_wps(self.group_interface)
+                    self.log.event('WFD_RANGE_ADMISSION_REARMED')
+                except (OSError, RuntimeError, TimeoutError) as exc:
+                    self.log.event('WFD_RANGE_ADMISSION_ERROR',
+                                   reason=type(exc).__name__)
             if (self.role == 'GO' and self.group_interface and
                     self.group_events is None and now >= next_group_monitor):
                 self._open_group_monitor()
@@ -685,7 +815,8 @@ class RadioOwner:
                     (not self.private or
                      (self.group_started_mono is not None and
                       now - self.group_started_mono >=
-                      self.cfg.get('go_sd_holdoff_s', 60)))):
+                      (5 if self.promoted_go else
+                       self.cfg.get('go_sd_holdoff_s', 60))))):
                 try:
                     self.find()
                 except (OSError, RuntimeError) as exc:
@@ -758,6 +889,8 @@ class RadioOwner:
             if self.last_notified_group == (next_role, next_interface):
                 return
             self.role = next_role
+            if next_role == 'CLIENT':
+                self.range_scan_active = False
             self.group_is_persistent = '[PERSISTENT]' in raw
             if next_role == 'CLIENT' and self.move_target:
                 self.log.event('MOVE_LINK_OBSERVED', target_go=self.move_target)
@@ -813,7 +946,25 @@ class RadioOwner:
                 self.group_events.close()
                 self.group_events = None
             self.log.event('WFD_GROUP_REMOVED')
+            if (not self.stop_event.is_set() and self.initial_role == 'GO' and
+                    self.cfg.get('auto_form_initial_group', False)):
+                try:
+                    self.bootstrap_initial_group()
+                except (OSError, RuntimeError, TimeoutError) as exc:
+                    self.log.event('WFD_ROLE_GO_FORM_ERROR',
+                                   reason=type(exc).__name__)
+            if (self.range_scan_active and not self.stop_event.is_set() and
+                    self.cfg.get('auto_form_initial_group', False)):
+                try:
+                    with self.command_lock:
+                        self._p2p_ops().request(self._find_command())
+                    self.log.event('WFD_RANGE_FIND_STARTED',
+                                   excluded_go=self.range_excluded_go)
+                except (OSError, RuntimeError, TimeoutError) as exc:
+                    self.log.event('WFD_RANGE_FIND_ERROR',
+                                   reason=type(exc).__name__)
             if (not self.stop_event.is_set() and
+                    not self.range_scan_active and
                     self.initial_role == 'CLIENT' and self.initial_go_id and
                     not self.move_join_blocked and
                     self.cfg.get('auto_form_initial_group', False)):
@@ -906,17 +1057,37 @@ class RadioOwner:
                         aliases.add(event_mac)
                     self.log.event('GO_DISCOVERED', peer=robot['robot_id'],
                                    p2p_device_mac=mac.group(1).lower())
+                    range_candidate = (
+                        self.range_scan_active and
+                        (robot['robot_id'] != self.range_excluded_go or
+                         time.monotonic() >= self.range_excluded_until or
+                         (self.can_join_go and self.can_join_go(
+                             robot['robot_id'], early_old_go=True))) and
+                        (not self.can_join_go or self.can_join_go(
+                            robot['robot_id'])))
                     if (self.cfg.get('auto_form_initial_group', False) and
                             self.initial_role == 'CLIENT' and
                             self.role == 'DISCONNECTED' and
                             not self.move_join_blocked and
-                            robot['robot_id'] == self.initial_go_id and
+                            (robot['robot_id'] == self.initial_go_id or
+                             range_candidate) and
                             time.monotonic() >= self.link_retry_after and
                             self.initial_join_started is None and
                             not self.invitation_wait_until):
+                        if range_candidate:
+                            self.initial_go_id = robot['robot_id']
+                            self.cross_run_invite_attempted = False
+                            self.log.event('WFD_RANGE_CANDIDATE_SELECTED',
+                                           target_go=self.initial_go_id)
                         if (self.cfg.get('cross_run_no_pbc', False) and
                                 self.cross_run_profile_id is not None and
                                 self.cross_run_invite_attempted):
+                            return
+                        if (self.cfg.get('initial_join_invitation_required', False) and
+                                self.cross_run_profile_id is None):
+                            self.log.event('WFD_INITIAL_INVITATION_PROFILE_MISSING',
+                                           target_go=self.initial_go_id)
+                            self.link_retry_after = time.monotonic() + 15
                             return
                         self.initial_join_started = time.monotonic()
                         self.log.event('WFD_INITIAL_JOIN_REQUESTED',
@@ -928,6 +1099,8 @@ class RadioOwner:
                                 if (self.cross_run_profile_id is not None and
                                         not self.cross_run_invite_attempted):
                                     self.cross_run_invite_attempted = True
+                                    if self.initial_role == 'CLIENT':
+                                        self.initial_invite_attempts += 1
                                     self.invitation_wait_until = time.monotonic() + 25
                                     self.log.event('WFD_CROSS_RUN_INVITE_REQUESTED',
                                                    target_go=self.initial_go_id,
@@ -949,7 +1122,12 @@ class RadioOwner:
                                 self.log.event('WFD_CROSS_RUN_INVITE_REJECTED',
                                                reason=str(exc)[:80])
                                 self.invitation_wait_until = 0.0
-                                if self.cfg.get('cross_run_no_pbc', False):
+                                if (self.cfg.get('cross_run_no_pbc', False) or
+                                        (self.cfg.get('initial_join_invitation_required', False) and
+                                         self.initial_invite_attempts < 2)):
+                                    self.initial_join_started = None
+                                    self.cross_run_invite_attempted = False
+                                    self.link_retry_after = time.monotonic() + 5
                                     return
                                 self._p2p_ops().request(
                                     'P2P_CONNECT ' + mac.group(1).lower() +

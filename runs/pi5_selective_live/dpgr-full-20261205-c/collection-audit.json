@@ -1,0 +1,27 @@
+{
+  "run_id": "dpgr-full-20261205-c",
+  "robots": {
+    "R1": {
+      "verified": true,
+      "restored": true
+    },
+    "R2": {
+      "verified": true,
+      "restored": true
+    },
+    "R3": {
+      "verified": true,
+      "restored": true
+    },
+    "R4": {
+      "verified": true,
+      "restored": true
+    },
+    "R5": {
+      "verified": true,
+      "restored": true
+    }
+  },
+  "complete": true,
+  "pi5_media_log": true
+}

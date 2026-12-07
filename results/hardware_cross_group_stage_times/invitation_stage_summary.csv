@@ -1,0 +1,5 @@
+stage,n,minimum_s,mean_s,maximum_s,population
+GO nhận → đề nghị chuyển,6,0.000,24.817,46.713,direct_intergroup_deliveries
+MOVE_REQUEST → phản hồi SD,16,1.747,19.679,31.608,matched_move_request_sd
+Chấp thuận → bắt đầu tách,6,5.203,7.174,15.394,direct_intergroup_deliveries
+Gia nhập cụm bằng invitation*,13,11.624,13.023,18.686,initial_invitation_joins

@@ -13,6 +13,11 @@ import threading
 import time
 
 
+def experiment_active(agent):
+    event = getattr(agent, 'experiment_started', None)
+    return event is None or event.is_set()
+
+
 class LiveCameraControl:
     def __init__(self, agent, config):
         self.agent = agent
@@ -49,6 +54,8 @@ class LiveCameraControl:
 
     def proxy_command(self, action, body):
         """GO forwards Pi5's selection to a client, avoiding P2P client isolation."""
+        if not experiment_active(self.agent):
+            raise ValueError('initial groups are not ready')
         roster = self.roster()
         rid = body.get('robot_id')
         if not roster or rid == self.agent.settings.robot_id or rid not in roster['members']:
@@ -77,7 +84,9 @@ class LiveCameraControl:
         with self.lock:
             rid, lease = self.proxy_target, self.proxy_lease_until
         roster = self.roster()
+        coverage_ok = getattr(self.agent, '_coverage_data_allowed', lambda peer=None: True)
         if (state.role != 'GO' or not roster or rid is None or
+                not coverage_ok(rid) or
                 time.monotonic() >= lease or roster['members'].get(rid) != peer_ip or
                 headers.get('X-DPGR-Source') != rid or
                 headers.get('X-DPGR-Run-Id') != roster['run_id'] or
@@ -105,8 +114,9 @@ class LiveCameraControl:
         """Forward one verified in-group Client snapshot to Pi5's gallery."""
         roster = self.roster()
         rid = headers.get('X-DPGR-Source')
+        coverage_ok = getattr(self.agent, '_coverage_data_allowed', lambda peer=None: True)
         filename = headers.get('X-DPGR-Filename', '')
-        if (not roster or rid not in roster['members'] or
+        if (not roster or not coverage_ok(rid) or rid not in roster['members'] or
                 rid == self.agent.settings.robot_id or
                 roster['members'][rid] != peer_ip or
                 headers.get('X-DPGR-Run-Id') != roster['run_id'] or
@@ -168,8 +178,11 @@ class LiveCameraControl:
         with self.lock:
             group_id = self.group_id
             lease_until = self.lease_until
-        return (self.server is not None and state.group_id == group_id and
+        coverage_ok = getattr(self.agent, '_coverage_data_allowed', lambda peer=None: True)
+        return (experiment_active(self.agent) and
+                self.server is not None and state.group_id == group_id and
                 state.role in ('GO', 'CLIENT') and
+                coverage_ok() and
                 time.monotonic() < lease_until and
                 self.agent.move_client is None and
                 not self.agent.stop_event.is_set())
@@ -186,8 +199,11 @@ class LiveCameraControl:
                 'selected': (self.proxy_target if self.proxy_lease_until > time.monotonic()
                              else self.agent.settings.robot_id if self.eligible() else None),
                 'members': {rid: ip for rid, ip in state.members.items()
-                            if ip and rid != moving and
-                            rid in {r['robot_id'] for r in self.agent.settings.robots}}}
+                            if experiment_active(self.agent) and
+                            ip and rid != moving and
+                            rid in {r['robot_id'] for r in self.agent.settings.robots} and
+                            getattr(self.agent, '_coverage_data_allowed',
+                                    lambda peer=None: True)(rid)}}
 
     def sync(self, address, group_id):
         if self.server is not None and (self.address, self.group_id) == (address, group_id):
@@ -343,6 +359,9 @@ class LiveCameraControl:
                         owner.via_go = False
                     self.send_json(200, {'active': False})
                     return
+                if not experiment_active(owner.agent):
+                    self.send_json(409, {'error': 'initial_groups_not_ready'})
+                    return
                 if owner.agent.move_client is not None:
                     self.send_json(409, {'error': 'moving'})
                     return
@@ -379,8 +398,13 @@ class LiveCameraControl:
                                    float(self.config.get('photo_max_interval_s', 18)))
             if self.agent.stop_event.wait(interval):
                 break
+            if not experiment_active(self.agent):
+                continue
             state = self.agent.membership.get()
             if state.group_id != group_id or state.role not in ('GO', 'CLIENT'):
+                continue
+            if not getattr(self.agent, '_coverage_data_allowed',
+                           lambda peer=None: True)():
                 continue
             if self.eligible() or self.agent.move_client is not None:
                 continue

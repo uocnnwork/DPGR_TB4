@@ -1,0 +1,17 @@
+ubuntu@10.11.57.173's  
+TF_BEGIN
+{"robot": 3, "map_pose_tf": {"x_m": -4.4884, "y_m": 5.9561, "yaw_rad": 1.9501}, "received_ages_s": {"scan": 0.113, "odom": 0.04, "odom_base": 0.0, "map_odom": 0.05}, "stationary_pose_drift_m": 0.0, "pose_samples": [{"x_m": -4.4884, "y_m": 5.9561, "yaw_rad": 1.9501}, {"x_m": -4.4884, "y_m": 5.9561, "yaw_rad": 1.9501}, {"x_m": -4.4884, "y_m": 5.9561, "yaw_rad": 1.9501}, {"x_m": -4.4884, "y_m": 5.9561, "yaw_rad": 1.9501}], "fresh_tf_pose_for_review": true, "issues": []}
+COV_BEGIN
+{"robot": 3, "service_available": true, "service_accepted": true, "pose_count": 1, "pose": {"x_m": -4.4998628245245404, "y_m": 5.941792734040363, "covariance_xy_m2": 0.3824496443090919, "received_age_s": 4.023832082748413, "frame_id": "map"}, "covariance_finite": true}
+BATTERY_BEGIN
+0.5099999904632568
+---
+CAMERA_BEGIN
+stamp:
+  sec: 1796393780
+  nanosec: 693178019
+frame_id: oakd_rgb_camera_optical_frame
+---
+NAV_BEGIN
+active
+active [3]

@@ -1,0 +1,20 @@
+{
+  "run_id": "dpgr-static15-20261205-a",
+  "main": {
+    "released": 6,
+    "received_at_destination": 1,
+    "unfinished_at_collection": 5,
+    "delivery_delay_s": {
+      "min": 0.587010101,
+      "median": 0.587010101,
+      "max": 0.587010101
+    }
+  },
+  "observer": {
+    "photo_source_deliveries": 2,
+    "photo_pi5_receipts": 2,
+    "video_pi5_frames": 299,
+    "photo_end_to_end_goodput_mbps_median": 1.6211044129856198,
+    "photo_source_hop_goodput_mbps_median": 1.3050977810022082
+  }
+}

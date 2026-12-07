@@ -1,0 +1,107 @@
+{
+  "checked_at_utc": "2026-12-04T12:40:39.003943+00:00",
+  "operator_confirmed_placement_and_estop": true,
+  "map_image_sha256": "6826a0f78a539a3323ad3099d77601efdaff4ba8f09951ef05745ed86250fa8d",
+  "robots": {
+    "R1": {
+      "passed": true,
+      "pose_map": {
+        "x_m": -6.1755,
+        "y_m": 7.0636,
+        "yaw_rad": 1.8584
+      },
+      "initial_offset_m": 0.187,
+      "nav2_unit": "dpgr-short-nav-r1b",
+      "nav2_active_confirmed": true,
+      "nav2_profile_sha256": "5ac13c02fe4f0921ac461a973d00d0f6c4c7f90304d58d0d2ec04f42d983985f",
+      "nav2_speed_mps": 0.05,
+      "localization_active": true,
+      "checks_raw": [
+        "active",
+        "1",
+        "5ac13c02fe4f0921ac461a973d00d0f6c4c7f90304d58d0d2ec04f42d983985f",
+        "active"
+      ]
+    },
+    "R2": {
+      "passed": true,
+      "pose_map": {
+        "x_m": -4.5688,
+        "y_m": 7.9991,
+        "yaw_rad": 2.069
+      },
+      "initial_offset_m": 0.069,
+      "nav2_unit": "dpgr-short-nav-r2",
+      "nav2_active_confirmed": true,
+      "nav2_profile_sha256": "54fe98c647f35d3dc73b144656e9485f4031ecf6629d6b4e0b3e3b711c460e4c",
+      "nav2_speed_mps": 0.05,
+      "localization_active": true,
+      "checks_raw": [
+        "active",
+        "1",
+        "54fe98c647f35d3dc73b144656e9485f4031ecf6629d6b4e0b3e3b711c460e4c",
+        "active"
+      ]
+    },
+    "R3": {
+      "passed": true,
+      "pose_map": {
+        "x_m": -4.4813,
+        "y_m": 6.0742,
+        "yaw_rad": 1.9945
+      },
+      "initial_offset_m": 0.077,
+      "nav2_unit": "dpgr-short-nav-r3b",
+      "nav2_active_confirmed": true,
+      "nav2_profile_sha256": "748613af1246df161a812ee5db7fdc9a3cf35e91c38dba4eaf2b7fed4ba612d4",
+      "nav2_speed_mps": 0.05,
+      "localization_active": true,
+      "checks_raw": [
+        "active",
+        "1",
+        "748613af1246df161a812ee5db7fdc9a3cf35e91c38dba4eaf2b7fed4ba612d4",
+        "active"
+      ]
+    },
+    "R4": {
+      "passed": true,
+      "pose_map": {
+        "x_m": -4.4988,
+        "y_m": 3.0147,
+        "yaw_rad": 1.9589
+      },
+      "initial_offset_m": 0.015,
+      "nav2_unit": "dpgr-short-nav-r4",
+      "nav2_active_confirmed": true,
+      "nav2_profile_sha256": "df1af8a8bad5a15332c8374483925bd904560fbc4a4c7a56b7b316ad259200f5",
+      "nav2_speed_mps": 0.05,
+      "localization_active": true,
+      "checks_raw": [
+        "active",
+        "1",
+        "df1af8a8bad5a15332c8374483925bd904560fbc4a4c7a56b7b316ad259200f5",
+        "active"
+      ]
+    },
+    "R5": {
+      "passed": true,
+      "pose_map": {
+        "x_m": -2.6417,
+        "y_m": 3.9323,
+        "yaw_rad": 2.0982
+      },
+      "initial_offset_m": 0.157,
+      "nav2_unit": "dpgr-short-nav-r5",
+      "nav2_active_confirmed": true,
+      "nav2_profile_sha256": "b4a50162b0762021604029b8019ad320e4a59ce0dfb6a674e26f82d0fdde4830",
+      "nav2_speed_mps": 0.05,
+      "localization_active": true,
+      "checks_raw": [
+        "active",
+        "1",
+        "b4a50162b0762021604029b8019ad320e4a59ce0dfb6a674e26f82d0fdde4830",
+        "active"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+robot,start_utc,end_utc,duration_s,frames_delta,avg_sent_fps,interpretation
+R1,2026-11-30T19:39:02.455863,2026-11-30T19:40:24.010437,81.555,219,2.685,whole-interval average; idle time included
+R1,2026-11-30T19:40:24.010437,2026-11-30T19:41:12.966549,48.956,273,5.576,whole-interval average; idle time included
+R2,2026-11-30T19:39:50.532055,2026-11-30T19:42:37.195186,166.663,575,3.45,whole-interval average; idle time included
+R3,2026-11-30T19:37:33.677689,2026-11-30T19:37:39.825026,6.147,19,3.091,whole-interval average; idle time included
+R3,2026-11-30T19:37:39.825026,2026-11-30T19:39:03.289396,83.464,5,0.06,whole-interval average; idle time included

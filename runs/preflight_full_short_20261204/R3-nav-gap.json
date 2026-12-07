@@ -1,0 +1,42 @@
+{
+  "rc": 0,
+  "data": {
+    "robot": 3,
+    "duration_s": 25.011,
+    "streams": {
+      "scan": {
+        "samples": 48,
+        "first_after_s": 19.004,
+        "last_before_end_s": 0.044,
+        "max_internal_gap_s": 0.147,
+        "gaps_over_1s": 0,
+        "gaps_over_2s": 0
+      },
+      "odom": {
+        "samples": 118,
+        "first_after_s": 19.007,
+        "last_before_end_s": 0.047,
+        "max_internal_gap_s": 0.209,
+        "gaps_over_1s": 0,
+        "gaps_over_2s": 0
+      },
+      "map_odom": {
+        "samples": 73,
+        "first_after_s": 19.069,
+        "last_before_end_s": 0.088,
+        "max_internal_gap_s": 0.207,
+        "gaps_over_1s": 0,
+        "gaps_over_2s": 0
+      },
+      "odom_base": {
+        "samples": 121,
+        "first_after_s": 19.008,
+        "last_before_end_s": 0.0,
+        "max_internal_gap_s": 0.208,
+        "gaps_over_1s": 0,
+        "gaps_over_2s": 0
+      }
+    }
+  },
+  "tail": null
+}

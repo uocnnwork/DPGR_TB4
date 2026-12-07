@@ -1,0 +1,22 @@
+{
+  "run_id": "dpgr-full-20261205-c",
+  "robots": [
+    "R2",
+    "R1",
+    "R5",
+    "R3",
+    "R4"
+  ],
+  "pi5_go": "R2",
+  "duration_s": 300,
+  "token_staged": true,
+  "restore_armed": true,
+  "stationary": false,
+  "pilot": false,
+  "manual_stop": false,
+  "full_experiment": true,
+  "synthetic_pair": false,
+  "tx_power": "radio_default",
+  "lidar_roam": [],
+  "movement_mode": "agent"
+}

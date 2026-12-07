@@ -1,0 +1,100 @@
+{
+  "checked_at_utc": "2026-12-04T18:10:05.732022+00:00",
+  "operator_confirmed_placement_and_estop": true,
+  "map_image_sha256": "6826a0f78a539a3323ad3099d77601efdaff4ba8f09951ef05745ed86250fa8d",
+  "robots": {
+    "R1": {
+      "passed": true,
+      "pose_map": {
+        "x_m": -6.160246435122404,
+        "y_m": 7.044491502787981,
+        "yaw_rad": 1.768
+      },
+      "initial_offset_m": 0.166,
+      "arena_valid": true,
+      "covariance_xy_m2": 0.151,
+      "scan_odom_tf_fresh": true,
+      "camera_frame_observed": false,
+      "nav2_unit": "dpgr-preflight-nav-r1",
+      "nav2_active_confirmed": true,
+      "nav2_profile_sha256": "2bb6528f979671453095d6f655f79a817221a36d99b7fc1d9ea3e42baa636314",
+      "nav2_speed_mps": 0.1,
+      "battery_pct": 33.000001311302185
+    },
+    "R2": {
+      "passed": true,
+      "pose_map": {
+        "x_m": -4.5718,
+        "y_m": 8.0335,
+        "yaw_rad": 2.0631
+      },
+      "initial_offset_m": 0.079,
+      "arena_valid": true,
+      "covariance_xy_m2": 0.124,
+      "scan_odom_tf_fresh": true,
+      "camera_frame_observed": true,
+      "nav2_unit": "dpgr-preflight-nav-r2",
+      "nav2_active_confirmed": true,
+      "nav2_profile_sha256": "2ff9d828f55686570407bea5f49339cbc2fedacb982219ea41a735c953c8aab3",
+      "nav2_speed_mps": 0.1,
+      "battery_pct": 40.00000059604645
+    },
+    "R3": {
+      "passed": true,
+      "pose_map": {
+        "x_m": -4.4658,
+        "y_m": 6.0147,
+        "yaw_rad": 1.9427
+      },
+      "initial_offset_m": 0.037,
+      "arena_valid": true,
+      "covariance_xy_m2": 0.135,
+      "scan_odom_tf_fresh": true,
+      "camera_frame_observed": true,
+      "nav2_unit": "dpgr-preflight-nav-r3",
+      "nav2_active_confirmed": true,
+      "nav2_profile_sha256": "4fa457ebb39ce2016d4fc0f58f3bbf9f6386373b0f8c64738f7b6fa1112dec82",
+      "nav2_speed_mps": 0.1,
+      "battery_pct": 50.999999046325684
+    },
+    "R4": {
+      "passed": true,
+      "pose_map": {
+        "x_m": -4.491,
+        "y_m": 2.9966,
+        "yaw_rad": 1.8978
+      },
+      "initial_offset_m": 0.01,
+      "arena_valid": true,
+      "covariance_xy_m2": 0.137,
+      "scan_odom_tf_fresh": true,
+      "camera_frame_observed": true,
+      "nav2_unit": "dpgr-preflight-nav-r4",
+      "nav2_active_confirmed": true,
+      "nav2_profile_sha256": "376c2794670e2713d878a8e63782182a2521c67d876b67ea715836ad2d60b174",
+      "nav2_speed_mps": 0.1,
+      "battery_pct": 93.00000071525574
+    },
+    "R5": {
+      "passed": true,
+      "pose_map": {
+        "x_m": -2.5694,
+        "y_m": 3.9433,
+        "yaw_rad": 2.0554
+      },
+      "initial_offset_m": 0.09,
+      "arena_valid": true,
+      "covariance_xy_m2": 0.138,
+      "scan_odom_tf_fresh": true,
+      "camera_frame_observed": true,
+      "nav2_unit": "dpgr-preflight-nav-r5",
+      "nav2_active_confirmed": true,
+      "nav2_profile_sha256": "e3443ac7b95f7bf1edc7a9c5b6c299a2a495ae2283b000825c24a3ffc1665259",
+      "nav2_speed_mps": 0.1,
+      "battery_pct": 57.999998331069946
+    }
+  },
+  "notes": {
+    "R1": "AMCL pose and separate fresh scan/odom observed; concurrent TF audit subscriber missed raw sensor samples under FastDDS load. Camera probe had no frames, so R1 camera demands may fail. This audit passes motion only, not complete camera readiness."
+  }
+}

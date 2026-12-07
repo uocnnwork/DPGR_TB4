@@ -1,0 +1,28 @@
+{
+  "rc": 124,
+  "data": {
+    "robot": 3,
+    "map_pose_tf": {
+      "x_m": -4.4813,
+      "y_m": 6.0742,
+      "yaw_rad": 1.9945
+    },
+    "received_ages_s": {
+      "scan": 0.023,
+      "odom": 0.0,
+      "odom_base": 0.044,
+      "map_odom": 0.079
+    },
+    "stationary_pose_drift_m": 0.0,
+    "pose_samples": [
+      {
+        "x_m": -4.4813,
+        "y_m": 6.0742,
+        "yaw_rad": 1.9945
+      }
+    ],
+    "fresh_tf_pose_for_review": true,
+    "issues": []
+  },
+  "raw": "\rubuntu@10.11.57.173's  \r\n{\"robot\": 3, \"map_pose_tf\": {\"x_m\": -4.4813, \"y_m\": 6.0742, \"yaw_rad\": 1.9945}, \"received_ages_s\": {\"scan\": 0.023, \"odom\": 0.0, \"odom_base\": 0.044, \"map_odom\": 0.079}, \"stationary_pose_drift_m\": 0.0, \"pose_samples\": [{\"x_m\": -4.4813, \"y_m\": 6.0742, \"yaw_rad\": 1.9945}], \"fresh_tf_pose_for_review\": true, \"issues\": []}\r\nfailed to check service availability: rcl node's context is invalid, at ./src/rcl/node.c:404\r\nfailed to check service availability: rcl node's context is invalid, at ./src/rcl/node.c:404\r\n"
+}

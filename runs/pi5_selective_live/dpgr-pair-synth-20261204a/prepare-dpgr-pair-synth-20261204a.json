@@ -1,0 +1,19 @@
+{
+  "run_id": "dpgr-pair-synth-20261204a",
+  "mode": "pi5_selective_live",
+  "code_sha256": "9ea50e8f003c22480d4eba8a3528b3d4b7f8d0a1f202fb35310e8af3cedba8ae",
+  "runtime_sha256": {
+    "R1": "ec9f40f2041d65e42bc3496113b29a0706a448c22da4bf09bd1b9505b5cea302",
+    "R2": "23335e0c29744bbaba8871bd0b58d7b70c5d954a1c873d6c32a896d00ddff588"
+  },
+  "robots": {
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"code_sha256\": \"9ea50e8f003c22480d4eba8a3528b3d4b7f8d0a1f202fb35310e8af3cedba8ae\", \"runtime_sha256\": \"ec9f40f2041d65e42bc3496113b29a0706a448c22da4bf09bd1b9505b5cea302\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/dpgr-pair-synth-20261204a-R1.json\"}\r\n"
+    },
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"code_sha256\": \"9ea50e8f003c22480d4eba8a3528b3d4b7f8d0a1f202fb35310e8af3cedba8ae\", \"runtime_sha256\": \"23335e0c29744bbaba8871bd0b58d7b70c5d954a1c873d6c32a896d00ddff588\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/dpgr-pair-synth-20261204a-R2.json\"}\r\n"
+    }
+  }
+}

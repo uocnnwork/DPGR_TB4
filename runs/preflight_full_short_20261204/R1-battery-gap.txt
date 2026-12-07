@@ -1,0 +1,4 @@
+ubuntu@10.11.57.171's  
+0.7300000190734863
+---
+{"robot": 1, "duration_s": 15.003, "streams": {"scan": {"samples": 63, "first_after_s": 6.225, "last_before_end_s": 0.122, "max_internal_gap_s": 0.159, "gaps_over_1s": 0, "gaps_over_2s": 0}, "odom": {"samples": 176, "first_after_s": 6.138, "last_before_end_s": 0.045, "max_internal_gap_s": 0.092, "gaps_over_1s": 0, "gaps_over_2s": 0}, "map_odom": {"samples": 64, "first_after_s": 6.205, "last_before_end_s": 0.043, "max_internal_gap_s": 0.194, "gaps_over_1s": 0, "gaps_over_2s": 0}, "odom_base": {"samples": 178, "first_after_s": 6.177, "last_before_end_s": 0.0, "max_internal_gap_s": 0.068, "gaps_over_1s": 0, "gaps_over_2s": 0}}}

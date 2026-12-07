@@ -2,6 +2,8 @@
 
 Lượt thực nghiệm năm robot di chuyển với hai cụm và Pi5 quan sát có mã nguồn/hướng dẫn riêng tại [06_full_dpgr.md](06_full_dpgr.md). Cấu hình đó hiện mới được kiểm thử tĩnh, chưa chạy trên phần cứng.
 
+Lượt kiểm tra ngắn cùng cấu hình, chờ các cụm đầy đủ rồi mới di chuyển và sinh nhu cầu: [07_full_short.md](07_full_short.md).
+
 Kịch bản xem live camera qua laptop tạm dừng. Ba kịch bản dưới đây vẫn tự khôi phục mạng quản trị.
 
 Chạy trên **máy chủ** trong `/home/nguyenngocuoc/turtlebot4_ws/src/DPGR_TB4`. Các robot ở gần nhau, cùng phòng, có nguồn ổn định; không cần map hoặc Nav2. Mặc định R3 là Client nguồn; có thể thêm `--source R5` để dùng R5 thay R3. Chỉ kịch bản 1 xoay Client nguồn tại chỗ. Robot nguồn phải có camera gắn và topic ảnh hoạt động. Mỗi lệnh hỏi một lần mật khẩu SSH/sudo của robot. Bộ chạy tự bật và kiểm frame camera của nguồn, triển khai/build bản mã trong `~/DPGR_TB4` của các robot tham gia, kiểm serial/IP/hash, tạo cấu hình riêng, hẹn watchdog khôi phục, chạy WFD, thu log và **chép mọi JPEG nguồn, JPEG nhận cùng ảnh custody của relay** về máy chủ. Không xóa ảnh trên robot. Nếu một cổng chuẩn bị thất bại, WFD không được khởi chạy.

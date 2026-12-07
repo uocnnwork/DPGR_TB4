@@ -37,9 +37,26 @@ class Settings:
         robots, rh = load_yaml(robots_path)
         arena, ah = load_yaml(arena_path)
         runtime, th = load_yaml(runtime_path)
+        gate = runtime.get('startup_gate', {})
+        if gate.get('enabled'):
+            if gate.get('mode', 'full_network') not in ('full_network', 'local_wfd', 'local_initial_group'):
+                raise ValueError('startup_gate.mode must be full_network, local_wfd or local_initial_group')
+            if (not runtime.get('radio', {}).get('auto_form_initial_group') or
+                    not runtime.get('transport', {}).get('enabled') or
+                    any(type(gate.get(key)) not in (int, float) or gate[key] <= 0
+                        for key in ('stable_s', 'max_wait_s')) or
+                    gate['max_wait_s'] <= gate['stable_s']):
+                raise ValueError('startup_gate requires WFD, transport and valid wait limits')
         entries = robots.get('robots') or []
-        if len(entries) != 5 or len({r.get('robot_id') for r in entries}) != 5:
-            raise ValueError('five unique robots required')
+        if gate.get('enabled') and gate.get('observer_go_id') and not any(
+                row.get('robot_id') == gate['observer_go_id'] and
+                row.get('initial_role') == 'GO' for row in entries):
+            raise ValueError('startup_gate.observer_go_id must be an initial GO')
+        unique_ids = {r.get('robot_id') for r in entries}
+        pair_smoke = (runtime.get('pair_smoke') is True and
+                      unique_ids == {'R1', 'R2'} and len(entries) == 2)
+        if not pair_smoke and (len(entries) != 5 or len(unique_ids) != 5):
+            raise ValueError('five unique robots required outside R1-R2 pair smoke')
         robot = next((r for r in entries if r.get('robot_id') == robot_id), None)
         if robot is None:
             raise ValueError('robot_id absent from manifest')
@@ -60,6 +77,22 @@ class Settings:
         if tx_power_dbm is not None and runtime.get('radio', {}).get('mode') != 'private':
             raise ValueError('radio.tx_power_dbm requires exclusive private radio mode')
         radio = runtime.get('radio', {})
+        coverage = radio.get('virtual_coverage')
+        if coverage is not None:
+            if (not isinstance(coverage, dict) or
+                    any(type(coverage.get(key)) not in (int, float)
+                        for key in ('range_m', 'rejoin_m',
+                                    'position_max_age_s')) or
+                    not 0 < coverage['rejoin_m'] < coverage['range_m'] or
+                    coverage['position_max_age_s'] <= 0 or
+                    type(coverage.get('exit_samples')) is not int or
+                    not 1 <= coverage['exit_samples'] <= 5 or
+                    not robot.get('pose_topic') or
+                    not arena.get('frame_id') or
+                    not runtime.get('transport', {}).get('enabled') or
+                    not radio.get('auto_form_initial_group') or
+                    radio.get('mode') != 'private'):
+                raise ValueError('virtual coverage needs valid geometry, pose and private WFD')
         if type(radio.get('invitation_rejoin_enabled', False)) is not bool:
             raise ValueError('radio.invitation_rejoin_enabled must be boolean')
         if (radio.get('invitation_rejoin_enabled') and
@@ -107,6 +140,21 @@ class Settings:
             raise ValueError('image jobs require a measured camera topic/type')
         if runtime.get('features', {}).get('move') and not runtime['radio'].get('enabled'):
             raise ValueError('MOVE requires WFD control')
+        if runtime.get('features', {}).get('role_change'):
+            if not (runtime['features'].get('move') and
+                    robot.get('pose_topic') and arena.get('frame_id') and
+                    runtime['features'].get('relay') and coverage and
+                    radio.get('mode') == 'private'):
+                raise ValueError('coverage role changes require MOVE, pose, SD positions and private WFD')
+            cp = runtime.get('coverage_policy')
+            if (not isinstance(cp, dict) or
+                    any(type(cp.get(key)) not in (int, float) or cp[key] <= 0
+                        for key in ('margin_m', 'max_age_s', 'horizon_s',
+                                    'minimum_gain_m', 'stable_s', 'dwell_s')) or
+                    type(cp.get('max_group_robots')) is not int or
+                    not 2 <= cp['max_group_robots'] <= len(entries) or
+                    cp['margin_m'] >= coverage['range_m']):
+                raise ValueError('coverage policy bounds invalid')
         live = runtime.get('live', {})
         if live.get('enabled'):
             if not (runtime.get('transport', {}).get('enabled') and

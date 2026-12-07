@@ -1,0 +1,92 @@
+{
+  "1": [
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot\": 1, \"map_pose_tf\": null, \"received_ages_s\": {\"odom_base\": 0.0, \"scan\": 0.042, \"odom\": 0.037}, \"stationary_pose_drift_m\": null, \"pose_samples\": [], \"fresh_tf_pose_for_review\": false, \"issues\": [\"map_odom_missing_or_stale\"]}\r\n"
+    },
+    {
+      "rc": 1,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot\": 1, \"service_available\": true, \"service_accepted\": true, \"pose_count\": 0}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\nactive\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n"
+    }
+  ],
+  "2": [
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot\": 2, \"map_pose_tf\": {\"x_m\": -4.5359, \"y_m\": 8.0342, \"yaw_rad\": 2.0503}, \"received_ages_s\": {\"odom\": 0.044, \"scan\": 0.136, \"odom_base\": 0.047, \"map_odom\": 0.042}, \"stationary_pose_drift_m\": 0.0, \"pose_samples\": [{\"x_m\": -4.5359, \"y_m\": 8.0342, \"yaw_rad\": 2.0503}, {\"x_m\": -4.5359, \"y_m\": 8.0342, \"yaw_rad\": 2.0503}, {\"x_m\": -4.5359, \"y_m\": 8.0342, \"yaw_rad\": 2.0503}], \"fresh_tf_pose_for_review\": true, \"issues\": []}\r\n"
+    },
+    {
+      "rc": 1,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot\": 2, \"service_available\": true, \"service_accepted\": false, \"pose_count\": 0}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\nactive\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\nDec 05 02:59:18 [REDACTED] bash[13782]: [behavior_server-4] [INFO] [1796414358.861536907] [robot2.behavior_server]: Activating wait\r\nDec 05 02:59:19 [REDACTED] bash[13782]: [lifecycle_manager-10] [INFO] [1796414359.007405573] [robot2.lifecycle_manager_navigation]: Activating velocity_smoother\r\nDec 05 02:59:19 [REDACTED] bash[13782]: [velocity_smoother-7] [INFO] [1796414359.008803887] [robot2.velocity_smoother]: Activating\r\nDec 05 02:59:19 [REDACTED] bash[13782]: [lifecycle_manager-10] [INFO] [1796414359.144305397] [robot2.lifecycle_manager_navigation]: Activating collision_monitor\r\nDec 05 02:59:19 [REDACTED] bash[13782]: [collision_monitor-8] [INFO] [1796414359.145496011] [robot2.collision_monitor]: Activating\r\nDec 05 02:59:19 [REDACTED] bash[13782]: [lifecycle_manager-10] [INFO] [1796414359.331416003] [robot2.lifecycle_manager_navigation]: Activating bt_navigator\r\nDec 05 02:59:19 [REDACTED] bash[13782]: [bt_navigator-5] [INFO] [1796414359.332869501] [robot2.bt_navigator]: Activating\r\nDec 05 02:59:21 [REDACTED] bash[13782]: [lifecycle_manager-10] [INFO] [1796414361.187360444] [robot2.lifecycle_manager_navigation]: Activating waypoint_follower\r\nDec 05 02:59:21 [REDACTED] bash[13782]: [waypoint_follower-6] [INFO] [1796414361.199285005] [robot2.waypoint_follower]: Activating\r\nDec 05 02:59:21 [REDACTED] bash[13782]: [lifecycle_manager-10] [INFO] [1796414361.681308027] [robot2.lifecycle_manager_navigation]: Activating docking_server\r\nDec 05 02:59:21 [REDACTED] bash[13782]: [opennav_docking-9] [INFO] [1796414361.682443975] [robot2.docking_server]: Activating docking_server\r\nDec 05 02:59:22 [REDACTED] bash[13782]: [lifecycle_manager-10] [INFO] [1796414362.117068327] [robot2.lifecycle_manager_navigation]: Managed nodes are active\r\n"
+    }
+  ],
+  "3": [
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.173's  \r\n{\"robot\": 3, \"map_pose_tf\": {\"x_m\": -4.4577, \"y_m\": 6.0062, \"yaw_rad\": 1.9732}, \"received_ages_s\": {\"odom_base\": 0.036, \"odom\": 0.033, \"map_odom\": 0.031, \"scan\": 0.0}, \"stationary_pose_drift_m\": 0.0, \"pose_samples\": [{\"x_m\": -4.4577, \"y_m\": 6.0062, \"yaw_rad\": 1.9732}, {\"x_m\": -4.4577, \"y_m\": 6.0062, \"yaw_rad\": 1.9732}, {\"x_m\": -4.4577, \"y_m\": 6.0062, \"yaw_rad\": 1.9732}, {\"x_m\": -4.4577, \"y_m\": 6.0062, \"yaw_rad\": 1.9732}, {\"x_m\": -4.4577, \"y_m\": 6.0062, \"yaw_rad\": 1.9732}], \"fresh_tf_pose_for_review\": true, \"issues\": []}\r\n"
+    },
+    {
+      "rc": 1,
+      "out": "\rubuntu@10.11.57.173's  \r\n{\"robot\": 3, \"service_available\": true, \"service_accepted\": false, \"pose_count\": 0}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.173's  \r\nactive\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.173's  \r\n"
+    }
+  ],
+  "4": [
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.174's  \r\n{\"robot\": 4, \"map_pose_tf\": {\"x_m\": -4.5158, \"y_m\": 3.0258, \"yaw_rad\": 1.9802}, \"received_ages_s\": {\"odom\": 0.031, \"odom_base\": 0.036, \"scan\": 0.0, \"map_odom\": 0.033}, \"stationary_pose_drift_m\": 0.0, \"pose_samples\": [{\"x_m\": -4.5158, \"y_m\": 3.0258, \"yaw_rad\": 1.9802}, {\"x_m\": -4.5158, \"y_m\": 3.0258, \"yaw_rad\": 1.9802}, {\"x_m\": -4.5158, \"y_m\": 3.0258, \"yaw_rad\": 1.9802}, {\"x_m\": -4.5158, \"y_m\": 3.0258, \"yaw_rad\": 1.9802}, {\"x_m\": -4.5158, \"y_m\": 3.0258, \"yaw_rad\": 1.9802}, {\"x_m\": -4.5158, \"y_m\": 3.0258, \"yaw_rad\": 1.9802}], \"fresh_tf_pose_for_review\": true, \"issues\": []}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.174's  \r\n{\"robot\": 4, \"service_available\": true, \"service_accepted\": true, \"pose_count\": 1, \"pose\": {\"x_m\": -4.52803693131353, \"y_m\": 3.034888354200804, \"covariance_xy_m2\": 0.12904751334171308, \"received_age_s\": 5.018091201782227, \"frame_id\": \"map\"}, \"covariance_finite\": true}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.174's  \r\nactive\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.174's  \r\nDec 05 02:50:29 [REDACTED] bash[5312]: [lifecycle_manager-8] [INFO] [1796413829.739268000] [robot4.lifecycle_manager_navigation]: Activating controller_server\r\nDec 05 02:50:29 [REDACTED] bash[5312]: [controller_server-1] [INFO] [1796413829.741329812] [robot4.controller_server]: Activating\r\nDec 05 02:50:29 [REDACTED] bash[5312]: [controller_server-1] [INFO] [1796413829.741476273] [robot4.local_costmap.local_costmap]: Activating\r\nDec 05 02:50:31 [REDACTED] bash[5312]: [lifecycle_manager-8] [INFO] [1796413831.296536799] [robot4.lifecycle_manager_navigation]: Activating smoother_server\r\nDec 05 02:50:31 [REDACTED] bash[5312]: [smoother_server-2] [INFO] [1796413831.297536807] [robot4.smoother_server]: Activating\r\nDec 05 02:50:31 [REDACTED] bash[5312]: [lifecycle_manager-8] [INFO] [1796413831.440934554] [robot4.lifecycle_manager_navigation]: Activating planner_server\r\nDec 05 02:50:31 [REDACTED] bash[5312]: [planner_server-3] [INFO] [1796413831.442389983] [robot4.planner_server]: Activating\r\nDec 05 02:50:31 [REDACTED] bash[5312]: [planner_server-3] [INFO] [1796413831.442530944] [robot4.global_costmap.global_costmap]: Activating\r\n"
+    }
+  ],
+  "5": [
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot\": 5, \"map_pose_tf\": {\"x_m\": -2.6413, \"y_m\": 3.9651, \"yaw_rad\": 2.0708}, \"received_ages_s\": {\"scan\": 0.006, \"odom\": 0.051, \"odom_base\": 0.0, \"map_odom\": 0.102}, \"stationary_pose_drift_m\": 0.0, \"pose_samples\": [{\"x_m\": -2.6413, \"y_m\": 3.9651, \"yaw_rad\": 2.0708}, {\"x_m\": -2.6413, \"y_m\": 3.9651, \"yaw_rad\": 2.0708}, {\"x_m\": -2.6413, \"y_m\": 3.9651, \"yaw_rad\": 2.0708}, {\"x_m\": -2.6413, \"y_m\": 3.9651, \"yaw_rad\": 2.0708}, {\"x_m\": -2.6413, \"y_m\": 3.9651, \"yaw_rad\": 2.0708}, {\"x_m\": -2.6413, \"y_m\": 3.9651, \"yaw_rad\": 2.0708}], \"fresh_tf_pose_for_review\": true, \"issues\": []}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot\": 5, \"service_available\": true, \"service_accepted\": true, \"pose_count\": 1, \"pose\": {\"x_m\": -2.664355371458508, \"y_m\": 3.972643028989961, \"covariance_xy_m2\": 0.09606880218052058, \"received_age_s\": 5.019132614135742, \"frame_id\": \"map\"}, \"covariance_finite\": true}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\nactive\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n"
+    }
+  ]
+}

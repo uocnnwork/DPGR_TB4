@@ -1,0 +1,92 @@
+{
+  "1": [
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot\": 1, \"map_pose_tf\": null, \"received_ages_s\": {}, \"stationary_pose_drift_m\": null, \"pose_samples\": [], \"fresh_tf_pose_for_review\": false, \"issues\": [\"scan_missing_or_stale\", \"odom_missing_or_stale\", \"map_odom_missing_or_stale\", \"odom_base_missing_or_stale\"]}\r\n"
+    },
+    {
+      "rc": 1,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot\": 1, \"service_available\": false, \"service_accepted\": false, \"pose_count\": 0}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\nactive\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\nDec 05 00:36:36 [REDACTED] bash[8365]: [behavior_server-4] [INFO] [1796405796.027276148] [robot1.behavior_server]: Activating wait\r\nDec 05 00:36:36 [REDACTED] bash[8365]: [lifecycle_manager-10] [INFO] [1796405796.185387163] [robot1.lifecycle_manager_navigation]: Activating velocity_smoother\r\nDec 05 00:36:36 [REDACTED] bash[8365]: [velocity_smoother-7] [INFO] [1796405796.189757836] [robot1.velocity_smoother]: Activating\r\nDec 05 00:36:36 [REDACTED] bash[8365]: [lifecycle_manager-10] [INFO] [1796405796.356603735] [robot1.lifecycle_manager_navigation]: Activating collision_monitor\r\nDec 05 00:36:36 [REDACTED] bash[8365]: [collision_monitor-8] [INFO] [1796405796.359356352] [robot1.collision_monitor]: Activating\r\nDec 05 00:36:36 [REDACTED] bash[8365]: [lifecycle_manager-10] [INFO] [1796405796.554124103] [robot1.lifecycle_manager_navigation]: Activating bt_navigator\r\nDec 05 00:36:36 [REDACTED] bash[8365]: [bt_navigator-5] [INFO] [1796405796.560561827] [robot1.bt_navigator]: Activating\r\nDec 05 00:36:38 [REDACTED] bash[8365]: [lifecycle_manager-10] [INFO] [1796405798.669421908] [robot1.lifecycle_manager_navigation]: Activating waypoint_follower\r\nDec 05 00:36:38 [REDACTED] bash[8365]: [waypoint_follower-6] [INFO] [1796405798.683793098] [robot1.waypoint_follower]: Activating\r\nDec 05 00:36:38 [REDACTED] bash[8365]: [lifecycle_manager-10] [INFO] [1796405798.914980495] [robot1.lifecycle_manager_navigation]: Activating docking_server\r\nDec 05 00:36:38 [REDACTED] bash[8365]: [opennav_docking-9] [INFO] [1796405798.918867747] [robot1.docking_server]: Activating docking_server\r\nDec 05 00:36:39 [REDACTED] bash[8365]: [lifecycle_manager-10] [INFO] [1796405799.599832078] [robot1.lifecycle_manager_navigation]: Managed nodes are active\r\n"
+    }
+  ],
+  "2": [
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot\": 2, \"map_pose_tf\": null, \"received_ages_s\": {}, \"stationary_pose_drift_m\": null, \"pose_samples\": [], \"fresh_tf_pose_for_review\": false, \"issues\": [\"scan_missing_or_stale\", \"odom_missing_or_stale\", \"map_odom_missing_or_stale\", \"odom_base_missing_or_stale\"]}\r\n"
+    },
+    {
+      "rc": 1,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot\": 2, \"service_available\": false, \"service_accepted\": false, \"pose_count\": 0}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\nactive\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\nDec 05 00:19:29 [REDACTED] bash[2816]: [behavior_server-4] [INFO] [1796404769.431019368] [robot2.behavior_server]: Activating wait\r\nDec 05 00:19:29 [REDACTED] bash[2816]: [lifecycle_manager-10] [INFO] [1796404769.567219003] [robot2.lifecycle_manager_navigation]: Activating velocity_smoother\r\nDec 05 00:19:29 [REDACTED] bash[2816]: [velocity_smoother-7] [INFO] [1796404769.568613398] [robot2.velocity_smoother]: Activating\r\nDec 05 00:19:29 [REDACTED] bash[2816]: [lifecycle_manager-10] [INFO] [1796404769.719773336] [robot2.lifecycle_manager_navigation]: Activating collision_monitor\r\nDec 05 00:19:29 [REDACTED] bash[2816]: [collision_monitor-8] [INFO] [1796404769.720733420] [robot2.collision_monitor]: Activating\r\nDec 05 00:19:29 [REDACTED] bash[2816]: [lifecycle_manager-10] [INFO] [1796404769.860639580] [robot2.lifecycle_manager_navigation]: Activating bt_navigator\r\nDec 05 00:19:29 [REDACTED] bash[2816]: [bt_navigator-5] [INFO] [1796404769.870604424] [robot2.bt_navigator]: Activating\r\nDec 05 00:19:31 [REDACTED] bash[2816]: [lifecycle_manager-10] [INFO] [1796404771.893002892] [robot2.lifecycle_manager_navigation]: Activating waypoint_follower\r\nDec 05 00:19:31 [REDACTED] bash[2816]: [waypoint_follower-6] [INFO] [1796404771.894617305] [robot2.waypoint_follower]: Activating\r\nDec 05 00:19:32 [REDACTED] bash[2816]: [lifecycle_manager-10] [INFO] [1796404772.099328930] [robot2.lifecycle_manager_navigation]: Activating docking_server\r\nDec 05 00:19:32 [REDACTED] bash[2816]: [opennav_docking-9] [INFO] [1796404772.102640921] [robot2.docking_server]: Activating docking_server\r\nDec 05 00:19:33 [REDACTED] bash[2816]: [lifecycle_manager-10] [INFO] [1796404773.324905570] [robot2.lifecycle_manager_navigation]: Managed nodes are active\r\n"
+    }
+  ],
+  "3": [
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.173's  \r\n{\"robot\": 3, \"map_pose_tf\": null, \"received_ages_s\": {}, \"stationary_pose_drift_m\": null, \"pose_samples\": [], \"fresh_tf_pose_for_review\": false, \"issues\": [\"scan_missing_or_stale\", \"odom_missing_or_stale\", \"map_odom_missing_or_stale\", \"odom_base_missing_or_stale\"]}\r\n"
+    },
+    {
+      "rc": 1,
+      "out": "\rubuntu@10.11.57.173's  \r\n{\"robot\": 3, \"service_available\": false, \"service_accepted\": false, \"pose_count\": 0}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.173's  \r\nactive\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.173's  \r\nDec 05 00:19:28 [REDACTED] bash[2800]: [behavior_server-4] [INFO] [1796404768.450143409] [robot3.behavior_server]: Activating wait\r\nDec 05 00:19:28 [REDACTED] bash[2800]: [lifecycle_manager-10] [INFO] [1796404768.592496644] [robot3.lifecycle_manager_navigation]: Activating velocity_smoother\r\nDec 05 00:19:28 [REDACTED] bash[2800]: [velocity_smoother-7] [INFO] [1796404768.595601493] [robot3.velocity_smoother]: Activating\r\nDec 05 00:19:28 [REDACTED] bash[2800]: [lifecycle_manager-10] [INFO] [1796404768.730814210] [robot3.lifecycle_manager_navigation]: Activating collision_monitor\r\nDec 05 00:19:28 [REDACTED] bash[2800]: [collision_monitor-8] [INFO] [1796404768.736043272] [robot3.collision_monitor]: Activating\r\nDec 05 00:19:28 [REDACTED] bash[2800]: [lifecycle_manager-10] [INFO] [1796404768.867816736] [robot3.lifecycle_manager_navigation]: Activating bt_navigator\r\nDec 05 00:19:28 [REDACTED] bash[2800]: [bt_navigator-5] [INFO] [1796404768.871062583] [robot3.bt_navigator]: Activating\r\nDec 05 00:19:31 [REDACTED] bash[2800]: [lifecycle_manager-10] [INFO] [1796404771.027088789] [robot3.lifecycle_manager_navigation]: Activating waypoint_follower\r\nDec 05 00:19:31 [REDACTED] bash[2800]: [waypoint_follower-6] [INFO] [1796404771.028497697] [robot3.waypoint_follower]: Activating\r\nDec 05 00:19:31 [REDACTED] bash[2800]: [lifecycle_manager-10] [INFO] [1796404771.417602708] [robot3.lifecycle_manager_navigation]: Activating docking_server\r\nDec 05 00:19:31 [REDACTED] bash[2800]: [opennav_docking-9] [INFO] [1796404771.420408931] [robot3.docking_server]: Activating docking_server\r\nDec 05 00:19:32 [REDACTED] bash[2800]: [lifecycle_manager-10] [INFO] [1796404772.130651497] [robot3.lifecycle_manager_navigation]: Managed nodes are active\r\n"
+    }
+  ],
+  "4": [
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.174's  \r\n{\"robot\": 4, \"map_pose_tf\": {\"x_m\": -4.5027, \"y_m\": 3.0205, \"yaw_rad\": 1.891}, \"received_ages_s\": {\"scan\": 0.126, \"odom\": 0.047, \"odom_base\": 0.0, \"map_odom\": 0.046}, \"stationary_pose_drift_m\": 0.0, \"pose_samples\": [{\"x_m\": -4.5027, \"y_m\": 3.0205, \"yaw_rad\": 1.891}, {\"x_m\": -4.5027, \"y_m\": 3.0205, \"yaw_rad\": 1.891}, {\"x_m\": -4.5027, \"y_m\": 3.0205, \"yaw_rad\": 1.891}, {\"x_m\": -4.5027, \"y_m\": 3.0205, \"yaw_rad\": 1.891}], \"fresh_tf_pose_for_review\": true, \"issues\": []}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.174's  \r\n{\"robot\": 4, \"service_available\": true, \"service_accepted\": true, \"pose_count\": 1, \"pose\": {\"x_m\": -4.517695736828829, \"y_m\": 3.013525224780188, \"covariance_xy_m2\": 0.15604906955349096, \"received_age_s\": 4.0193774700164795, \"frame_id\": \"map\"}, \"covariance_finite\": true}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.174's  \r\nactive\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.174's  \r\nDec 05 00:19:26 [REDACTED] bash[2141]: [behavior_server-4] [INFO] [1796404766.346236159] [robot4.behavior_server]: Activating spin\r\nDec 05 00:19:26 [REDACTED] bash[2141]: [behavior_server-4] [INFO] [1796404766.346292454] [robot4.behavior_server]: Activating backup\r\nDec 05 00:19:26 [REDACTED] bash[2141]: [behavior_server-4] [INFO] [1796404766.346330602] [robot4.behavior_server]: Activating drive_on_heading\r\nDec 05 00:19:26 [REDACTED] bash[2141]: [behavior_server-4] [INFO] [1796404766.346367009] [robot4.behavior_server]: Activating assisted_teleop\r\nDec 05 00:19:26 [REDACTED] bash[2141]: [behavior_server-4] [INFO] [1796404766.346407601] [robot4.behavior_server]: Activating wait\r\nDec 05 00:19:26 [REDACTED] bash[2141]: [lifecycle_manager-8] [INFO] [1796404766.482110114] [robot4.lifecycle_manager_navigation]: Activating velocity_smoother\r\nDec 05 00:19:26 [REDACTED] bash[2141]: [velocity_smoother-6] [INFO] [1796404766.483382470] [robot4.velocity_smoother]: Activating\r\nDec 05 00:19:26 [REDACTED] bash[2141]: [lifecycle_manager-8] [INFO] [1796404766.610890004] [robot4.lifecycle_manager_navigation]: Activating collision_monitor\r\nDec 05 00:19:26 [REDACTED] bash[2141]: [collision_monitor-7] [INFO] [1796404766.611997806] [robot4.collision_monitor]: Activating\r\nDec 05 00:19:26 [REDACTED] bash[2141]: [lifecycle_manager-8] [INFO] [1796404766.748186777] [robot4.lifecycle_manager_navigation]: Activating bt_navigator\r\nDec 05 00:19:26 [REDACTED] bash[2141]: [bt_navigator-5] [INFO] [1796404766.750826839] [robot4.bt_navigator]: Activating\r\nDec 05 00:19:27 [REDACTED] bash[2141]: [lifecycle_manager-8] [INFO] [1796404767.746043467] [robot4.lifecycle_manager_navigation]: Managed nodes are active\r\n"
+    }
+  ],
+  "5": [
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot\": 5, \"map_pose_tf\": {\"x_m\": -2.5996, \"y_m\": 3.9689, \"yaw_rad\": 2.044}, \"received_ages_s\": {\"scan\": 0.025, \"odom_base\": 0.0, \"map_odom\": 0.11, \"odom\": 0.055}, \"stationary_pose_drift_m\": 0.0, \"pose_samples\": [{\"x_m\": -2.5996, \"y_m\": 3.9689, \"yaw_rad\": 2.044}, {\"x_m\": -2.5996, \"y_m\": 3.9689, \"yaw_rad\": 2.044}, {\"x_m\": -2.5996, \"y_m\": 3.9689, \"yaw_rad\": 2.044}, {\"x_m\": -2.5996, \"y_m\": 3.9689, \"yaw_rad\": 2.044}], \"fresh_tf_pose_for_review\": true, \"issues\": []}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot\": 5, \"service_available\": true, \"service_accepted\": true, \"pose_count\": 1, \"pose\": {\"x_m\": -2.640239610856673, \"y_m\": 3.969623450211448, \"covariance_xy_m2\": 0.13289193673520114, \"received_age_s\": 4.018301010131836, \"frame_id\": \"map\"}, \"covariance_finite\": true}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\nactive\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\nDec 05 00:19:26 [REDACTED] bash[2233]: [behavior_server-4] [INFO] [1796404766.139144938] [robot5.behavior_server]: Activating spin\r\nDec 05 00:19:26 [REDACTED] bash[2233]: [behavior_server-4] [INFO] [1796404766.139188605] [robot5.behavior_server]: Activating backup\r\nDec 05 00:19:26 [REDACTED] bash[2233]: [behavior_server-4] [INFO] [1796404766.139226068] [robot5.behavior_server]: Activating drive_on_heading\r\nDec 05 00:19:26 [REDACTED] bash[2233]: [behavior_server-4] [INFO] [1796404766.139261716] [robot5.behavior_server]: Activating assisted_teleop\r\nDec 05 00:19:26 [REDACTED] bash[2233]: [behavior_server-4] [INFO] [1796404766.139295438] [robot5.behavior_server]: Activating wait\r\nDec 05 00:19:26 [REDACTED] bash[2233]: [lifecycle_manager-8] [INFO] [1796404766.266745796] [robot5.lifecycle_manager_navigation]: Activating velocity_smoother\r\nDec 05 00:19:26 [REDACTED] bash[2233]: [velocity_smoother-6] [INFO] [1796404766.267816353] [robot5.velocity_smoother]: Activating\r\nDec 05 00:19:26 [REDACTED] bash[2233]: [lifecycle_manager-8] [INFO] [1796404766.384967936] [robot5.lifecycle_manager_navigation]: Activating collision_monitor\r\nDec 05 00:19:26 [REDACTED] bash[2233]: [collision_monitor-7] [INFO] [1796404766.386006159] [robot5.collision_monitor]: Activating\r\nDec 05 00:19:26 [REDACTED] bash[2233]: [lifecycle_manager-8] [INFO] [1796404766.510285512] [robot5.lifecycle_manager_navigation]: Activating bt_navigator\r\nDec 05 00:19:26 [REDACTED] bash[2233]: [bt_navigator-5] [INFO] [1796404766.511676310] [robot5.bt_navigator]: Activating\r\nDec 05 00:19:27 [REDACTED] bash[2233]: [lifecycle_manager-8] [INFO] [1796404767.425386197] [robot5.lifecycle_manager_navigation]: Managed nodes are active\r\n"
+    }
+  ]
+}

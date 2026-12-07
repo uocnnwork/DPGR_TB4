@@ -1,0 +1,31 @@
+{
+  "tf": {
+    "rc": 0,
+    "data": {
+      "robot": 1,
+      "map_pose_tf": null,
+      "received_ages_s": {
+        "odom": 0.0,
+        "odom_base": 0.053
+      },
+      "stationary_pose_drift_m": null,
+      "pose_samples": [],
+      "fresh_tf_pose_for_review": false,
+      "issues": [
+        "scan_missing_or_stale",
+        "map_odom_missing_or_stale"
+      ]
+    },
+    "tail": null
+  },
+  "amcl": {
+    "rc": 1,
+    "data": {
+      "robot": 1,
+      "service_available": true,
+      "service_accepted": true,
+      "pose_count": 0
+    },
+    "tail": null
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "rc": 124,
+  "data": {
+    "robot": 1,
+    "map_pose_tf": {
+      "x_m": -6.1755,
+      "y_m": 7.0636,
+      "yaw_rad": 1.8584
+    },
+    "received_ages_s": {
+      "map_odom": 0.13,
+      "odom_base": 0.0,
+      "odom": 0.043,
+      "scan": 0.064
+    },
+    "stationary_pose_drift_m": 0.0,
+    "pose_samples": [
+      {
+        "x_m": -6.1755,
+        "y_m": 7.0636,
+        "yaw_rad": 1.8584
+      },
+      {
+        "x_m": -6.1755,
+        "y_m": 7.0636,
+        "yaw_rad": 1.8584
+      },
+      {
+        "x_m": -6.1755,
+        "y_m": 7.0636,
+        "yaw_rad": 1.8584
+      }
+    ],
+    "fresh_tf_pose_for_review": true,
+    "issues": []
+  },
+  "raw": "\rubuntu@10.11.57.171's  \r\n{\"robot\": 1, \"map_pose_tf\": {\"x_m\": -6.1755, \"y_m\": 7.0636, \"yaw_rad\": 1.8584}, \"received_ages_s\": {\"map_odom\": 0.13, \"odom_base\": 0.0, \"odom\": 0.043, \"scan\": 0.064}, \"stationary_pose_drift_m\": 0.0, \"pose_samples\": [{\"x_m\": -6.1755, \"y_m\": 7.0636, \"yaw_rad\": 1.8584}, {\"x_m\": -6.1755, \"y_m\": 7.0636, \"yaw_rad\": 1.8584}, {\"x_m\": -6.1755, \"y_m\": 7.0636, \"yaw_rad\": 1.8584}], \"fresh_tf_pose_for_review\": true, \"issues\": []}\r\nfailed to check service availability: rcl node's context is invalid, at ./src/rcl/node.c:404\r\nfailed to check service availability: rcl node's context is invalid, at ./src/rcl/node.c:404\r\n"
+}

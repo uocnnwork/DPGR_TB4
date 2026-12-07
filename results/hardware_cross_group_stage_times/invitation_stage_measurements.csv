@@ -1,0 +1,14 @@
+run_id,client,join_request_to_group_observed_s
+crossrun-r1r2-second-20261202a,R2,12.783
+crossrun-r1r2-no-pbc-20261202b,R2,12.803
+hw-invite-r1r2-20261202a,R2,12.895
+enroll-r1-20261202a,R2,12.894
+static-bin-20261202a,R3,12.764
+static-bin-20261202a,R4,12.180
+static-bin-20261202a,R5,11.768
+static-bin-20261202b,R3,12.744
+static-bin-20261202b,R4,11.624
+static-bin-20261202b,R5,11.708
+dpgr-pair-synth-20261204a,R2,13.886
+dpgr-full-20261205-c,R4,18.686
+dpgr-full-20261205-c,R5,12.560

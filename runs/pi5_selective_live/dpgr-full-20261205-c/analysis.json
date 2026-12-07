@@ -1,0 +1,20 @@
+{
+  "run_id": "dpgr-full-20261205-c",
+  "main": {
+    "released": 5,
+    "received_at_destination": 1,
+    "unfinished_at_collection": 4,
+    "delivery_delay_s": {
+      "min": 1.593561323,
+      "median": 1.593561323,
+      "max": 1.593561323
+    }
+  },
+  "observer": {
+    "photo_source_deliveries": 4,
+    "photo_pi5_receipts": 4,
+    "video_pi5_frames": 0,
+    "photo_end_to_end_goodput_mbps_median": 7.578948903434177,
+    "photo_source_hop_goodput_mbps_median": 3.600247600305159
+  }
+}

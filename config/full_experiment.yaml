@@ -1,6 +1,11 @@
 # Five-robot, two-initial-GO DPGR experiment. Source preparation only;
 # the launcher still requires a fresh on-site five-robot motion audit.
-duration_s: 600
+duration_s: 300 # active time after each robot's initial WFD group is ready
+startup_gate:
+  enabled: true
+  mode: local_initial_group # each robot starts with its own configured group; no inter-GO/Pi5 barrier
+  stable_s: 1
+  max_wait_s: 300 # a robot aborts if its initial group cannot form
 main_job_mean_interval_s: 80
 main_job_deadline_s: 230
 observer_photo_min_interval_s: 35
@@ -8,6 +13,19 @@ observer_photo_max_interval_s: 70
 observer_video_fps: 10
 observer_video_width: 640
 observer_video_jpeg_quality: 70
-go_sd_holdoff_s: 160
+virtual_coverage_range_m: 10
+virtual_coverage_rejoin_m: 9.5
+virtual_coverage_position_max_age_s: 5
+virtual_coverage_exit_samples: 1
+coverage_policy:
+  margin_m: 0.5
+  max_age_s: 45 # GO positions arrive through SD, not a fast shared channel
+  horizon_s: 3
+  minimum_gain_m: 0.5
+  stable_s: 5
+  dwell_s: 60
+  max_group_robots: 5
+go_sd_holdoff_s: 30 # allow initial invitation to settle, then enable inter-GO SD
 sd_timeout_s: 40
-tx_power_dbm: 1
+initial_join_invitation_required: true # robot Clients use saved profiles; Pi5 can still use GO WPS
+tx_power_dbm: null # radio default/automatic; virtual coverage controls detachment

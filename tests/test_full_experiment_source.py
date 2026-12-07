@@ -11,16 +11,21 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 from full_experiment_offline import summarize
 from pi5_gallery_receiver import Store
 from run_pi5_selective_live import check_motion_audit, robot_manifest, runtimes
+from dpgr_tb4.config import Settings
 
 
 def test_full_experiment_profile_is_two_group_mobile_camera_network():
     import yaml
     root = Path(__file__).resolve().parents[1]
     study = yaml.safe_load((root / 'config/full_experiment.yaml').read_text())
-    assert study['duration_s'] == 600
+    assert study['duration_s'] == 300
     assert study['observer_video_fps'] == 10
+    assert study['virtual_coverage_range_m'] == 10
     arena = yaml.safe_load((root / 'config/arena.yaml').read_text())
     assert arena['max_linear_speed_mps'] == .1
+    assert {rid: pose[:2] for rid, pose in arena['initial_pose'].items()} == {
+        'R1': [-6.0, 7.0], 'R2': [-4.5, 8.0], 'R3': [-4.5, 6.0],
+        'R4': [-4.5, 3.0], 'R5': [-2.5, 4.0]}
     for n in range(1, 6):
         profile = yaml.safe_load((root / f'config/nav2_full_experiment_r{n}.yaml').read_text())
         assert profile['controller_server']['ros__parameters']['FollowPath']['vx_max'] == .1
@@ -35,8 +40,29 @@ def test_full_experiment_profile_is_two_group_mobile_camera_network():
                for rid in robots)
     assert runtime['features']['mobility'] and runtime['features']['move']
     assert runtime['features']['relay'] and runtime['job']['enabled']
+    assert runtime['features']['role_change']
+    assert runtime['startup_gate'] == {'enabled': True, 'mode': 'local_initial_group',
+                                       'stable_s': 1, 'max_wait_s': 300}
+    assert runtime['radio']['virtual_coverage'] == {
+        'range_m': 10, 'rejoin_m': 9.5,
+        'position_max_age_s': 5, 'exit_samples': 1}
+    assert runtime['radio']['tx_power_dbm'] is None
+    assert runtime['radio']['initial_join_invitation_required'] is True
+    assert runtime['radio']['cross_run_no_pbc'] is False
     assert runtime['job']['payload_mode'] == 'camera'
     assert runtime['live']['observer_photo_enabled']
+
+
+def test_production_settings_accept_the_full_experiment_startup_mode(tmp_path):
+    root = Path(__file__).resolve().parents[1]
+    robots = tmp_path / 'robots.yaml'
+    robots.write_text(robot_manifest(full_experiment=True))
+    for robot_id, runtime_text in runtimes(300, full_experiment=True).items():
+        runtime = tmp_path / f'{robot_id}.yaml'
+        runtime.write_text(runtime_text)
+        settings = Settings.read(robot_id, 'preflight-test', robots,
+                                 root / 'config/arena.yaml', runtime)
+        assert settings.runtime['startup_gate']['mode'] == 'local_initial_group'
 
 
 def test_observer_media_is_logged_but_not_counted_as_main_delivery(tmp_path):

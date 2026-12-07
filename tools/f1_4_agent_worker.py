@@ -62,11 +62,29 @@ def main():
         out.write(json.dumps({'started_utc_ns': time.time_ns(),
                               'robot_id': a.robot_id, 'run_id': a.run_id}) + '\n')
         out.flush()
-        check = subprocess.run(['bash', '-lc', setup +
-                                'ros2 run dpgr_tb4 dpgr_ops preflight ' + preflight_args],
-                               stdout=out, stderr=subprocess.STDOUT, timeout=20)
-        if check.returncode:
-            return check.returncode
+        try:
+            check = subprocess.run(['bash', '-lc', setup +
+                                    'ros2 run dpgr_tb4 dpgr_ops preflight ' + preflight_args],
+                                   stdout=out, stderr=subprocess.STDOUT, timeout=35)
+            if check.returncode:
+                return check.returncode
+        except subprocess.TimeoutExpired:
+            # On loaded FastDDS robots the preflight can print its complete
+            # verdict, then stall while shutting down its ROS context. The
+            # subprocess has been killed by run(); accept only the exact
+            # complete PASS record for this robot and run.
+            out.flush()
+            report_text = console.read_text().partition('\n')[2].lstrip()
+            try:
+                verdict, _ = json.JSONDecoder().raw_decode(report_text)
+            except json.JSONDecodeError:
+                raise RuntimeError('preflight timed out without a complete verdict')
+            if (verdict.get('ready') is not True or verdict.get('issues') != [] or
+                    verdict.get('robot_id') != a.robot_id or
+                    verdict.get('run_id') != a.run_id):
+                raise RuntimeError('preflight timed out without a matching PASS')
+            out.write('PREFLIGHT_SHUTDOWN_TIMEOUT_AFTER_PASS\n')
+            out.flush()
         proc = subprocess.Popen(['bash', '-lc', setup +
                                  'ros2 launch dpgr_tb4 dpgr.launch.py ' + args],
                                 stdout=out, stderr=subprocess.STDOUT,
@@ -76,7 +94,8 @@ def main():
         try:
             if runtime['run_duration_s'] == 0:
                 return proc.wait()
-            return proc.wait(timeout=float(runtime['run_duration_s']) + 40)
+            startup_wait = float(runtime.get('startup_gate', {}).get('max_wait_s', 0))
+            return proc.wait(timeout=float(runtime['run_duration_s']) + startup_wait + 40)
         finally:
             pidfile.unlink(missing_ok=True)
             subprocess.run(['chown', '-R', 'ubuntu:ubuntu',

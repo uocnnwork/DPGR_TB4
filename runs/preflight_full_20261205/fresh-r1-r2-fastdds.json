@@ -1,0 +1,38 @@
+{
+  "1": [
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot\": 1, \"map_pose_tf\": {\"x_m\": -6.046, \"y_m\": 7.0206, \"yaw_rad\": 1.8421}, \"received_ages_s\": {\"odom\": 0.003, \"odom_base\": 0.005, \"scan\": 0.056, \"map_odom\": 0.0}, \"stationary_pose_drift_m\": 0.0, \"pose_samples\": [{\"x_m\": -6.046, \"y_m\": 7.0206, \"yaw_rad\": 1.8421}, {\"x_m\": -6.046, \"y_m\": 7.0206, \"yaw_rad\": 1.8421}, {\"x_m\": -6.046, \"y_m\": 7.0206, \"yaw_rad\": 1.8421}, {\"x_m\": -6.046, \"y_m\": 7.0206, \"yaw_rad\": 1.8421}], \"fresh_tf_pose_for_review\": true, \"issues\": []}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot\": 1, \"service_available\": true, \"service_accepted\": true, \"pose_count\": 1, \"pose\": {\"x_m\": -6.068744991226301, \"y_m\": 7.035633597645584, \"covariance_xy_m2\": 0.15612879096383514, \"received_age_s\": 5.025126218795776, \"frame_id\": \"map\"}, \"covariance_finite\": true}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\nactive\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n"
+    }
+  ],
+  "2": [
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot\": 2, \"map_pose_tf\": {\"x_m\": -4.5783, \"y_m\": 8.0492, \"yaw_rad\": 2.0223}, \"received_ages_s\": {\"odom\": 0.037, \"odom_base\": 0.04, \"scan\": 0.027, \"map_odom\": 0.082}, \"stationary_pose_drift_m\": 0.0, \"pose_samples\": [{\"x_m\": -4.5783, \"y_m\": 8.0492, \"yaw_rad\": 2.0223}, {\"x_m\": -4.5783, \"y_m\": 8.0492, \"yaw_rad\": 2.0223}, {\"x_m\": -4.5783, \"y_m\": 8.0492, \"yaw_rad\": 2.0223}], \"fresh_tf_pose_for_review\": true, \"issues\": []}\r\n"
+    },
+    {
+      "rc": 1,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot\": 2, \"service_available\": true, \"service_accepted\": false, \"pose_count\": 0}\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\nactive\r\n"
+    },
+    {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\nDec 05 02:59:18 [REDACTED] bash[13782]: [behavior_server-4] [INFO] [1796414358.861536907] [robot2.behavior_server]: Activating wait\r\nDec 05 02:59:19 [REDACTED] bash[13782]: [lifecycle_manager-10] [INFO] [1796414359.007405573] [robot2.lifecycle_manager_navigation]: Activating velocity_smoother\r\nDec 05 02:59:19 [REDACTED] bash[13782]: [velocity_smoother-7] [INFO] [1796414359.008803887] [robot2.velocity_smoother]: Activating\r\nDec 05 02:59:19 [REDACTED] bash[13782]: [lifecycle_manager-10] [INFO] [1796414359.144305397] [robot2.lifecycle_manager_navigation]: Activating collision_monitor\r\nDec 05 02:59:19 [REDACTED] bash[13782]: [collision_monitor-8] [INFO] [1796414359.145496011] [robot2.collision_monitor]: Activating\r\nDec 05 02:59:19 [REDACTED] bash[13782]: [lifecycle_manager-10] [INFO] [1796414359.331416003] [robot2.lifecycle_manager_navigation]: Activating bt_navigator\r\nDec 05 02:59:19 [REDACTED] bash[13782]: [bt_navigator-5] [INFO] [1796414359.332869501] [robot2.bt_navigator]: Activating\r\nDec 05 02:59:21 [REDACTED] bash[13782]: [lifecycle_manager-10] [INFO] [1796414361.187360444] [robot2.lifecycle_manager_navigation]: Activating waypoint_follower\r\nDec 05 02:59:21 [REDACTED] bash[13782]: [waypoint_follower-6] [INFO] [1796414361.199285005] [robot2.waypoint_follower]: Activating\r\nDec 05 02:59:21 [REDACTED] bash[13782]: [lifecycle_manager-10] [INFO] [1796414361.681308027] [robot2.lifecycle_manager_navigation]: Activating docking_server\r\nDec 05 02:59:21 [REDACTED] bash[13782]: [opennav_docking-9] [INFO] [1796414361.682443975] [robot2.docking_server]: Activating docking_server\r\nDec 05 02:59:22 [REDACTED] bash[13782]: [lifecycle_manager-10] [INFO] [1796414362.117068327] [robot2.lifecycle_manager_navigation]: Managed nodes are active\r\n"
+    }
+  ]
+}

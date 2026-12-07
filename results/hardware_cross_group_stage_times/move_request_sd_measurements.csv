@@ -1,0 +1,17 @@
+run_id,go,request_to_matched_response_s
+f23-deny-20261122b,R2,13.842
+f23-deny-20261122b,R2,16.055
+f23-move-20261122a,R2,18.919
+f23-move-20261122b,R2,18.662
+f23-move-20261122c,R2,27.438
+f23-rollback-20261122a,R2,25.963
+f32-contention-20261122b,R2,30.117
+f32-contention-20261122c,R2,9.188
+f32-contention-20261122c,R2,27.589
+gate2-deny4-20261127c,R2,31.608
+gate2-relay4-20261127b,R2,29.235
+static-bin-20261202a,R1,12.673
+static-bin-20261202b,R1,1.747
+static-bin-20261202b,R2,12.371
+wfd-s2-r3-20261128a,R2,11.397
+wfd-s3-r3-20261128a,R2,28.055

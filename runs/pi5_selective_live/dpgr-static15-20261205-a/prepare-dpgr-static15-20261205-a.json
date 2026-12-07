@@ -1,0 +1,34 @@
+{
+  "run_id": "dpgr-static15-20261205-a",
+  "mode": "pi5_selective_live",
+  "code_sha256": "ef2cc164c50825b8aad0b26f80083cf9fcc238da13b74ece9aadaae0b6f0ace1",
+  "runtime_sha256": {
+    "R2": "f1a5af91ad8bea19bc88b49db9bd48d53e384239524bcd3a825d07abd3c0f4cd",
+    "R1": "f1a5af91ad8bea19bc88b49db9bd48d53e384239524bcd3a825d07abd3c0f4cd",
+    "R5": "f1a5af91ad8bea19bc88b49db9bd48d53e384239524bcd3a825d07abd3c0f4cd",
+    "R3": "f1a5af91ad8bea19bc88b49db9bd48d53e384239524bcd3a825d07abd3c0f4cd",
+    "R4": "f1a5af91ad8bea19bc88b49db9bd48d53e384239524bcd3a825d07abd3c0f4cd"
+  },
+  "robots": {
+    "R2": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.172's  \r\n{\"robot_id\": \"R2\", \"code_sha256\": \"ef2cc164c50825b8aad0b26f80083cf9fcc238da13b74ece9aadaae0b6f0ace1\", \"runtime_sha256\": \"f1a5af91ad8bea19bc88b49db9bd48d53e384239524bcd3a825d07abd3c0f4cd\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/dpgr-static15-20261205-a-R2.json\"}\r\n"
+    },
+    "R1": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.171's  \r\n{\"robot_id\": \"R1\", \"code_sha256\": \"ef2cc164c50825b8aad0b26f80083cf9fcc238da13b74ece9aadaae0b6f0ace1\", \"runtime_sha256\": \"f1a5af91ad8bea19bc88b49db9bd48d53e384239524bcd3a825d07abd3c0f4cd\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/dpgr-static15-20261205-a-R1.json\"}\r\n"
+    },
+    "R5": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.175's  \r\n{\"robot_id\": \"R5\", \"code_sha256\": \"ef2cc164c50825b8aad0b26f80083cf9fcc238da13b74ece9aadaae0b6f0ace1\", \"runtime_sha256\": \"f1a5af91ad8bea19bc88b49db9bd48d53e384239524bcd3a825d07abd3c0f4cd\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/dpgr-static15-20261205-a-R5.json\"}\r\n"
+    },
+    "R3": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.173's  \r\n{\"robot_id\": \"R3\", \"code_sha256\": \"ef2cc164c50825b8aad0b26f80083cf9fcc238da13b74ece9aadaae0b6f0ace1\", \"runtime_sha256\": \"f1a5af91ad8bea19bc88b49db9bd48d53e384239524bcd3a825d07abd3c0f4cd\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/dpgr-static15-20261205-a-R3.json\"}\r\n"
+    },
+    "R4": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.174's  \r\n{\"robot_id\": \"R4\", \"code_sha256\": \"ef2cc164c50825b8aad0b26f80083cf9fcc238da13b74ece9aadaae0b6f0ace1\", \"runtime_sha256\": \"f1a5af91ad8bea19bc88b49db9bd48d53e384239524bcd3a825d07abd3c0f4cd\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/dpgr-static15-20261205-a-R4.json\"}\r\n"
+    }
+  }
+}

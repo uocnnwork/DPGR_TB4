@@ -61,13 +61,18 @@ join`, chỉ báo `WFD_CLIENT_READY` sau khi giao diện là P2P Client, associa
 và khôi phục Wi-Fi quản trị. Timer độc lập gọi `stop` sau `duration-s + 30`.
 Cáp Ethernet vẫn dùng được trong lúc Wi-Fi quản trị trên Pi5 tạm ngắt.
 
-Trên laptop, giữ tunnel mở trong một terminal:
+Trên máy chủ, giữ đường chuyển tiếp web mở trong một terminal khác trước và
+trong suốt lượt chạy. Cổng HTTP của Pi5 là **8088**; cổng **18088** chỉ là
+cổng xem trên máy chủ:
 
 ```bash
-ssh -N -L 127.0.0.1:18088:192.168.250.2:8088 uoc-02@100.89.201.56
+cd /home/nguyenngocuoc/turtlebot4_ws/src/DPGR_TB4
+python3 tools/open_pi5_web.py
 ```
 
-Mở `http://127.0.0.1:18088/` hoặc xem `/status`. Token nhận camera nằm ở
+Khi hiện `Web ready`, mở hoặc tải lại `http://127.0.0.1:18088/`. Chương trình
+ưu tiên IP quản trị của uoc02 và nối tiếp qua cáp Ethernet tới Pi5; không
+thay đổi mạng WFD. Token nhận camera nằm ở
 `/home/pi5/DPGR_TB4/state/pi5-live-token`, quyền 0600. Phía robot phát ảnh
 cần token tương ứng và phải gửi đến **IP Client Pi5** `10.77.1.100`, ví dụ:
 

@@ -28,13 +28,17 @@ from .jobs import FrameStore, RawFrameStore, JobSpool, ImageJob
 from .relay import CustodyStore
 from .motion import Arena, PoseState
 from .policy import decide_image_job, decide_client_job_at_go, choose_transfer
+from .coverage import (choose_reassignment, choose_promotion, choose_merge,
+                       safe_link)
 from .protocol import MessageFactory, RosterCache
 from .radio import RadioOwner, MAC
 from .telemetry import EventLog
 from .transport import DeferredTransfer, ImageTransport, Membership, GroupSnapshot
 from .transactions import EarlyIdleMoveGuard
 from .trial_spin import TrialSpin
-from .live import LiveCameraControl
+from .live import LiveCameraControl, experiment_active
+from .startup_gate import (expected_groups, go_has_full_network,
+                           initial_group_ready, local_wfd_ready)
 
 
 class Agent(Node):
@@ -49,6 +53,17 @@ class Agent(Node):
                                       values['runtime_config'])
         s = self.settings
         self.log = EventLog(s.runtime['log_root'], s.run_id, s.robot_id, s.manifest())
+        self.startup_gate = s.runtime.get('startup_gate', {})
+        self.experiment_started = threading.Event()
+        if not self.startup_gate.get('enabled', False):
+            self.experiment_started.set()
+        self.initial_groups = expected_groups(s.robots) if self.startup_gate.get('enabled') else {}
+        self.startup_wait_since = time.monotonic()
+        self.startup_candidate_since = None
+        self.startup_go_ready = None
+        self.startup_observer_ready = False
+        self.startup_observer_checked_at = 0.0
+        self.startup_remote_observer = None
         self.frames = FrameStore()
         self.raw_frames = RawFrameStore() if s.runtime.get('live', {}).get('raw_transport') else None
         self.live = (LiveCameraControl(self, s.runtime['live'])
@@ -61,6 +76,12 @@ class Agent(Node):
         self.custody_inflight = set()
         self.custody_delivered = set()
         self.client_poses = {}
+        self.current_go_pose = None
+        self.known_go_poses = {}
+        self.coverage_exit_count = 0
+        self.coverage_candidate = None
+        self.coverage_candidate_since = 0.0
+        self.coverage_last_action = 0.0
         self.membership = Membership()
         self.factory = MessageFactory(s.run_id, s.robot_id)
         self.roster = RosterCache()
@@ -78,6 +99,10 @@ class Agent(Node):
         self.reservations = {}
         self.recent_moves = {}
         self.reverse_requests = {}
+        self.role_outbound = None
+        self.role_client = None
+        self.role_reservations = {}
+        self.coverage_followup = None
         self.rng = random.Random(int(hashlib.sha256(
             (s.run_id + ':' + s.robot_id).encode()).hexdigest()[:16], 16))
         self.transport = None
@@ -108,8 +133,11 @@ class Agent(Node):
                            if spin_config else None)
         self.trial_spin_ready = threading.Event()
         self.trial_spin_ready.set()
-        self.log.event('AGENT_STARTED', mode='DPGR-MOVE' if s.runtime['features']['move']
-                       else 'F1_INFRASTRUCTURE', initial_role=s.robot['initial_role'])
+        self.log.event('AGENT_STARTED',
+                       mode=('DPGR-FULL' if s.runtime['features'].get('role_change')
+                             else 'DPGR-MOVE' if s.runtime['features']['move']
+                             else 'F1_INFRASTRUCTURE'),
+                       initial_role=s.robot['initial_role'])
 
         camera_topic = s.robot.get('camera_topic')
         if camera_topic:
@@ -131,6 +159,16 @@ class Agent(Node):
                                         s.arena['pose_max_covariance_xy_m2'])
             self.create_subscription(PoseWithCovarianceStamped, s.robot['pose_topic'],
                                      self._pose, qos_profile_sensor_data)
+            # Stationary members still need a fresh map pose for virtual range,
+            # status advertisements and data admission. AMCL may publish only
+            # on motion, so refresh their pose from the two live TF edges too.
+            nav_namespace = s.robot['pose_topic'].rsplit('/', 1)[0]
+            self.nomotion_client = self.create_client(
+                Empty, nav_namespace + '/request_nomotion_update')
+            self.create_subscription(TFMessage, nav_namespace + '/tf',
+                                     self._tf, QoSProfile(
+                                         depth=50, reliability=ReliabilityPolicy.RELIABLE))
+            self.create_timer(1.0, self._pose_refresh_tick)
         if s.robot.get('battery_topic'):
             self.create_subscription(BatteryState, s.robot['battery_topic'],
                                      self._battery, qos_profile_sensor_data)
@@ -144,12 +182,12 @@ class Agent(Node):
             nav_namespace = s.robot['nav2_action'].rsplit('/', 1)[0]
             self.plan_client = ActionClient(self, ComputePathToPose,
                                             nav_namespace + '/compute_path_to_pose')
-            self.nomotion_client = self.create_client(
-                Empty, s.robot['pose_topic'].rsplit('/', 1)[0] + '/request_nomotion_update')
-            self.create_subscription(TFMessage,
-                                     s.robot['pose_topic'].rsplit('/', 1)[0] + '/tf',
-                                     self._tf, QoSProfile(depth=50, reliability=ReliabilityPolicy.RELIABLE))
             self.create_timer(1.0, self._mobility_tick)
+
+        if self.startup_gate.get('enabled'):
+            self.create_timer(1.0, self._startup_gate_tick)
+            self.log.event('STARTUP_WAIT_GROUPS', expected={
+                go: sorted(members) for go, members in self.initial_groups.items()})
 
         t = s.runtime['transport']
         if t['enabled']:
@@ -158,17 +196,22 @@ class Agent(Node):
             self.create_timer(3.0, self._status_tick)
             if s.runtime['features']['move']:
                 self.create_timer(2.0, self._move_tick)
+            if s.runtime['features'].get('role_change'):
+                self.create_timer(5.0, self._coverage_tick)
 
         if s.runtime['radio']['enabled']:
-            self.radio = RadioOwner(s, self.log, self._sd_rx, self._radio_group)
+            self.radio = RadioOwner(s, self.log, self._sd_rx, self._radio_group,
+                                    can_join_go=self._coverage_candidate_allowed)
             self.radio.start()
             self.create_timer(0.5, self._drain_radio_groups)
+            if s.runtime['radio'].get('virtual_coverage'):
+                self.create_timer(2.0, self._virtual_coverage_tick)
             self.create_timer(15.0, self._sd_tick)
             if s.runtime.get('trial', {}).get('rejoin_same_go_after_s') is not None:
                 self.create_timer(1.0, self._rejoin_same_go_trial_tick)
 
         self.create_timer(s.runtime['heartbeat_period_s'], self._heartbeat)
-        if s.runtime['run_duration_s'] > 0:
+        if s.runtime['run_duration_s'] > 0 and not self.startup_gate.get('enabled'):
             self.create_timer(float(s.runtime['run_duration_s']), self._finish_run)
         if s.runtime.get('trial', {}).get('stop_after_first_image'):
             self.create_timer(1.0, self._single_image_tick)
@@ -305,6 +348,11 @@ class Agent(Node):
                               1 - 2 * (r.y * r.y + r.z * r.z))
         return self.pose_state.refresh_tf(x, y, yaw + base_yaw)
 
+    def _pose_refresh_tick(self):
+        self._refresh_tf_pose()
+        if not self.pose_state.covariance_current(15) or not self.pose_state.trustworthy():
+            self._request_nomotion_pose()
+
     @staticmethod
     def _finite(value):
         value = float(value)
@@ -329,14 +377,519 @@ class Agent(Node):
                 round(vx, 3), round(vy, 3))
         return result
 
+    def _go_pose_for_status(self):
+        if not self.settings.runtime['radio'].get('virtual_coverage'):
+            return None
+        return self._local_positions().get(self.settings.robot_id)
+
+    def _coverage_candidate_allowed(self, go_id, early_old_go=False):
+        cfg = self.settings.runtime['radio'].get('virtual_coverage')
+        if not cfg or not self.pose_state or not self.pose_state.trustworthy():
+            return not early_old_go
+        pose = self.known_go_poses.get(go_id)
+        if not pose:
+            return not early_old_go
+        x, y, stamp_ms, covariance = pose
+        age_ms = int(time.time() * 1000) - stamp_ms
+        if (not 0 <= age_ms <= cfg['position_max_age_s'] * 1000 or
+                covariance > self.settings.arena['pose_max_covariance_xy_m2']):
+            return not early_old_go
+        return math.dist(self.pose_state.pose, (x, y)) <= cfg['rejoin_m']
+
+    def _coverage_data_allowed(self, peer_id=None):
+        cfg = self.settings.runtime['radio'].get('virtual_coverage')
+        if not cfg:
+            return True
+        state = self.membership.get()
+        if not self.pose_state or not self.pose_state.trustworthy():
+            return False
+        if state.role == 'CLIENT':
+            cached = self.current_go_pose
+            pose = cached[1] if cached and cached[0] == state.go_id else None
+        elif state.role == 'GO':
+            if peer_id is None or peer_id == self.settings.robot_id or peer_id not in {
+                    row['robot_id'] for row in self.settings.robots}:
+                return True
+            pose = self.client_poses.get(peer_id)
+        else:
+            return False
+        if not pose or len(pose) < 4:
+            return False
+        x, y, stamp_ms, covariance = pose[:4]
+        age_ms = int(time.time() * 1000) - stamp_ms
+        return bool(0 <= age_ms <= cfg['position_max_age_s'] * 1000 and
+                    covariance <= self.settings.arena['pose_max_covariance_xy_m2'] and
+                    math.dist(self.pose_state.pose, (x, y)) <= cfg['range_m'])
+
+    def _virtual_coverage_tick(self):
+        cfg = self.settings.runtime['radio']['virtual_coverage']
+        state = self.membership.get()
+        if state.role != 'CLIENT' or not self.radio or self.radio.role != 'CLIENT':
+            self.coverage_exit_count = 0
+            return
+        if not self.pose_state or not self.pose_state.trustworthy():
+            self.coverage_exit_count = 0
+            return
+        cached = self.current_go_pose
+        if not cached or cached[0] != state.go_id:
+            self.coverage_exit_count = 0
+            return
+        x, y, stamp_ms, covariance = cached[1]
+        age_ms = int(time.time() * 1000) - stamp_ms
+        if (age_ms < 0 or age_ms > cfg['position_max_age_s'] * 1000 or
+                covariance > self.settings.arena['pose_max_covariance_xy_m2']):
+            self.coverage_exit_count = 0
+            return
+        distance = math.dist(self.pose_state.pose, (x, y))
+        self.coverage_exit_count = (self.coverage_exit_count + 1
+                                    if distance > cfg['range_m'] else 0)
+        self.log.event('VIRTUAL_COVERAGE_SAMPLE', go_id=state.go_id,
+                       distance_m=round(distance, 3),
+                       range_m=cfg['range_m'],
+                       outside_samples=self.coverage_exit_count)
+        if self.coverage_exit_count < cfg['exit_samples']:
+            return
+        self.coverage_exit_count = 0
+        try:
+            self.move_client = None
+            self.radio.leave_out_of_range(state.go_id)
+            self.log.event('VIRTUAL_COVERAGE_DETACH_REQUESTED',
+                           go_id=state.go_id, distance_m=round(distance, 3))
+        except (OSError, RuntimeError, TimeoutError) as exc:
+            self.log.event('VIRTUAL_COVERAGE_DETACH_ERROR',
+                           go_id=state.go_id, reason=type(exc).__name__)
+
     def _go_hello_payload(self):
         state = self.membership.get()
         payload = {'members': list(state.members)}
+        if (self.startup_gate.get('enabled') and
+                self.settings.robot_id == self.startup_gate.get('observer_go_id')):
+            payload['observer_ready'] = self.startup_observer_ready
         if self.settings.runtime.get('features', {}).get('relay'):
             payload['positions'] = {rid: list(row)
                                     for rid, row in self._local_positions().items()
                                     if rid in state.members or rid == self.settings.robot_id}
         return payload
+
+    def _role_progress(self):
+        now = int(time.time() * 1000)
+        followup = self.coverage_followup
+        if followup:
+            owner = self.roster.owner(followup['follower'], now)
+            if owner and owner[0] == followup['new_go']:
+                self.log.event('COVERAGE_PROMOTE_FOLLOWER_JOINED',
+                               follower=followup['follower'],
+                               new_go=followup['new_go'])
+                self.coverage_followup = None
+            elif now >= followup['lease']:
+                self.log.event('COVERAGE_PROMOTE_FOLLOWUP_EXPIRED',
+                               follower=followup['follower'],
+                               new_go=followup['new_go'])
+                self.coverage_followup = None
+        for tx, item in list(self.role_reservations.items()):
+            if now >= item['lease']:
+                self.role_reservations.pop(tx, None)
+        for tx, item in list(self.reservations.items()):
+            if now >= item['lease']:
+                self.reservations.pop(tx, None)
+        client = self.role_client
+        if client:
+            state = self.membership.get()
+            if state.role == 'GO' and client['phase'] == 'DETACHING':
+                self.log.event('COVERAGE_PROMOTE_COMPLETE', transaction_id=client['tx'])
+                self.coverage_last_action = time.monotonic()
+                self.role_client = None
+            elif now >= client['lease']:
+                if self.radio and self.radio.role == 'DISCONNECTED':
+                    try:
+                        self.radio.recover_role('CLIENT', client['old_go'])
+                    except (OSError, RuntimeError, TimeoutError) as exc:
+                        self.log.event('COVERAGE_PROMOTE_RECOVERY_ERROR',
+                                       reason=type(exc).__name__)
+                self.log.event('COVERAGE_PROMOTE_TIMEOUT', transaction_id=client['tx'])
+                self.role_client = None
+        outbound = self.role_outbound
+        if not outbound:
+            return
+        if outbound['action'] == 'PROMOTE':
+            owner = self.roster.owner(outbound['client'], now)
+            if (outbound['phase'] == 'COMMITTED' and owner and
+                    owner[0] == outbound['client']):
+                if self.transport:
+                    self.transport.unfreeze(outbound['client'])
+                self.log.event('COVERAGE_PROMOTE_OBSERVED',
+                               transaction_id=outbound['tx'],
+                               new_go=outbound['client'])
+                self.coverage_followup = {
+                    'follower': outbound['follower'],
+                    'new_go': outbound['client'],
+                    'lease': now + 180_000}
+                self.role_outbound = None
+                return
+        elif outbound['action'] == 'MERGE':
+            state = self.membership.get()
+            if (state.role == 'CLIENT' and state.go_id == outbound['target'] and
+                    self.transport):
+                self.log.event('COVERAGE_MERGE_COMPLETE',
+                               transaction_id=outbound['tx'],
+                               target_go=outbound['target'])
+                self.role_outbound = None
+                return
+            if (outbound['phase'] == 'REQUESTED' and
+                    time.monotonic() - outbound['last_send'] > 8 and
+                    now + 25_000 < outbound['lease']):
+                outbound['last_send'] = time.monotonic()
+                try:
+                    self.radio.send_sd(outbound['target'], outbound['request'])
+                except (OSError, RuntimeError, ValueError) as exc:
+                    self.log.event('COVERAGE_MERGE_RETRY_ERROR',
+                                   reason=type(exc).__name__)
+        if now >= outbound['lease']:
+            if (outbound['action'] == 'MERGE' and self.radio and
+                    self.radio.role == 'DISCONNECTED'):
+                try:
+                    self.radio.recover_role('GO')
+                except (OSError, RuntimeError, TimeoutError) as exc:
+                    self.log.event('COVERAGE_MERGE_RECOVERY_ERROR',
+                                   reason=type(exc).__name__)
+            if outbound['action'] == 'PROMOTE' and self.transport:
+                self.transport.unfreeze(outbound['client'])
+            self.log.event('COVERAGE_ROLE_TIMEOUT',
+                           action=outbound['action'], transaction_id=outbound['tx'])
+            self.role_outbound = None
+
+    def _merge_request_rx(self, message):
+        state = self.membership.get()
+        p = message.payload
+        now = int(time.time() * 1000)
+        cfg = self.settings.runtime.get('coverage_policy', {})
+        coverage = self.settings.runtime['radio'].get('virtual_coverage') or {}
+        local = self._local_positions().get(self.settings.robot_id)
+        reason = None
+        if (not self.radio or state.role != 'GO' or self.radio.role != 'GO' or
+                self.move_outbound or self.role_outbound):
+            reason = 'target_go_busy'
+        elif (p.get('client') != message.src or
+              message.src in state.members or
+              len(state.members) + len(self.role_reservations) >=
+              cfg.get('max_group_robots', 5)):
+            reason = 'identity_or_capacity'
+        elif not safe_link(p.get('client_pose'), local, now,
+                           range_m=coverage.get('range_m', 6),
+                           margin_m=cfg.get('margin_m', 0.5),
+                           max_age_ms=int(cfg.get('max_age_s', 45) * 1000),
+                           max_covariance=self.settings.arena[
+                               'pose_max_covariance_xy_m2'],
+                           horizon_s=cfg.get('horizon_s', 3)):
+            reason = 'merge_target_unreachable'
+        if reason is None:
+            try:
+                self.radio.prepare_client_admission()
+            except (OSError, RuntimeError, TimeoutError):
+                reason = 'admission_window_unavailable'
+        if reason:
+            self.log.event('COVERAGE_MERGE_DENY',
+                           transaction_id=message.transaction_id, reason=reason)
+            return self.factory.create(message.src, 'ROLE_MERGE_DENY',
+                                       state.group_id or 'none', state.epoch,
+                                       {'reason': reason},
+                                       transaction_id=message.transaction_id)
+        lease_ms = min(90_000, message.lease_until_utc_ms - now)
+        if lease_ms <= 35_000:
+            return self.factory.create(message.src, 'ROLE_MERGE_DENY',
+                                       state.group_id, state.epoch,
+                                       {'reason': 'lease_too_short'},
+                                       transaction_id=message.transaction_id)
+        self.role_reservations[message.transaction_id] = {
+            'client': message.src, 'lease': now + lease_ms}
+        self.log.event('COVERAGE_MERGE_RESERVED', client=message.src,
+                       transaction_id=message.transaction_id)
+        return self.factory.create(message.src, 'ROLE_MERGE_ACCEPT',
+                                   state.group_id, state.epoch,
+                                   {'client': message.src,
+                                    'target_pose': list(local)},
+                                   transaction_id=message.transaction_id,
+                                   lease_ms=lease_ms)
+
+    def _role_status_rx(self, source, jobs, acknowledgement, state):
+        m = self.role_outbound
+        if (not m or m['action'] != 'PROMOTE' or m['client'] != source or
+                state.role != 'GO' or state.group_id != m['old_group'] or
+                state.epoch != m['old_epoch']):
+            return None
+        current_jobs = any(
+            reported for stamp, reported in self.client_status.values()
+            if time.time_ns() - stamp < 5_000_000_000)
+        if (m['phase'] == 'PREPARE' and
+                (current_jobs or self.pending_jobs or self.move_outbound or
+                 self.reverse_requests)):
+            if self.transport:
+                self.transport.unfreeze(source)
+            self.log.event('COVERAGE_PROMOTE_HOLD',
+                           transaction_id=m['tx'], reason='data_or_move_priority')
+            self.role_outbound = None
+            return None
+        if not self.transport or not self.transport.freeze(source):
+            return None
+        if acknowledgement == m['tx']:
+            m['phase'] = 'COMMITTED'
+        if m['phase'] == 'COMMITTED':
+            return {'type': 'ROLE_COMMIT', 'tx': m['tx'],
+                    'old_go': self.settings.robot_id,
+                    'old_group': m['old_group'], 'old_epoch': m['old_epoch'],
+                    'lease': m['lease']}
+        return {'type': 'ROLE_PREPARE', 'tx': m['tx'],
+                'old_go': self.settings.robot_id,
+                'old_group': m['old_group'], 'old_epoch': m['old_epoch'],
+                'lease': m['lease']}
+
+    def _role_client_control(self, control, state, now):
+        if (not self.radio or state.role != 'CLIENT' or
+                control.get('old_go') != state.go_id or
+                control.get('old_group') != state.group_id or
+                control.get('old_epoch') != state.epoch or
+                type(control.get('lease')) is not int or
+                now + 35_000 >= control['lease'] or
+                self.move_client or self.pending_jobs or self.custody.active() or
+                self.transport.active_for(self.settings.robot_id) or
+                self.transport.bytes_unacked_for(self.settings.robot_id) or
+                (self.live and self.live.eligible())):
+            self.log.event('COVERAGE_PROMOTE_HOLD', reason='client_not_idle_or_stale')
+            return
+        tx = control.get('tx')
+        if not isinstance(tx, str) or not tx:
+            return
+        if control['type'] == 'ROLE_PREPARE':
+            if self.role_client is None:
+                self.role_client = {'tx': tx, 'old_go': state.go_id,
+                                    'old_group': state.group_id,
+                                    'phase': 'READY', 'lease': control['lease']}
+                self.log.event('COVERAGE_PROMOTE_READY', transaction_id=tx)
+        elif (control['type'] == 'ROLE_COMMIT' and self.role_client and
+              self.role_client['tx'] == tx and
+              self.role_client['phase'] == 'READY'):
+            try:
+                self.radio.promote_client(state.go_id)
+                self.role_client['phase'] = 'DETACHING'
+                self.log.event('COVERAGE_PROMOTE_DETACH_REQUESTED',
+                               transaction_id=tx)
+            except (OSError, RuntimeError, TimeoutError) as exc:
+                self.log.event('COVERAGE_PROMOTE_HOLD',
+                               transaction_id=tx, reason=type(exc).__name__)
+                self.role_client = None
+
+    def _merge_response_rx(self, message):
+        m = self.role_outbound
+        if (not m or m['action'] != 'MERGE' or
+                m['phase'] != 'REQUESTED' or
+                m['tx'] != message.transaction_id or
+                m['target'] != message.src):
+            return
+        if message.kind == 'ROLE_MERGE_DENY':
+            self.log.event('COVERAGE_MERGE_HOLD',
+                           reason=message.payload.get('reason', 'denied'))
+            self.role_outbound = None
+            return
+        state = self.membership.get()
+        now = int(time.time() * 1000)
+        cfg = self.settings.runtime.get('coverage_policy', {})
+        coverage = self.settings.runtime['radio'].get('virtual_coverage') or {}
+        if (state.role != 'GO' or set(state.members) != {self.settings.robot_id} or
+                self.radio.associated_macs or self.pending_jobs or
+                self.custody.active() or self.transport.active_for(self.settings.robot_id) or
+                (self.live and self.live.eligible()) or
+                message.payload.get('client') != self.settings.robot_id or
+                not safe_link(self._local_positions().get(self.settings.robot_id),
+                              message.payload.get('target_pose'), now,
+                              range_m=coverage.get('range_m', 6),
+                              margin_m=cfg.get('margin_m', 0.5),
+                              max_age_ms=int(cfg.get('max_age_s', 45) * 1000),
+                              max_covariance=self.settings.arena[
+                                  'pose_max_covariance_xy_m2'],
+                              horizon_s=cfg.get('horizon_s', 3)) or
+                now + 35_000 >= message.lease_until_utc_ms):
+            self.log.event('COVERAGE_MERGE_HOLD', reason='pre_detach_recheck')
+            self.role_outbound = None
+            return
+        try:
+            self.radio.demote_empty_go(message.src)
+            m['phase'] = 'DETACHING'
+            m['lease'] = message.lease_until_utc_ms
+            self.log.event('COVERAGE_MERGE_DETACH_REQUESTED',
+                           transaction_id=m['tx'], target_go=m['target'])
+        except (OSError, RuntimeError, TimeoutError) as exc:
+            self.log.event('COVERAGE_MERGE_HOLD', reason=type(exc).__name__)
+            self.role_outbound = None
+
+    def _coverage_tick(self):
+        """Propose one coverage MOVE using only fresh local and SD observations."""
+        if not experiment_active(self):
+            return
+        self._role_progress()
+        cfg = self.settings.runtime.get('coverage_policy', {})
+        state = self.membership.get()
+        if (not self.radio or state.role != 'GO' or self.radio.role != 'GO' or
+                not self.transport or not self.settings.runtime['features']['move']):
+            return
+        with self.move_lock:
+            if self.move_outbound or self.reverse_requests or self.role_outbound:
+                self.log.event('COVERAGE_DEFER', reason='go_transaction_busy')
+                return
+        if self.reservations or self.role_reservations:
+            return
+        now = time.monotonic()
+        if (not self.coverage_followup and
+                now - self.coverage_last_action < cfg.get('dwell_s', 60)):
+            return
+        local = self._local_positions()
+        now_ms = int(time.time() * 1000)
+        neighbors = {}
+        for go in self.radio.peers:
+            positions = self.roster.positions(go, now_ms)
+            members = {rid for rid, item in self.roster.by_robot.items()
+                       if item[0] == go and item[3] > now_ms}
+            if go in positions and members:
+                neighbors[go] = (positions, members)
+        busy = set()
+        with self.pending_lock:
+            for job in self.pending_jobs.values():
+                busy.update((self.settings.robot_id, job.destination))
+        for client in state.members:
+            if client == self.settings.robot_id:
+                continue
+            stamp, jobs = self.client_status.get(client, (0, []))
+            if (time.time_ns() - stamp > 5_000_000_000 or jobs or
+                    self.transport.active_for(client) or
+                    self.transport.bytes_unacked_for(client)):
+                busy.add(client)
+            for other_stamp, other_jobs in self.client_status.values():
+                if time.time_ns() - other_stamp < 5_000_000_000 and any(
+                        j.get('destination') == client for j in other_jobs):
+                    busy.add(client)
+        coverage = self.settings.runtime['radio'].get('virtual_coverage') or {}
+        followup = self.coverage_followup
+        if followup:
+            # A promotion is useful only if its intended follower can move to
+            # the new GO. Do not create another GO while this is unresolved.
+            eligible = {self.settings.robot_id, followup['follower']}
+            search_members = set(state.members) & eligible
+            search_neighbors = {go: row for go, row in neighbors.items()
+                                if go == followup['new_go']}
+        else:
+            search_members, search_neighbors = state.members, neighbors
+        choice = choose_reassignment(
+            self.settings.robot_id, search_members, local, search_neighbors, busy,
+            now_ms, range_m=coverage.get('range_m', 6),
+            margin_m=cfg.get('margin_m', 0.5),
+            max_age_ms=int(cfg.get('max_age_s', 45) * 1000),
+            max_covariance=self.settings.arena['pose_max_covariance_xy_m2'],
+            horizon_s=cfg.get('horizon_s', 3),
+            gain_m=cfg.get('minimum_gain_m', 0.5),
+            capacity=cfg.get('max_group_robots', 5))
+        if (choice.action == 'HOLD' and not followup and
+                not self.pending_jobs):
+            choice = choose_promotion(
+                self.settings.robot_id, state.members, local, busy, now_ms,
+                range_m=coverage.get('range_m', 6),
+                margin_m=cfg.get('margin_m', 0.5),
+                max_age_ms=5000,
+                max_covariance=self.settings.arena['pose_max_covariance_xy_m2'],
+                horizon_s=cfg.get('horizon_s', 3),
+                gain_m=cfg.get('minimum_gain_m', 0.5))
+        if (choice.action == 'HOLD' and not followup and not self.pending_jobs and
+                not self.custody.active() and
+                not self.transport.active_for(self.settings.robot_id) and
+                not (self.live and self.live.eligible())):
+            choice = choose_merge(
+                self.settings.robot_id, state.members, local, neighbors,
+                now_ms, range_m=coverage.get('range_m', 6),
+                margin_m=cfg.get('margin_m', 0.5),
+                max_age_ms=int(cfg.get('max_age_s', 45) * 1000),
+                max_covariance=self.settings.arena['pose_max_covariance_xy_m2'],
+                horizon_s=cfg.get('horizon_s', 3),
+                capacity=cfg.get('max_group_robots', 5))
+        signature = (choice.action, choice.client, choice.target_go)
+        if signature != self.coverage_candidate:
+            self.coverage_candidate, self.coverage_candidate_since = signature, now
+            return
+        if (choice.action == 'HOLD' or
+                now - self.coverage_candidate_since < cfg.get('stable_s', 5)):
+            return
+        if choice.action == 'PROMOTE':
+            if not self.transport.freeze(choice.client):
+                self.transport.unfreeze(choice.client)
+                return
+            self.role_outbound = {
+                'action': 'PROMOTE', 'phase': 'PREPARE',
+                'tx': self.factory.create(choice.client, 'HOLD',
+                                          state.group_id, state.epoch).transaction_id,
+                'client': choice.client, 'old_group': state.group_id,
+                'old_epoch': state.epoch, 'follower': choice.follower,
+                'lease': now_ms + 75_000}
+            self.coverage_last_action = now
+            self.log.event('COVERAGE_PROMOTE_PREPARE',
+                           client=choice.client,
+                           transaction_id=self.role_outbound['tx'],
+                           gain_m=choice.gain_m)
+            return
+        if choice.action == 'MERGE':
+            request = self.factory.create(
+                choice.target_go, 'ROLE_MERGE_REQUEST',
+                state.group_id, state.epoch,
+                {'client': self.settings.robot_id,
+                 'client_pose': list(local[self.settings.robot_id])},
+                lease_ms=120_000)
+            self.role_outbound = {
+                'action': 'MERGE', 'phase': 'REQUESTED',
+                'tx': request.transaction_id, 'request': request,
+                'target': choice.target_go, 'last_send': now,
+                'lease': request.lease_until_utc_ms}
+            self.coverage_last_action = now
+            self.log.event('COVERAGE_MERGE_REQUEST',
+                           target_go=choice.target_go,
+                           transaction_id=request.transaction_id)
+            try:
+                self.radio.send_sd(choice.target_go, request)
+            except (OSError, RuntimeError, ValueError) as exc:
+                self.log.event('COVERAGE_MERGE_SD_ERROR',
+                               reason=type(exc).__name__)
+            return
+        if choice.action != 'REASSIGN':
+            return
+        pose = local[choice.client]
+        request = self.factory.create(
+            choice.target_go, 'MOVE_REQUEST', state.group_id, state.epoch,
+            {'case': 0, 'client': choice.client,
+             'job_id': 'coverage-' + choice.client,
+             'destination': choice.target_go,
+             'old_epoch': state.epoch,
+             'earliest_utc_ms': now_ms,
+             'deadline_utc_ms': now_ms + 120_000,
+             'client_pose': list(pose),
+             'client_p2p_mac': self.client_p2p_macs.get(choice.client),
+             'persistent_go_ids': sorted(self.client_persistent_go_ids.get(
+                 choice.client, set()))}, lease_ms=60_000)
+        m = {'tx': request.transaction_id, 'request': request,
+             'client': choice.client, 'source': choice.client,
+             'job_id': request.payload['job_id'], 'target': choice.target_go,
+             'old_group': state.group_id, 'old_epoch': state.epoch,
+             'deadline': request.payload['deadline_utc_ms'],
+             'phase': 'REQUESTED', 'last_send': now, 'case': 0,
+             'destination': choice.target_go}
+        with self.move_lock:
+            if (self.move_outbound or self.reverse_requests or self.role_outbound or
+                    self.membership.get().group_id != state.group_id):
+                return
+            self.move_outbound = m
+        self.coverage_last_action = now
+        self.log.event('COVERAGE_REASSIGN_REQUEST', client=choice.client,
+                       target_go=choice.target_go, gain_m=choice.gain_m,
+                       transaction_id=m['tx'])
+        try:
+            self.radio.send_sd(choice.target_go, request)
+        except (OSError, RuntimeError, ValueError) as exc:
+            self.log.event('COVERAGE_REASSIGN_SD_ERROR',
+                           transaction_id=m['tx'], reason=type(exc).__name__)
 
     def _send_custody_job(self, job_id, relay, tx, target_go, target_epoch):
         try:
@@ -420,11 +973,8 @@ class Agent(Node):
             self.stop_requested = True
 
     def _mobility_tick(self):
-        self._refresh_tf_pose()
-        if not self.pose_state.covariance_current(15):
-            self._request_nomotion_pose()
-        if self.nav_goal is None and not self.pose_state.trustworthy():
-            self._request_nomotion_pose()
+        if not experiment_active(self):
+            return
         if not self.pose_state.trustworthy():
             if self.nav_goal is not None:
                 self.nav_goal.cancel_goal_async()
@@ -537,9 +1087,14 @@ class Agent(Node):
             handle = future.result()
         except Exception as exc:
             self.log.event('NAV2_GOAL_ERROR', reason=type(exc).__name__)
+            self.next_waypoint_at = time.monotonic() + self.settings.arena['rest_interval_s']
             return
         if not handle.accepted:
             self.log.event('NAV2_GOAL_REJECTED')
+            # A Nav2 action server may be discoverable while its lifecycle is
+            # still inactive. Retry after the normal pause rather than holding
+            # for the full in-flight waypoint timeout.
+            self.next_waypoint_at = time.monotonic() + self.settings.arena['rest_interval_s']
             return
         if not self.pose_state.trustworthy() or not self.arena.valid(self.pose_state.pose):
             handle.cancel_goal_async()
@@ -575,6 +1130,8 @@ class Agent(Node):
             choices = [trial_destination]
         scripted_released = 0
         while not self.stop_event.is_set():
+            if not self.experiment_started.wait(0.2):
+                continue
             if scripted and scripted_released >= len(scripted):
                 return
             delay = (float(cfg.get('trial_initial_delay_s', 10))
@@ -730,6 +1287,11 @@ class Agent(Node):
             self.log.event('ROSTER_LEARNED_FROM_SD', source=message.src,
                            group_id=message.group_id,
                            members=message.payload.get('members', []))
+            if (self.startup_gate.get('enabled') and message.kind == 'GO_HELLO' and
+                    message.src == self.startup_gate.get('observer_go_id') and
+                    type(message.payload.get('observer_ready')) is bool):
+                self.startup_remote_observer = (
+                    message.payload['observer_ready'], message.lease_until_utc_ms)
         if message.kind == 'GO_HELLO' and self.membership.get().role == 'GO':
             state = self.membership.get()
             lease_ms = max(60_000, int((self.settings.runtime['radio']['sd_timeout_s']
@@ -739,6 +1301,12 @@ class Agent(Node):
                                        self._go_hello_payload(),
                                        transaction_id=message.transaction_id,
                                        lease_ms=lease_ms)
+        if self.settings.runtime['features'].get('role_change'):
+            if message.kind == 'ROLE_MERGE_REQUEST':
+                return self._merge_request_rx(message)
+            if message.kind in ('ROLE_MERGE_ACCEPT', 'ROLE_MERGE_DENY'):
+                self._merge_response_rx(message)
+                return None
         if not self.settings.runtime['features']['move']:
             return None
         if message.kind == 'MOVE_REQUEST':
@@ -825,7 +1393,8 @@ class Agent(Node):
             reason = 'bounded_trial_denial'
         elif not all(isinstance(x, str) and x for x in (client, job_id, destination)):
             reason = 'invalid_request'
-        elif destination not in state.members and destination != self.settings.robot_id:
+        elif (p.get('case') != 0 and destination not in state.members and
+              destination != self.settings.robot_id):
             reason = 'destination_not_in_target_group'
         elif client in state.members or len(state.members) >= 5:
             reason = 'capacity_or_already_joined'
@@ -836,6 +1405,20 @@ class Agent(Node):
         elif not isinstance(p.get('earliest_utc_ms'), int) or \
                 p['earliest_utc_ms'] > p['deadline_utc_ms']:
             reason = 'invalid_earliest_time'
+        elif p.get('case') == 0:
+            pose = p.get('client_pose')
+            local = self._local_positions().get(self.settings.robot_id)
+            coverage = self.settings.runtime['radio'].get('virtual_coverage') or {}
+            cfg = self.settings.runtime.get('coverage_policy', {})
+            if (not self.settings.runtime['features'].get('role_change') or
+                    not safe_link(pose, local, now,
+                                  range_m=coverage.get('range_m', 6),
+                                  margin_m=cfg.get('margin_m', 0.5),
+                                  max_age_ms=int(cfg.get('max_age_s', 5) * 1000),
+                                  max_covariance=self.settings.arena[
+                                      'pose_max_covariance_xy_m2'],
+                                  horizon_s=cfg.get('horizon_s', 3))):
+                reason = 'coverage_target_unreachable_or_stale'
         elif p.get('case', 2) == 4 and (
                 not self.settings.runtime.get('features', {}).get('relay') or
                 not isinstance(p.get('source'), str) or
@@ -850,6 +1433,14 @@ class Agent(Node):
             if not reason and any(x['client'] == client and tx != message.transaction_id
                                   for tx, x in self.reservations.items()):
                 reason = 'client_already_reserved'
+            if (not reason and len(state.members) +
+                    sum(1 for tx, x in self.reservations.items()
+                        if tx != message.transaction_id and
+                        x['client'] not in state.members) +
+                    len(self.role_reservations) >=
+                    self.settings.runtime.get('coverage_policy', {}).get(
+                        'max_group_robots', 5)):
+                reason = 'capacity_reserved'
         if not reason:
             try:
                 self.radio.prepare_client_admission()
@@ -966,7 +1557,8 @@ class Agent(Node):
     def _start_reverse_offer(self, source, job, target_go, destination, state):
         """A offers its own GO as target for Client D currently in B."""
         now = int(time.time() * 1000)
-        if (len(state.members) >= 5 or
+        if (len(state.members) >= 5 or getattr(self, 'role_outbound', None) or
+                getattr(self, 'move_outbound', None) or
                 any(item['job_id'] == job['job_id']
                     for item in self.reverse_requests.values())):
             return
@@ -1110,6 +1702,8 @@ class Agent(Node):
                            reason=type(exc).__name__, detail=str(exc)[:120])
 
     def _move_tick(self):
+        if not experiment_active(self):
+            return
         now = int(time.time() * 1000)
         with self.move_lock:
             for tx, offer in list(self.reverse_requests.items()):
@@ -1224,6 +1818,8 @@ class Agent(Node):
 
     def _apply_radio_group(self, role, interface, go_mac, go_ip, ssid):
         if role == 'DISCONNECTED':
+            self.current_go_pose = None
+            self.coverage_exit_count = 0
             if self.live:
                 self.live.stop()
             self.pending_group = None
@@ -1301,7 +1897,10 @@ class Agent(Node):
                                                     'relay') else None,
                                                 custody_admission=self._custody_admission
                                                 if self.settings.runtime.get('features', {}).get(
-                                                    'relay') else None)
+                                                    'relay') else None,
+                                                go_pose_provider=self._go_pose_for_status,
+                                                payload_allowed=self._coverage_data_allowed,
+                                                startup_ready_provider=self.experiment_started.is_set)
                 self.transport.start()
             except (OSError, RuntimeError) as exc:
                 self.transport = None
@@ -1422,6 +2021,10 @@ class Agent(Node):
             if self.move_outbound and self.move_outbound['target'] == peer and \
                     self.move_outbound['phase'] == 'REQUESTED':
                 continue
+            if (self.role_outbound and self.role_outbound['action'] == 'MERGE' and
+                    self.role_outbound['target'] == peer and
+                    self.role_outbound['phase'] == 'REQUESTED'):
+                continue
             lease_ms = max(60_000, int((self.settings.runtime['radio']['sd_timeout_s']
                                         + 20) * 1000))
             msg = self.factory.create(peer, 'GO_HELLO', state.group_id,
@@ -1470,9 +2073,12 @@ class Agent(Node):
                                  'target_go': record.target_go})
             try:
                 move_ack = (self.move_client['tx'] if self.move_client and
-                            self.move_client['phase'] == 'PERMITTED' else None)
+                            self.move_client['phase'] == 'PERMITTED' else
+                            self.role_client['tx'] if self.role_client and
+                            self.role_client['phase'] == 'READY' else None)
                 pose = None
-                if (self.settings.runtime.get('features', {}).get('relay') and
+                if ((self.settings.runtime.get('features', {}).get('relay') or
+                     self.settings.runtime['radio'].get('virtual_coverage')) and
                         self.pose_state and self.pose_state.trustworthy()):
                     x, y = self.pose_state.pose
                     vx, vy = self.pose_state.velocity
@@ -1493,6 +2099,24 @@ class Agent(Node):
                 self.log.event('STATUS_SEND_FAILED', reason=type(exc).__name__)
 
     def _client_status_reply(self, reply):
+        if getattr(self, 'startup_gate', {}).get('enabled') and reply.get('ok'):
+            state = self.membership.get()
+            if state.role == 'CLIENT' and reply.get('group_id') == state.group_id:
+                self.startup_go_ready = (state.group_id,
+                                         frozenset(reply.get('members', [])),
+                                         reply.get('startup_ready') is True,
+                                         time.monotonic())
+        if reply.get('ok') and self.settings.runtime.get('radio', {}).get('virtual_coverage'):
+            state = self.membership.get()
+            pose = reply.get('go_pose')
+            if (state.role == 'CLIENT' and isinstance(pose, (list, tuple)) and
+                    len(pose) >= 4 and all(type(v) in (int, float) and
+                    math.isfinite(v) for v in pose[:4]) and pose[3] >= 0):
+                self.current_go_pose = (state.go_id, tuple(pose[:4]))
+                self.known_go_poses[state.go_id] = tuple(pose[:4])
+                self._virtual_coverage_tick()
+                if self.radio and self.radio.range_scan_active:
+                    return
         if not self.settings.runtime['features']['move'] or not reply.get('ok'):
             return
         state = self.membership.get()
@@ -1504,11 +2128,19 @@ class Agent(Node):
                 c['phase'] = 'VERIFIED'
                 self.log.event('MOVE_APP_VERIFY', transaction_id=c['tx'],
                                target_go=c['target'], group_id=state.group_id)
+                if c.get('case') == 0:
+                    self.log.event('COVERAGE_REASSIGN_COMPLETE',
+                                   transaction_id=c['tx'], target_go=c['target'])
+                    self.move_client = None
             return
         control = reply.get('move')
         if not isinstance(control, dict) or state.role != 'CLIENT':
             return
         now = int(time.time() * 1000)
+        if (self.settings.runtime['features'].get('role_change') and
+                control.get('type') in ('ROLE_PREPARE', 'ROLE_COMMIT')):
+            self._role_client_control(control, state, now)
+            return
         if control.get('type') == 'CUSTODY_PREPARE':
             if (not self.settings.runtime.get('features', {}).get('relay') or
                     state.go_id != control.get('old_go') or
@@ -1560,7 +2192,9 @@ class Agent(Node):
                 control.get('case') == 3 and
                 isinstance(control.get('source'), str) and
                 not self.pending_jobs and not self.custody.active())
-            if not local_job and not relay_job and not reverse_job:
+            coverage_idle = bool(control.get('case') == 0 and
+                                 not self.pending_jobs and not self.custody.active())
+            if not local_job and not relay_job and not reverse_job and not coverage_idle:
                 self.log.event('MOVE_PERMIT_REJECTED', reason='job_absent')
                 return
             if c is None:
@@ -1630,7 +2264,8 @@ class Agent(Node):
                 len(persistent_go_ids) <= len(self.settings.robots) and
                 all(isinstance(rid, str) for rid in persistent_go_ids)):
             self.client_persistent_go_ids[source] = set(persistent_go_ids)
-        if pose is not None and self.settings.runtime.get('features', {}).get('relay'):
+        if pose is not None and (self.settings.runtime.get('features', {}).get('relay') or
+                                 self.settings.runtime['radio'].get('virtual_coverage')):
             now_ms = int(time.time() * 1000)
             if (not isinstance(pose, list) or len(pose) not in (4, 6) or
                     any(type(v) not in (int, float) or not math.isfinite(v)
@@ -1643,6 +2278,19 @@ class Agent(Node):
         self.log.event('CLIENT_DEMAND_RX', source=source, job_count=len(jobs),
                        digest=canonical_hash(jobs))
         state = self.membership.get()
+        if self.settings.runtime['features'].get('role_change'):
+            if (jobs and self.move_outbound and
+                    self.move_outbound.get('case') == 0 and
+                    self.move_outbound['phase'] != 'COMMITTED'):
+                m = self.move_outbound
+                self.move_outbound = None
+                if self.transport:
+                    self.transport.unfreeze(m['client'])
+                self.log.event('COVERAGE_REASSIGN_HOLD',
+                               transaction_id=m['tx'], reason='demand_priority')
+            role_control = self._role_status_rx(source, jobs, move_ack, state)
+            if role_control:
+                return role_control
         if self.settings.runtime['features']['move']:
             with self.move_lock:
                 match = next(((tx, item) for tx, item in self.reservations.items()
@@ -1697,7 +2345,8 @@ class Agent(Node):
                                target_go=choice.target_go)
                 if choice.case == 3:
                     if (self.settings.runtime['features']['move'] and
-                            not self.move_outbound and self.radio):
+                            not self.move_outbound and not self.role_outbound and
+                            self.radio):
                         self._start_reverse_offer(source, job, target,
                                                   job['destination'], state)
                     continue
@@ -1709,7 +2358,8 @@ class Agent(Node):
             relay_case = bool(choice and choice.case == 4)
             if (self.settings.runtime['features']['move'] and
                     decision.action == 'MOVE_CANDIDATE' and
-                    self.move_outbound is None and self.radio and
+                    self.move_outbound is None and self.role_outbound is None and
+                    self.radio and
                     state.role == 'GO' and mover in state.members and
                     self.radio.role == 'GO'):
                 if relay_case and (not isinstance(job.get('sha256'), str) or
@@ -1795,6 +2445,11 @@ class Agent(Node):
                 if any(j.get('kind') != 'custody' for j in jobs):
                     self.log.event('MOVE_HOLD', transaction_id=m['tx'],
                                    reason='destination_has_own_job')
+                    return None
+            elif m.get('case') == 0:
+                if jobs or self.custody.active():
+                    self.log.event('COVERAGE_DEFER', reason='client_has_data',
+                                   client=source)
                     return None
             elif not any(j['job_id'] == m['job_id'] for j in jobs):
                 self.log.event('MOVE_HOLD', transaction_id=m['tx'], reason='job_gone')
@@ -1884,6 +2539,70 @@ class Agent(Node):
         if health['disk_free_bytes'] < 100_000_000:
             self.log.fail('disk_free_below_100MB')
             self.get_logger().error('DPGR disk low: refusing new jobs')
+
+    def _startup_gate_tick(self):
+        """Start when this robot meets the configured WFD readiness gate."""
+        if self.experiment_started.is_set() or self.stop_requested:
+            return
+        cfg = self.startup_gate
+        now = time.monotonic()
+        if now - self.startup_wait_since >= cfg['max_wait_s']:
+            self.log.event('STARTUP_GROUP_TIMEOUT', waited_s=round(now-self.startup_wait_since, 1))
+            self.stop_requested = True
+            return
+        state = self.membership.get()
+        if cfg.get('mode') == 'local_initial_group':
+            ready = initial_group_ready(
+                self.settings.robot_id, self.settings.robot.get('initial_go_id'),
+                state, self.radio, self.transport, self.startup_go_ready, now,
+                {row['robot_id'] for row in self.settings.robots},
+                self.initial_groups)
+        elif cfg.get('mode') == 'local_wfd':
+            ready = local_wfd_ready(self.settings.robot_id,
+                                    self.settings.robot.get('initial_go_id'),
+                                    state, self.radio, self.transport,
+                                    self.startup_go_ready, now,
+                                    {row['robot_id'] for row in self.settings.robots})
+        else:
+            observer_go = cfg.get('observer_go_id')
+            if (observer_go == self.settings.robot_id and
+                    now - self.startup_observer_checked_at >= 3):
+                self.startup_observer_checked_at = now
+                self.startup_observer_ready = bool(self.live and self.live.observer_present())
+            if state.role == 'GO':
+                ready = go_has_full_network(self.settings.robot_id, state,
+                                            self.roster, self.initial_groups,
+                                            int(time.time() * 1000))
+                if observer_go == self.settings.robot_id:
+                    ready = ready and self.startup_observer_ready
+                elif observer_go:
+                    remote = self.startup_remote_observer
+                    ready = bool(ready and remote and remote[0] and
+                                 remote[1] > int(time.time() * 1000))
+            elif state.role == 'CLIENT':
+                expected_go = self.settings.robot.get('initial_go_id')
+                ack = self.startup_go_ready
+                ready = bool(expected_go in self.initial_groups and
+                             state.go_id == expected_go and ack and
+                             ack[0] == state.group_id and ack[2] and
+                             now - ack[3] <= 8 and
+                             self.initial_groups[expected_go].issubset(ack[1]))
+            else:
+                ready = False
+        if not ready:
+            self.startup_candidate_since = None
+            return
+        if self.startup_candidate_since is None:
+            self.startup_candidate_since = now
+            return
+        if now - self.startup_candidate_since < cfg['stable_s']:
+            return
+        self.experiment_started.set()
+        self.log.event('STARTUP_GROUPS_READY', waited_s=round(now-self.startup_wait_since, 1),
+                       gate_mode=cfg.get('mode'),
+                       role=state.role, group_id=state.group_id,
+                       local_members=sorted(state.members))
+        self.create_timer(float(self.settings.runtime['run_duration_s']), self._finish_run)
 
     def _finish_run(self):
         if self.run_finished:

@@ -124,7 +124,8 @@ def stop_pilot(run_id):
     stop()
 
 
-def start_client(run_id, go_id, duration, discovery, frequency, manual_stop=False):
+def start_client(run_id, go_id, duration, discovery, frequency,
+                 manual_stop=False, default_tx_power=False):
     if os.geteuid() != 0:
         raise RuntimeError('start-client requires sudo')
     if not re.fullmatch(r'[A-Za-z0-9_-]{1,48}', run_id):
@@ -153,6 +154,15 @@ def start_client(run_id, go_id, duration, discovery, frequency, manual_stop=Fals
             '--timer-property=AccuracySec=1s', '/usr/bin/python3', str(SOURCE), 'stop')
         if run('systemctl', 'is-active', unit + '-restore.timer', check=False) != 'active':
             raise RuntimeError('independent WFD restore timer did not arm')
+        if default_tx_power:
+            run('iw', 'phy', 'phy0', 'set', 'txpower', 'auto')
+            power = re.search(r'(?m)^\s*txpower\s+([0-9]+(?:\.[0-9]+)?)\s+dBm\s*$',
+                              run('iw', 'dev', 'wlan0', 'info'))
+            if not power:
+                raise RuntimeError('Pi5 automatic TX power readback unavailable')
+            state['tx_power_mode'] = 'auto'
+            state['tx_power_observed_dbm'] = float(power.group(1))
+            STATE.write_text(json.dumps(state, indent=2) + '\n')
         wpa('wlan0', 'disconnect')
         wpa('p2p-dev-wlan0', 'set', 'device_name', device_name(run_id, 'P3'))
         address = discover_go(name, discovery, frequency)
@@ -193,6 +203,7 @@ def main():
     start.add_argument('--manual-stop', action='store_true')
     start.add_argument('--discovery-s', type=int, default=65)
     start.add_argument('--frequency-mhz', type=int, default=5200)
+    start.add_argument('--default-tx-power', action='store_true')
     sub.add_parser('stop')
     stop_cmd = sub.add_parser('stop-pilot')
     stop_cmd.add_argument('--run-id', required=True)
@@ -204,7 +215,8 @@ def main():
         if not 10 <= args.discovery_s <= 180:
             parser.error('discovery-s must be 10..180')
         start_client(args.run_id, args.go_id, args.duration_s,
-                     args.discovery_s, args.frequency_mhz, args.manual_stop)
+                     args.discovery_s, args.frequency_mhz, args.manual_stop,
+                     args.default_tx_power)
     elif args.action in ('stop', 'stop-pilot'):
         if os.geteuid() != 0:
             parser.error('stop requires sudo')
