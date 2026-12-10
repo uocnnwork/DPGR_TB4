@@ -1,4 +1,4 @@
 /.agents
 /.codex
 /.pytest_cache
-/.taskResult
+/taskResult
