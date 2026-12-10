@@ -2,10 +2,12 @@
 import threading
 import time
 import unittest
-from unittest.mock import Mock
+from unittest.mock import Mock, patch
 from pathlib import Path
 import sys
 import hashlib
+import socket
+import tempfile
 from types import SimpleNamespace
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -18,6 +20,143 @@ from dpgr_tb4.protocol import MessageFactory, ReplayGuard
 
 
 class MoveSafetyTest(unittest.TestCase):
+    def test_go_wakes_client_over_local_group_socket(self):
+        with tempfile.TemporaryDirectory() as folder:
+            with socket.socket() as probe:
+                probe.bind(('127.0.0.1', 0))
+                port = probe.getsockname()[1]
+            addresses = {'R1': '127.0.0.1', 'R2': '127.0.0.2'}
+            memberships = {}
+            for rid, role in (('R1', 'GO'), ('R2', 'CLIENT')):
+                memberships[rid] = Membership()
+                memberships[rid].set(GroupSnapshot(
+                    role, 'group-a', 1, 'R1', addresses['R1'], dict(addresses)))
+            wake = threading.Event()
+            with patch('dpgr_tb4.transport.interface_has_address', return_value=True):
+                go = ImageTransport('R1', 'run', 'lo', addresses['R1'], port,
+                                    Path(folder) / 'go', memberships['R1'], Mock())
+                client = ImageTransport('R2', 'run', 'lo', addresses['R2'], port,
+                                        Path(folder) / 'client', memberships['R2'],
+                                        Mock(), on_status_wake=wake.set)
+                try:
+                    go.start()
+                    client.start()
+                    go.send_status_wake('R2', 'tx1')
+                    self.assertTrue(wake.wait(1.0))
+                finally:
+                    client.stop()
+                    go.stop()
+
+    def test_status_wake_is_only_a_hint_from_current_go(self):
+        transport = ImageTransport.__new__(ImageTransport)
+        transport.membership = Membership()
+        transport.membership.set(GroupSnapshot('CLIENT', 'group-a', 2,
+                                               'R2', '10.77.1.1',
+                                               {'R2': '10.77.1.1', 'R5': '10.77.1.6'}))
+        transport.robot_id = 'R5'
+        transport.telemetry = Mock()
+        transport.on_status_wake = Mock()
+        header = {'type': 'STATUS_WAKE', 'group_id': 'group-a',
+                  'source': 'R2', 'target': 'R5', 'wake_id': 'tx1'}
+        self.assertEqual(transport._status_wake(header, '10.77.1.1'),
+                         {'ok': True, 'type': 'STATUS_WAKE_ACK',
+                          'wake_id': 'tx1'})
+        transport.on_status_wake.assert_called_once_with()
+        for bad_header, bad_ip in ((dict(header, source='R1'), '10.77.1.1'),
+                                   (dict(header, group_id='old'), '10.77.1.1'),
+                                   (header, '10.77.1.9')):
+            with self.assertRaisesRegex(ValueError, 'current GO group'):
+                transport._status_wake(bad_header, bad_ip)
+        transport.on_status_wake.assert_called_once_with()
+
+    def test_wake_triggers_ros_guard_but_not_after_stop(self):
+        fake = SimpleNamespace(stop_event=threading.Event(), status_guard=Mock())
+        Agent._wake_status(fake)
+        fake.status_guard.trigger.assert_called_once_with()
+        fake.stop_event.set()
+        Agent._wake_status(fake)
+        fake.status_guard.trigger.assert_called_once_with()
+
+    def test_verified_station_departure_releases_member_without_three_ticks(self):
+        membership = Membership()
+        membership.set(GroupSnapshot('GO', 'group-a', 1, 'R1', '10.77.1.1',
+                                     {'R1': '10.77.1.1', 'R2': '10.77.1.2'}))
+        fake = SimpleNamespace(membership=membership,
+                               settings=SimpleNamespace(robot_id='R1'),
+                               station_lock=threading.Lock(),
+                               station_left_macs={'02:aa:bb:cc:dd:ee'},
+                               member_station_macs={'R2': '02:aa:bb:cc:dd:ee'},
+                               member_misses={}, client_status={}, log=Mock(),
+                               move_guard=Mock(),
+                               _member_admission=lambda *_: False)
+        Agent._membership_tick(fake)
+        self.assertNotIn('R2', membership.get().members)
+        fake.move_guard.trigger.assert_called_once_with()
+
+    def test_unrelated_station_departure_cannot_remove_member(self):
+        membership = Membership()
+        membership.set(GroupSnapshot('GO', 'group-a', 1, 'R1', '10.77.1.1',
+                                     {'R1': '10.77.1.1', 'R2': '10.77.1.2'}))
+        fake = SimpleNamespace(membership=membership,
+                               settings=SimpleNamespace(robot_id='R1'),
+                               station_lock=threading.Lock(),
+                               station_left_macs={'02:aa:bb:cc:dd:ff'},
+                               member_station_macs={'R2': '02:aa:bb:cc:dd:ee'},
+                               member_misses={}, client_status={}, log=Mock(),
+                               move_guard=Mock(),
+                               _member_admission=lambda *_: False)
+        Agent._membership_tick(fake)
+        self.assertIn('R2', membership.get().members)
+        self.assertEqual(fake.member_misses['R2'], 1)
+        fake.move_guard.trigger.assert_not_called()
+
+    def test_discovery_requests_hello_only_for_unknown_destination(self):
+        membership = Membership()
+        membership.set(GroupSnapshot('GO', 'group-a', 1, 'R1', '10.77.1.1',
+                                     {'R1': '10.77.1.1', 'R2': '10.77.1.2'}))
+        fake = SimpleNamespace(membership=membership,
+                               settings=SimpleNamespace(robot_id='R1'),
+                               pending_lock=threading.RLock(),
+                               pending_jobs={'j1': SimpleNamespace(destination='R5')},
+                               client_status={},
+                               roster=SimpleNamespace(owner=lambda *_: None),
+                               _request_hello_on_demand=Mock())
+        Agent._go_discovered(fake, 'R4')
+        fake._request_hello_on_demand.assert_called_once_with('R4')
+        fake.roster.owner = lambda *_: ('R4', 'group-b')
+        Agent._go_discovered(fake, 'R4')
+        fake._request_hello_on_demand.assert_called_once_with('R4')
+
+    def test_sd_timeout_wakes_retry_without_waiting_for_move_timer(self):
+        outbound = {'tx': 'tx1', 'target': 'R4', 'phase': 'REQUESTED',
+                    'last_send': time.monotonic()}
+        fake = SimpleNamespace(move_lock=threading.RLock(),
+                               move_outbound=outbound, recent_moves={},
+                               move_guard=Mock(), stop_event=threading.Event())
+        Agent._sd_timeout(fake, 'R4', 'MOVE_REQUEST', 'tx1')
+        self.assertEqual(outbound['last_send'], 0.0)
+        fake.move_guard.trigger.assert_called_once_with()
+
+    def test_remote_roster_update_wakes_only_affected_client(self):
+        membership = Membership()
+        membership.set(GroupSnapshot('GO', 'local', 1, 'R1', '10.77.1.1',
+                                     {'R1': '10.77.1.1', 'R2': '10.77.1.2',
+                                      'R3': '10.77.1.3'}))
+        fake = SimpleNamespace(membership=membership,
+                               delivery_wake=threading.Event(),
+                               client_status={
+                                   'R2': (time.time_ns(), [{'job_id': 'j2',
+                                                            'destination': 'R5'}]),
+                                   'R3': (time.time_ns(), [{'job_id': 'j3',
+                                                            'destination': 'R4'}])},
+                               _send_status_wake=Mock())
+        hello = SimpleNamespace(src='R5', transaction_id='hello1',
+                                payload={'members': []})
+        Agent._roster_updated(fake, hello)
+        self.assertTrue(fake.delivery_wake.is_set())
+        fake._send_status_wake.assert_called_once_with(
+            'R2', 'hello1', 'remote_roster_updated')
+
     def test_late_sd_accept_is_rejected_before_agent_callback(self):
         message = MessageFactory('run', 'R1').create(
             'R2', 'MOVE_ACCEPT', 'target', 1,

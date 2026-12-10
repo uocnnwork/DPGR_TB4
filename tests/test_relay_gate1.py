@@ -173,7 +173,7 @@ class RelayGate1Test(unittest.TestCase):
                             membership=b_member, radio=b_radio,
                             transport=Mock(), factory=MessageFactory('run1', 'B'),
                             move_outbound=None, move_lock=threading.RLock(),
-                            log=Log())
+                            log=Log(), _wake_move_client=Mock())
         job = {'job_id': 'j123', 'deadline_utc_ns': (now + 180_000) * 1_000_000}
         Agent._start_reverse_offer(a, 'S', job, 'B', 'D', a_state)
         request = a_radio.send_sd.call_args.args[1]
@@ -185,6 +185,7 @@ class RelayGate1Test(unittest.TestCase):
         self.assertEqual(b.move_outbound['phase'], 'ADMITTED')
         self.assertEqual(b.move_outbound['case'], 3)
         self.assertEqual(b.move_outbound['target'], 'A')
+        b._wake_move_client.assert_called_once_with('D', request.transaction_id)
 
     def test_auditor_rejects_destination_receipt_without_custody(self):
         digest = 'a' * 64

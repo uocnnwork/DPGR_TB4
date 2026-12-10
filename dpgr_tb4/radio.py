@@ -166,10 +166,14 @@ class WpaControl:
 class RadioOwner:
     """Only this object may issue P2P control commands for the agent process."""
     def __init__(self, settings, telemetry, on_sd_message, on_group_event=None,
-                 can_join_go=None):
+                 can_join_go=None, on_go_discovered=None,
+                 on_station_left=None, on_sd_timeout=None):
         self.settings, self.log, self.on_sd_message = settings, telemetry, on_sd_message
         self.on_group_event = on_group_event
         self.can_join_go = can_join_go
+        self.on_go_discovered = on_go_discovered
+        self.on_station_left = on_station_left
+        self.on_sd_timeout = on_sd_timeout
         self.run_id, self.robot_id = settings.run_id, settings.robot_id
         self.cfg = settings.runtime['radio']
         self.command = self.events = self.group_events = None
@@ -321,8 +325,14 @@ class RadioOwner:
                 invitation_eligible and client_id and
                 isinstance(device_mac, str) and MAC.fullmatch(device_mac) and
                 lease_until_utc_ms):
+            existing = self.pending_invitations.get(client_id)
+            if (existing and existing['mac'] == device_mac.lower() and
+                    existing['lease'] == int(lease_until_utc_ms)):
+                return
             self.pending_invitations[client_id] = {
-                'mac': device_mac.lower(), 'due': time.monotonic() + 2,
+                # INVITE_READY is sent only after the old GO observes departure.
+                # The radio loop can issue the invitation on its next pass.
+                'mac': device_mac.lower(), 'due': time.monotonic(),
                 'attempts': 0, 'lease': int(lease_until_utc_ms),
                 'local_deadline': time.monotonic() + 12}
             self.log.event('WFD_INVITATION_SCHEDULED', client=client_id,
@@ -641,10 +651,33 @@ class RadioOwner:
         if not peer_mac:
             raise RuntimeError('target GO not discovered directly')
         with self.command_lock:
-            if any(pending[1].dst == peer_id for pending in self.pending.values()):
+            existing = [(tx, pending) for tx, pending in self.pending.items()
+                        if pending[1].dst == peer_id]
+            if (message.kind != 'GO_HELLO' and existing and
+                    all(pending[1].kind == 'GO_HELLO' for _, pending in existing)):
+                # A periodic HELLO must not hold a MOVE transaction until its
+                # full SD timeout. A late HELLO answer is safely unmatched.
+                for old_tx, (handle, old_message, _) in existing:
+                    self.pending.pop(old_tx, None)
+                    if handle:
+                        try:
+                            self.command.request('P2P_SERV_DISC_CANCEL_REQ ' + handle)
+                        except TimeoutError:
+                            # A late cancel reply must not be mistaken for the
+                            # control reply of the new MOVE/INVITE request.
+                            self.command.close()
+                            self.command = WpaControl(self.control_directory,
+                                                      self.cfg['p2p_device'])
+                        except (OSError, RuntimeError):
+                            pass
+                    self.log.event('SD_HELLO_PREEMPTED', peer=peer_id,
+                                   message_id=old_message.transaction_id,
+                                   by_kind=message.kind)
+                existing = []
+            if existing:
                 self.log.event('SD_DEFERRED', peer=peer_id,
-                               reason='prior_request_pending')
-                return
+                               reason='prior_request_pending', kind=message.kind)
+                return False
             free = None
             for offset in range(1, 256):
                 candidate = (self.next_transaction + offset - 1) % 255 + 1
@@ -683,6 +716,7 @@ class RadioOwner:
                        transaction=tx, bytes=len(wire) // 2,
                        peer_received=False, message_id=message.transaction_id,
                        kind=message.kind)
+        return True
 
     def _loop(self):
         # The Pi metadata pilot staggered discovery windows by node identity.
@@ -871,16 +905,26 @@ class RadioOwner:
                                    reason=type(exc).__name__)
             for tx, (handle, msg, started) in list(self.pending.items()):
                 if now - started > self.cfg['sd_timeout_s']:
-                    self.pending.pop(tx, None)
-                    if handle:
-                        try:
-                            with self.command_lock:
+                    with self.command_lock:
+                        current = self.pending.get(tx)
+                        if current is None or current[2] != started:
+                            continue
+                        self.pending.pop(tx, None)
+                        if handle:
+                            try:
                                 self.command.request('P2P_SERV_DISC_CANCEL_REQ ' + handle)
-                        except (OSError, RuntimeError, TimeoutError):
-                            pass
+                            except TimeoutError:
+                                self.command.close()
+                                self.command = WpaControl(self.control_directory,
+                                                          self.cfg['p2p_device'])
+                            except (OSError, RuntimeError):
+                                pass
                     self.log.event('SD_TIMEOUT', transaction=tx,
                                    message_id=msg.transaction_id,
                                    peer=msg.dst, kind=msg.kind)
+                    if self.on_sd_timeout:
+                        self.on_sd_timeout(msg.dst, msg.kind,
+                                           msg.transaction_id)
 
     def _handle(self, raw):
         if raw.startswith('P2P-GROUP-STARTED '):
@@ -1024,8 +1068,11 @@ class RadioOwner:
             return
         if raw.startswith('AP-STA-DISCONNECTED '):
             mac = raw.split()[1].lower()
+            was_associated = mac in self.associated_macs
             self.associated_macs.discard(mac)
             self.log.event('WFD_STATION_LEFT', station_mac=mac)
+            if was_associated and self.on_station_left:
+                self.on_station_left(mac)
             if self.role == 'GO' and self.private:
                 # A GO must remain joinable after any client departure,
                 # including recovery and bounded calibration without MOVE.
@@ -1057,6 +1104,8 @@ class RadioOwner:
                         aliases.add(event_mac)
                     self.log.event('GO_DISCOVERED', peer=robot['robot_id'],
                                    p2p_device_mac=mac.group(1).lower())
+                    if self.on_go_discovered:
+                        self.on_go_discovered(robot['robot_id'])
                     range_candidate = (
                         self.range_scan_active and
                         (robot['robot_id'] != self.range_excluded_go or
@@ -1186,11 +1235,14 @@ class RadioOwner:
             hello_ack = decode_hello_ack(wire)
             if hello_ack is not None:
                 ack_tx, ack_id = hello_ack
-                pending = self.pending.get(ack_tx)
-                if (pending and pending[1].kind == 'GO_HELLO' and
-                        pending[1].dst == peer_id and
-                        pending[1].transaction_id == ack_id):
-                    self.pending.pop(ack_tx)
+                with self.command_lock:
+                    pending = self.pending.get(ack_tx)
+                    matched = bool(pending and pending[1].kind == 'GO_HELLO' and
+                                   pending[1].dst == peer_id and
+                                   pending[1].transaction_id == ack_id)
+                    if matched:
+                        self.pending.pop(ack_tx)
+                if matched:
                     self.log.event('SD_RX', peer=peer_id, kind='GO_HELLO',
                                    transaction=ack_tx, bytes=len(wire) // 2,
                                    outcome='accepted', message_id=ack_id,
@@ -1235,14 +1287,17 @@ class RadioOwner:
                             self.command.close()
                             self.command = WpaControl(self.control_directory,
                                                       self.cfg['p2p_device'])
-                    pending_tx = next((key for key, item in self.pending.items()
-                                       if item[1].transaction_id == mirror_of and
-                                       item[1].dst == peer_id and
-                                       expected_response(item[1].kind, message.kind)),
-                                      None)
-                    if (outcome == 'accepted' and pending_tx is not None and
-                            mirror_of == message.transaction_id):
-                        pending = self.pending.pop(pending_tx)
+                    with self.command_lock:
+                        pending_tx = next((key for key, item in self.pending.items()
+                                           if item[1].transaction_id == mirror_of and
+                                           item[1].dst == peer_id and
+                                           expected_response(item[1].kind, message.kind)),
+                                          None)
+                        matched = bool(outcome == 'accepted' and
+                                       pending_tx is not None and
+                                       mirror_of == message.transaction_id)
+                        pending = self.pending.pop(pending_tx) if matched else None
+                    if matched:
                         clean = replace(message, payload={
                             k: v for k, v in message.payload.items()
                             if k != '_sd_mirror_of'})
@@ -1333,14 +1388,18 @@ class RadioOwner:
                                    message_id=message.transaction_id,
                                    reason=outcome)
                     continue
-                pending = self.pending.get(tx)
-                if (not pending or pending[1].transaction_id != message.transaction_id or
-                        pending[1].dst != peer_id or
-                        not expected_response(pending[1].kind, message.kind)):
+                with self.command_lock:
+                    pending = self.pending.get(tx)
+                    matched = bool(pending and
+                                   pending[1].transaction_id == message.transaction_id and
+                                   pending[1].dst == peer_id and
+                                   expected_response(pending[1].kind, message.kind))
+                    if matched:
+                        self.pending.pop(tx)
+                if not matched:
                     self.log.event('SD_RESPONSE_UNMATCHED', peer=peer_id,
                                    transaction=tx)
                     continue
-                self.pending.pop(tx)
                 self.log.event('SD_RESPONSE_MATCHED', peer=peer_id,
                                transaction=tx,
                                message_id=message.transaction_id,

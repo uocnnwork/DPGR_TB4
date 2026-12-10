@@ -156,6 +156,17 @@ class InvitationRejoinTest(unittest.TestCase):
         radio._handle('AP-STA-DISCONNECTED 02:aa:bb:cc:dd:ee')
         self.assertIsNotNone(radio.wps_rearm_due)
 
+    def test_only_observed_station_departure_wakes_agent(self):
+        radio = self.make_radio()
+        radio.role = 'GO'
+        radio.on_station_left = Mock()
+        mac = '02:aa:bb:cc:dd:ee'
+        radio._handle('AP-STA-DISCONNECTED ' + mac)
+        radio.on_station_left.assert_not_called()
+        radio.associated_macs.add(mac)
+        radio._handle('AP-STA-DISCONNECTED ' + mac)
+        radio.on_station_left.assert_called_once_with(mac)
+
     def test_target_invites_only_with_profile_and_valid_address(self):
         radio = self.make_radio()
         radio.role = 'GO'
@@ -169,8 +180,13 @@ class InvitationRejoinTest(unittest.TestCase):
         radio.schedule_invitation('R3', '02:aa:bb:cc:dd:ee', True, lease)
         self.assertEqual(radio.pending_invitations['R3']['mac'],
                          '02:aa:bb:cc:dd:ee')
+        self.assertLessEqual(radio.pending_invitations['R3']['due'],
+                             time.monotonic())
         self.assertGreater(radio.pending_invitations['R3']['local_deadline'],
                            time.monotonic())
+        first_window = radio.pending_invitations['R3']
+        radio.schedule_invitation('R3', '02:aa:bb:cc:dd:ee', True, lease)
+        self.assertIs(radio.pending_invitations['R3'], first_window)
         radio.admission_verified('R3')
         self.assertFalse(radio.pending_invitations)
 
@@ -255,6 +271,10 @@ class InvitationRejoinTest(unittest.TestCase):
             'B', 'INVITE_READY', 'group-c', 1, {'client': 'R'},
             transaction_id='tx')
         self.assertIsNone(Agent._invite_ready_rx(fake, wrong))
+        radio.schedule_invitation.assert_not_called()
+        fake.reservations['tx']['app_verified'] = True
+        self.assertEqual(Agent._invite_ready_rx(fake, ready).kind,
+                         'INVITE_READY')
         radio.schedule_invitation.assert_not_called()
 
 

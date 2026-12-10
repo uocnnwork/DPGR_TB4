@@ -1,0 +1,448 @@
+{
+  "run_id": "four-smoke-20261209-182626",
+  "robots": [
+    "R1",
+    "R2",
+    "R4",
+    "R5"
+  ],
+  "manifest": {
+    "schema_version": 1,
+    "experiment_id": "dpgr_tb4_five",
+    "software": {
+      "ros_distro": "jazzy",
+      "dpgr_revision": null,
+      "turtlebot4_image": null
+    },
+    "robots": [
+      {
+        "robot_id": "R1",
+        "hostname": "turtlebot4",
+        "ssh_user": "ubuntu",
+        "serial": "1000000034433c48",
+        "initial_role": "GO",
+        "management_ip": "10.11.57.171",
+        "wfd_interface": "wlan0",
+        "radio_phy": "phy0",
+        "radio_driver": "brcmfmac",
+        "ros_domain_id": 0,
+        "rmw_implementation": "rmw_cyclonedds_cpp",
+        "os_release": "Ubuntu 24.04.1 LTS",
+        "turtlebot4_setup_package": "2.0.2",
+        "camera_topic": "/robot1/oakd/rgb/preview/image_raw",
+        "camera_type": "sensor_msgs/msg/Image",
+        "camera_qos": "reliable",
+        "nav2_action": null,
+        "pose_frame": null,
+        "pose_topic": null,
+        "battery_topic": "/robot1/battery_state"
+      },
+      {
+        "robot_id": "R2",
+        "hostname": "turtlebot4",
+        "ssh_user": "ubuntu",
+        "serial": "100000007cf13c87",
+        "initial_role": "GO",
+        "management_ip": "10.11.57.172",
+        "wfd_interface": "wlan0",
+        "radio_phy": "phy0",
+        "radio_driver": "brcmfmac",
+        "ros_domain_id": 0,
+        "rmw_implementation": "rmw_cyclonedds_cpp",
+        "os_release": "Ubuntu 24.04.1 LTS",
+        "turtlebot4_setup_package": "2.0.2",
+        "camera_topic": "/robot2/oakd/rgb/preview/image_raw",
+        "camera_type": "sensor_msgs/msg/Image",
+        "camera_qos": "reliable",
+        "nav2_action": null,
+        "pose_frame": null,
+        "pose_topic": null,
+        "battery_topic": "/robot2/battery_state"
+      },
+      {
+        "robot_id": "R4",
+        "hostname": "turtlebot4",
+        "ssh_user": "ubuntu",
+        "serial": "100000006fcd8c34",
+        "initial_role": "CLIENT",
+        "initial_go_id": "R1",
+        "management_ip": "10.11.57.174",
+        "wfd_interface": "wlan0",
+        "radio_phy": "phy0",
+        "radio_driver": "brcmfmac",
+        "ros_domain_id": 0,
+        "rmw_implementation": "rmw_cyclonedds_cpp",
+        "os_release": "Ubuntu 24.04.2 LTS",
+        "turtlebot4_setup_package": "2.0.3",
+        "camera_topic": "/robot4/oakd/rgb/preview/image_raw",
+        "camera_type": "sensor_msgs/msg/Image",
+        "camera_qos": "reliable",
+        "nav2_action": null,
+        "pose_frame": null,
+        "pose_topic": null,
+        "battery_topic": "/robot4/battery_state"
+      },
+      {
+        "robot_id": "R5",
+        "hostname": "turtlebot4",
+        "ssh_user": "ubuntu",
+        "serial": "100000009477a2e3",
+        "initial_role": "CLIENT",
+        "initial_go_id": "R2",
+        "management_ip": "10.11.57.175",
+        "wfd_interface": "wlan0",
+        "radio_phy": "phy0",
+        "radio_driver": "brcmfmac",
+        "ros_domain_id": 0,
+        "rmw_implementation": "rmw_cyclonedds_cpp",
+        "os_release": "Ubuntu 24.04.2 LTS",
+        "turtlebot4_setup_package": "2.0.3",
+        "camera_topic": "/robot5/oakd/rgb/preview/image_raw",
+        "camera_type": "sensor_msgs/msg/Image",
+        "camera_qos": "reliable",
+        "nav2_action": null,
+        "pose_frame": null,
+        "pose_topic": null,
+        "battery_topic": "/robot5/battery_state"
+      }
+    ]
+  },
+  "runtimes": {
+    "R1": {
+      "features": {
+        "mobility": false,
+        "move": false,
+        "relay": false,
+        "role_change": false
+      },
+      "heartbeat_period_s": 5,
+      "job": {
+        "deadline_s": 90,
+        "enabled": true,
+        "jpeg_quality": 80,
+        "max_frame_age_s": 0.5,
+        "max_image_bytes": 5000000,
+        "mean_interval_s": 20,
+        "payload_mode": "synthetic",
+        "synthetic_payload_bytes": 16384,
+        "trial_destination": "R4"
+      },
+      "live": {
+        "enabled": false,
+        "fps": 2,
+        "jpeg_quality": 65,
+        "native_jpeg": false,
+        "pi5_port": 8088,
+        "pi5_wfd_ip": "10.77.1.100",
+        "port": 42372,
+        "raw_transport": false,
+        "token_file": "~/DPGR_TB4/state/pi5-live-token",
+        "width": 480
+      },
+      "log_root": "~/DPGR_TB4/logs",
+      "radio": {
+        "auto_form_initial_group": true,
+        "control_directory": "/run/wpa_supplicant",
+        "cross_run_no_pbc": false,
+        "cross_run_profile_enabled": true,
+        "discovery_mode": "channel_hint",
+        "enabled": true,
+        "frequency_mhz": 5200,
+        "go_sd_holdoff_s": 45,
+        "initial_join_invitation_required": false,
+        "invitation_rejoin_enabled": true,
+        "link_min_rssi_dbm": null,
+        "link_retry_cooldown_s": 45,
+        "link_rssi_period_s": 2,
+        "mode": "private",
+        "p2p_device": "p2p-dev-wlan0",
+        "sd_find_period_s": 20,
+        "sd_max_payload_bytes": 768,
+        "sd_mirror_response": false,
+        "sd_short_hello_ack": false,
+        "sd_timeout_s": 35,
+        "tx_power_dbm": null
+      },
+      "relay": {
+        "min_time_budget_s": 45,
+        "position_max_age_s": 5,
+        "radio_range_m": 6,
+        "safety_margin_m": 0.5,
+        "trial_force_case4": false
+      },
+      "run_duration_s": 180,
+      "safety": {
+        "motion_verified": false,
+        "restore_audit_path": "~/DPGR_TB4/state/f2-3-restore-audit.json"
+      },
+      "schema_version": 1,
+      "spool_root": "~/DPGR_TB4/spool",
+      "startup_gate": {
+        "enabled": true,
+        "max_wait_s": 120,
+        "mode": "local_initial_group",
+        "stable_s": 1
+      },
+      "transport": {
+        "bind_address": "auto",
+        "bind_interface": "auto",
+        "enabled": true,
+        "max_payload_bytes": 5000000,
+        "socket_timeout_s": 15,
+        "tcp_port": 42371
+      }
+    },
+    "R2": {
+      "features": {
+        "mobility": false,
+        "move": false,
+        "relay": false,
+        "role_change": false
+      },
+      "heartbeat_period_s": 5,
+      "job": {
+        "deadline_s": 90,
+        "enabled": true,
+        "jpeg_quality": 80,
+        "max_frame_age_s": 0.5,
+        "max_image_bytes": 5000000,
+        "mean_interval_s": 20,
+        "payload_mode": "synthetic",
+        "synthetic_payload_bytes": 16384,
+        "trial_destination": "R5"
+      },
+      "live": {
+        "enabled": false,
+        "fps": 2,
+        "jpeg_quality": 65,
+        "native_jpeg": false,
+        "pi5_port": 8088,
+        "pi5_wfd_ip": "10.77.1.100",
+        "port": 42372,
+        "raw_transport": false,
+        "token_file": "~/DPGR_TB4/state/pi5-live-token",
+        "width": 480
+      },
+      "log_root": "~/DPGR_TB4/logs",
+      "radio": {
+        "auto_form_initial_group": true,
+        "control_directory": "/run/wpa_supplicant",
+        "cross_run_no_pbc": false,
+        "cross_run_profile_enabled": true,
+        "discovery_mode": "channel_hint",
+        "enabled": true,
+        "frequency_mhz": 5200,
+        "go_sd_holdoff_s": 45,
+        "initial_join_invitation_required": false,
+        "invitation_rejoin_enabled": true,
+        "link_min_rssi_dbm": null,
+        "link_retry_cooldown_s": 45,
+        "link_rssi_period_s": 2,
+        "mode": "private",
+        "p2p_device": "p2p-dev-wlan0",
+        "sd_find_period_s": 20,
+        "sd_max_payload_bytes": 768,
+        "sd_mirror_response": false,
+        "sd_short_hello_ack": false,
+        "sd_timeout_s": 35,
+        "tx_power_dbm": null
+      },
+      "relay": {
+        "min_time_budget_s": 45,
+        "position_max_age_s": 5,
+        "radio_range_m": 6,
+        "safety_margin_m": 0.5,
+        "trial_force_case4": false
+      },
+      "run_duration_s": 180,
+      "safety": {
+        "motion_verified": false,
+        "restore_audit_path": "~/DPGR_TB4/state/f2-3-restore-audit.json"
+      },
+      "schema_version": 1,
+      "spool_root": "~/DPGR_TB4/spool",
+      "startup_gate": {
+        "enabled": true,
+        "max_wait_s": 120,
+        "mode": "local_initial_group",
+        "stable_s": 1
+      },
+      "transport": {
+        "bind_address": "auto",
+        "bind_interface": "auto",
+        "enabled": true,
+        "max_payload_bytes": 5000000,
+        "socket_timeout_s": 15,
+        "tcp_port": 42371
+      }
+    },
+    "R4": {
+      "features": {
+        "mobility": false,
+        "move": false,
+        "relay": false,
+        "role_change": false
+      },
+      "heartbeat_period_s": 5,
+      "job": {
+        "deadline_s": 90,
+        "enabled": true,
+        "jpeg_quality": 80,
+        "max_frame_age_s": 0.5,
+        "max_image_bytes": 5000000,
+        "mean_interval_s": 20,
+        "payload_mode": "synthetic",
+        "synthetic_payload_bytes": 16384,
+        "trial_destination": "R1"
+      },
+      "live": {
+        "enabled": false,
+        "fps": 2,
+        "jpeg_quality": 65,
+        "native_jpeg": false,
+        "pi5_port": 8088,
+        "pi5_wfd_ip": "10.77.1.100",
+        "port": 42372,
+        "raw_transport": false,
+        "token_file": "~/DPGR_TB4/state/pi5-live-token",
+        "width": 480
+      },
+      "log_root": "~/DPGR_TB4/logs",
+      "radio": {
+        "auto_form_initial_group": true,
+        "control_directory": "/run/wpa_supplicant",
+        "cross_run_no_pbc": false,
+        "cross_run_profile_enabled": true,
+        "discovery_mode": "channel_hint",
+        "enabled": true,
+        "frequency_mhz": 5200,
+        "go_sd_holdoff_s": 45,
+        "initial_join_invitation_required": false,
+        "invitation_rejoin_enabled": true,
+        "link_min_rssi_dbm": null,
+        "link_retry_cooldown_s": 45,
+        "link_rssi_period_s": 2,
+        "mode": "private",
+        "p2p_device": "p2p-dev-wlan0",
+        "sd_find_period_s": 20,
+        "sd_max_payload_bytes": 768,
+        "sd_mirror_response": false,
+        "sd_short_hello_ack": false,
+        "sd_timeout_s": 35,
+        "tx_power_dbm": null
+      },
+      "relay": {
+        "min_time_budget_s": 45,
+        "position_max_age_s": 5,
+        "radio_range_m": 6,
+        "safety_margin_m": 0.5,
+        "trial_force_case4": false
+      },
+      "run_duration_s": 180,
+      "safety": {
+        "motion_verified": false,
+        "restore_audit_path": "~/DPGR_TB4/state/f2-3-restore-audit.json"
+      },
+      "schema_version": 1,
+      "spool_root": "~/DPGR_TB4/spool",
+      "startup_gate": {
+        "enabled": true,
+        "max_wait_s": 120,
+        "mode": "local_initial_group",
+        "stable_s": 1
+      },
+      "transport": {
+        "bind_address": "auto",
+        "bind_interface": "auto",
+        "enabled": true,
+        "max_payload_bytes": 5000000,
+        "socket_timeout_s": 15,
+        "tcp_port": 42371
+      }
+    },
+    "R5": {
+      "features": {
+        "mobility": false,
+        "move": false,
+        "relay": false,
+        "role_change": false
+      },
+      "heartbeat_period_s": 5,
+      "job": {
+        "deadline_s": 90,
+        "enabled": true,
+        "jpeg_quality": 80,
+        "max_frame_age_s": 0.5,
+        "max_image_bytes": 5000000,
+        "mean_interval_s": 20,
+        "payload_mode": "synthetic",
+        "synthetic_payload_bytes": 16384,
+        "trial_destination": "R2"
+      },
+      "live": {
+        "enabled": false,
+        "fps": 2,
+        "jpeg_quality": 65,
+        "native_jpeg": false,
+        "pi5_port": 8088,
+        "pi5_wfd_ip": "10.77.1.100",
+        "port": 42372,
+        "raw_transport": false,
+        "token_file": "~/DPGR_TB4/state/pi5-live-token",
+        "width": 480
+      },
+      "log_root": "~/DPGR_TB4/logs",
+      "radio": {
+        "auto_form_initial_group": true,
+        "control_directory": "/run/wpa_supplicant",
+        "cross_run_no_pbc": false,
+        "cross_run_profile_enabled": true,
+        "discovery_mode": "channel_hint",
+        "enabled": true,
+        "frequency_mhz": 5200,
+        "go_sd_holdoff_s": 45,
+        "initial_join_invitation_required": false,
+        "invitation_rejoin_enabled": true,
+        "link_min_rssi_dbm": null,
+        "link_retry_cooldown_s": 45,
+        "link_rssi_period_s": 2,
+        "mode": "private",
+        "p2p_device": "p2p-dev-wlan0",
+        "sd_find_period_s": 20,
+        "sd_max_payload_bytes": 768,
+        "sd_mirror_response": false,
+        "sd_short_hello_ack": false,
+        "sd_timeout_s": 35,
+        "tx_power_dbm": null
+      },
+      "relay": {
+        "min_time_budget_s": 45,
+        "position_max_age_s": 5,
+        "radio_range_m": 6,
+        "safety_margin_m": 0.5,
+        "trial_force_case4": false
+      },
+      "run_duration_s": 180,
+      "safety": {
+        "motion_verified": false,
+        "restore_audit_path": "~/DPGR_TB4/state/f2-3-restore-audit.json"
+      },
+      "schema_version": 1,
+      "spool_root": "~/DPGR_TB4/spool",
+      "startup_gate": {
+        "enabled": true,
+        "max_wait_s": 120,
+        "mode": "local_initial_group",
+        "stable_s": 1
+      },
+      "transport": {
+        "bind_address": "auto",
+        "bind_interface": "auto",
+        "enabled": true,
+        "max_payload_bytes": 5000000,
+        "socket_timeout_s": 15,
+        "tcp_port": 42371
+      }
+    }
+  }
+}

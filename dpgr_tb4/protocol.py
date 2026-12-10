@@ -3,6 +3,7 @@ from dataclasses import dataclass, asdict
 from collections import OrderedDict
 import json
 import secrets
+import threading
 import time
 
 
@@ -89,15 +90,17 @@ class MessageFactory:
     def __init__(self, run_id, robot_id):
         self.run_id, self.robot_id = run_id, robot_id
         self.boot_id, self.seq = secrets.token_hex(8), 0
+        self._lock = threading.Lock()
 
     def create(self, dst, kind, group_id, group_epoch, payload=None,
                transaction_id=None, lease_ms=30_000):
-        self.seq += 1
-        now = int(time.time() * 1000)
-        return Envelope(1, self.run_id, self.robot_id, dst, self.boot_id,
-                        self.seq, kind, group_id, group_epoch,
-                        transaction_id or secrets.token_hex(8), now + lease_ms,
-                        now, payload or {})
+        with self._lock:
+            self.seq += 1
+            now = int(time.time() * 1000)
+            return Envelope(1, self.run_id, self.robot_id, dst, self.boot_id,
+                            self.seq, kind, group_id, group_epoch,
+                            transaction_id or secrets.token_hex(8), now + lease_ms,
+                            now, payload or {})
 
 
 class RosterCache:

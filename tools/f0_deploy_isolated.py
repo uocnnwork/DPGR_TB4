@@ -76,6 +76,17 @@ def main():
         filename=f'source-{digest[:12]}.tar.gz'
         for ip in a.ips:
             target=f'{a.user}@{ip}'
+            # Reimaged robots do not yet have the project staging directory.
+            rc,output=authenticated(['ssh',*opts,target,
+                'mkdir -p "$HOME/DPGR_TB4/tmp" "$HOME/DPGR_TB4/src" '
+                '"$HOME/DPGR_TB4/config" "$HOME/DPGR_TB4/state" '
+                '"$HOME/DPGR_TB4/logs" "$HOME/DPGR_TB4/spool"'],password)
+            if rc != 0:
+                result={'ip':ip,'archive_sha256':digest,'deployed':False,
+                        'remote_root':'~/DPGR_TB4/src/DPGR_TB4','detail':output}
+                (a.out/(ip+'.json')).write_text(json.dumps(result,indent=2)+'\n')
+                print(ip,'FAILED',output[-200:],flush=True)
+                continue
             scp=['scp',*opts,str(archive),f'{target}:DPGR_TB4/tmp/{filename}']
             rc,output=authenticated(scp,password)
             if rc==0:

@@ -1,0 +1,16 @@
+{
+  "run_id": "reimage-smoke-20261209-174255",
+  "mode": "reimage_stationary_synthetic",
+  "code_sha256": "02ecf988eeaebe2426b579db163558638344d2aa9bb62e5c50f5e0596b099eda",
+  "runtime_sha256": {
+    "R1": "5febc19424bf5fd935744252f35f3bbae4320d8f0b70cd583be3b64da282b79f",
+    "R2": "591ba15e488d0eb7f12834103680495f2aa62e74e7824d624f9bb8af808f5c67",
+    "R4": "613266a7165210c52115bd97fa4deff2efb012b323a8f4da9594f93873b648ae"
+  },
+  "robots": {
+    "R4": {
+      "rc": 0,
+      "out": "\rubuntu@10.11.57.174's  \r\n{\"robot_id\": \"R4\", \"code_sha256\": \"02ecf988eeaebe2426b579db163558638344d2aa9bb62e5c50f5e0596b099eda\", \"runtime_sha256\": \"613266a7165210c52115bd97fa4deff2efb012b323a8f4da9594f93873b648ae\", \"baseline\": \"/home/ubuntu/DPGR_TB4/state/reimage-smoke-20261209-174255-R4.json\"}\r\n"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "R1": {
+    "rc": 0,
+    "remote": {
+      "events.jsonl": "d735050eb04e95950021aaf4e59d7655eb2d0cba749d76ad9ae6e7b5ede98dca"
+    },
+    "local": {
+      "events.jsonl": "d735050eb04e95950021aaf4e59d7655eb2d0cba749d76ad9ae6e7b5ede98dca"
+    },
+    "verified": true
+  },
+  "R2": {
+    "rc": 0,
+    "remote": {
+      "events.jsonl": "2b77aa579d99124127dfef17124a6b54052936e789a9ae85648ef39eb3204f16"
+    },
+    "local": {
+      "events.jsonl": "2b77aa579d99124127dfef17124a6b54052936e789a9ae85648ef39eb3204f16"
+    },
+    "verified": true
+  },
+  "R4": {
+    "rc": 0,
+    "remote": {
+      "events.jsonl": "c091997ddf77198f4f5718028e45d8f69b01383a6e847c670385158061c0ed93"
+    },
+    "local": {
+      "events.jsonl": "c091997ddf77198f4f5718028e45d8f69b01383a6e847c670385158061c0ed93"
+    },
+    "verified": true
+  }
+}

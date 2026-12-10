@@ -86,16 +86,29 @@ class Agent(Node):
         self.factory = MessageFactory(s.run_id, s.robot_id)
         self.roster = RosterCache()
         self.stop_event = threading.Event()
+        self.status_guard = None
+        self.status_followup_timer = None
+        self.delivery_wake = threading.Event()
         self.pending_lock = threading.RLock()
         self.pending_jobs = {}
         self.job_decisions = {}
         self.client_status = {}
+        self.last_demand_hello = {}
+        self.hello_lock = threading.Lock()
         self.client_p2p_macs = {}
         self.client_persistent_go_ids = {}
         self.member_misses = {}
+        self.member_station_macs = {}
+        self.station_left_macs = set()
+        self.station_lock = threading.Lock()
+        self.membership_guard = None
+        self.move_guard = None
+        self.network_guard = None
+        self.radio_group_guard = None
         self.move_lock = threading.RLock()
         self.move_outbound = None
         self.move_client = None
+        self.move_permit_blocked = None
         self.reservations = {}
         self.recent_moves = {}
         self.reverse_requests = {}
@@ -191,19 +204,30 @@ class Agent(Node):
 
         t = s.runtime['transport']
         if t['enabled']:
-            self.create_timer(2.0, self._network_tick)
+            self.create_timer(0.5, self._network_tick)
+            self.network_guard = self.create_guard_condition(self._network_tick)
             self.create_timer(2.0, self._membership_tick)
+            self.membership_guard = self.create_guard_condition(self._membership_tick)
             self.create_timer(3.0, self._status_tick)
+            # Trigger the same callback from WFD events without waiting for
+            # its fallback timer. The ROS executor keeps agent state serial.
+            self.status_guard = self.create_guard_condition(self._status_tick)
             if s.runtime['features']['move']:
                 self.create_timer(2.0, self._move_tick)
+                self.move_guard = self.create_guard_condition(self._move_tick)
             if s.runtime['features'].get('role_change'):
                 self.create_timer(5.0, self._coverage_tick)
 
         if s.runtime['radio']['enabled']:
             self.radio = RadioOwner(s, self.log, self._sd_rx, self._radio_group,
-                                    can_join_go=self._coverage_candidate_allowed)
+                                    can_join_go=self._coverage_candidate_allowed,
+                                    on_go_discovered=self._go_discovered,
+                                    on_station_left=self._station_left,
+                                    on_sd_timeout=self._sd_timeout)
             self.radio.start()
             self.create_timer(0.5, self._drain_radio_groups)
+            self.radio_group_guard = self.create_guard_condition(
+                self._drain_radio_groups)
             if s.runtime['radio'].get('virtual_coverage'):
                 self.create_timer(2.0, self._virtual_coverage_tick)
             self.create_timer(15.0, self._sd_tick)
@@ -1184,6 +1208,8 @@ class Agent(Node):
                                deadline_utc_ns=job.deadline_utc_ns,
                                payload_kind=('binary' if cfg.get('payload_mode') ==
                                              'synthetic' else 'jpeg'))
+                self._wake_status()
+                self.delivery_wake.set()
                 if scripted:
                     scripted_released += 1
                 if cfg.get('single_shot'):
@@ -1195,7 +1221,16 @@ class Agent(Node):
         # Pending jobs survive HOLD and are retried after membership changes.
         # This loop is separate from ROS callbacks and demand generation so a
         # slow WFD socket cannot block pose, safety or creation of new jobs.
-        while not self.stop_event.wait(2):
+        while not self.stop_event.is_set():
+            wake = getattr(self, 'delivery_wake', None)
+            if wake is None:  # Older isolated trial harnesses use only stop_event.
+                if self.stop_event.wait(2):
+                    return
+            else:
+                wake.wait(2)
+                wake.clear()
+                if self.stop_event.is_set():
+                    return
             with self.pending_lock:
                 jobs = list(self.pending_jobs.values())
             for job in jobs:
@@ -1287,6 +1322,7 @@ class Agent(Node):
             self.log.event('ROSTER_LEARNED_FROM_SD', source=message.src,
                            group_id=message.group_id,
                            members=message.payload.get('members', []))
+            self._roster_updated(message)
             if (self.startup_gate.get('enabled') and message.kind == 'GO_HELLO' and
                     message.src == self.startup_gate.get('observer_go_id') and
                     type(message.payload.get('observer_ready')) is bool):
@@ -1313,7 +1349,17 @@ class Agent(Node):
             return self._move_request_rx(message)
         if message.kind == 'INVITE_READY':
             if message.payload.get('accepted') is True:
-                self.log.event('WFD_INVITATION_READY_ACK',
+                with self.move_lock:
+                    item = self.recent_moves.get(message.transaction_id)
+                    if item is None and self.move_outbound and \
+                            self.move_outbound['tx'] == message.transaction_id:
+                        item = self.move_outbound
+                    matched = bool(item and item['target'] == message.src and
+                                   item.get('invitation_ready_sent'))
+                    if matched:
+                        item['invitation_ready_ack'] = True
+                self.log.event('WFD_INVITATION_READY_ACK' if matched else
+                               'WFD_INVITATION_READY_ACK_IGNORED',
                                transaction_id=message.transaction_id)
                 return None
             return self._invite_ready_rx(message)
@@ -1365,9 +1411,14 @@ class Agent(Node):
             self.log.event('WFD_INVITATION_READY_REJECTED',
                            transaction_id=message.transaction_id)
             return None
-        self.radio.schedule_invitation(
-            item['client'], item.get('client_p2p_mac'),
-            item.get('invitation_eligible', False), item['lease'])
+        if item.get('app_verified') or item['client'] in state.members:
+            self.log.event('WFD_INVITATION_READY_ALREADY_JOINED',
+                           transaction_id=message.transaction_id,
+                           client=item['client'])
+        else:
+            self.radio.schedule_invitation(
+                item['client'], item.get('client_p2p_mac'),
+                item.get('invitation_eligible', False), item['lease'])
         self.log.event('WFD_INVITATION_READY_RX',
                        transaction_id=message.transaction_id,
                        client=item['client'])
@@ -1542,6 +1593,7 @@ class Agent(Node):
         self.log.event('MOVE_ACCEPTED', transaction_id=m['tx'],
                        client=client, target_go=message.src,
                        lease_until_utc_ms=m['lease'])
+        self._wake_move_client(client, m['tx'])
         return self.factory.create(message.src, 'MOVE_ACCEPT',
                                    state.group_id, state.epoch,
                                    {'client': client, 'job_id': job_id,
@@ -1658,6 +1710,7 @@ class Agent(Node):
             self.log.event('MOVE_ACCEPTED', transaction_id=m['tx'],
                            client=m['client'], target_go=m['target'],
                            lease_until_utc_ms=m['lease'])
+            self._wake_move_client(m['client'], m['tx'])
             if m.get('case') == 4 and m.get('source') == self.settings.robot_id:
                 key = (m['job_id'], m['tx'])
                 if key not in self.custody_inflight:
@@ -1671,6 +1724,91 @@ class Agent(Node):
                 m['contention_started'] = True
                 threading.Thread(target=self._f3_2_contention_image,
                                  args=(m['client'], m['tx']), daemon=True).start()
+
+    def _wake_move_client(self, client, transaction_id):
+        """Hint the current Client over WFD; STATUS still performs every safety check."""
+        with self.move_lock:
+            m = self.move_outbound
+            if (not m or m['tx'] != transaction_id or m['client'] != client or
+                    m['phase'] != 'ADMITTED' or not self.transport):
+                return
+        self._send_status_wake(client, transaction_id, 'move_accepted_or_drained')
+
+    def _send_status_wake(self, client, wake_id, reason):
+        transport = self.transport
+        if not transport:
+            return
+
+        def send():
+            try:
+                transport.send_status_wake(client, wake_id)
+            except (OSError, RuntimeError, ValueError, TimeoutError) as exc:
+                self.log.event('STATUS_WAKE_FAILED', wake_id=wake_id,
+                               client=client, trigger=reason,
+                               reason=type(exc).__name__)
+
+        threading.Thread(target=send, daemon=True).start()
+
+    def _roster_updated(self, message):
+        if self.membership.get().role != 'GO':
+            return
+        self.delivery_wake.set()
+        remote = set(message.payload.get('members', [])) | {message.src}
+        state = self.membership.get()
+        for client, (_, jobs) in list(self.client_status.items()):
+            if client not in state.members:
+                continue
+            if any(job.get('destination') in remote for job in jobs
+                   if job.get('kind') != 'custody'):
+                self._send_status_wake(client, message.transaction_id,
+                                       'remote_roster_updated')
+
+    def _go_discovered(self, peer):
+        state = self.membership.get()
+        if state.role != 'GO':
+            return
+        with self.pending_lock:
+            own = list(self.pending_jobs.values())
+        reported = [job for _, jobs in list(self.client_status.values())
+                    for job in jobs if job.get('kind') != 'custody']
+        destinations = [job.destination for job in own] + [
+            job.get('destination') for job in reported]
+        if any(destination and destination not in state.members and
+               destination != self.settings.robot_id and
+               self.roster.owner(destination, int(time.time() * 1000)) is None
+               for destination in destinations):
+            self._request_hello_on_demand(peer)
+
+    def _request_hello_on_demand(self, peer=None):
+        if not self.radio:
+            return
+        peers = [peer] if peer else list(self.radio.peers)
+        now = time.monotonic()
+        due = []
+        with self.hello_lock:
+            for target in peers:
+                if now - self.last_demand_hello.get(target, float('-inf')) >= 5.0:
+                    self.last_demand_hello[target] = now
+                    due.append(target)
+        for target in due:
+            self.log.event('GO_HELLO_DEMAND_TRIGGERED', peer=target)
+            threading.Thread(target=self._send_hello, args=(target,),
+                             daemon=True).start()
+
+    def _move_member_idle(self, client):
+        with self.move_lock:
+            m = self.move_outbound
+            tx = m['tx'] if m and m['client'] == client and m['phase'] == 'ADMITTED' else None
+        if tx:
+            self._wake_move_client(client, tx)
+
+    def _local_transfer_idle(self):
+        if self.move_permit_blocked:
+            self._wake_status()
+
+    def _wake_status(self):
+        if self.status_guard and not self.stop_event.is_set():
+            self.status_guard.trigger()
 
     def _f3_2_contention_image(self, client, tx):
         """Bounded camera-image injection for the stationary F3.2 contention trial."""
@@ -1719,6 +1857,7 @@ class Agent(Node):
                          now >= m['deadline'] or state.group_id != m['old_group'] or
                          m['client'] not in state.members)
                 if stale or m['phase'] == 'DENIED':
+                    retain_outbound = False
                     if self.transport:
                         self.transport.unfreeze(m['client'])
                     if stale and m['phase'] == 'ADMITTED':
@@ -1728,30 +1867,44 @@ class Agent(Node):
                     if m['phase'] == 'COMMITTED' and m['client'] not in state.members:
                         if (self.radio and
                                 not m.get('invitation_ready_sent') and
-                                now < m.get('lease', 0)):
+                                now < min(m.get('lease', 0), m['deadline'])):
                             ready = self.factory.create(
                                 m['target'], 'INVITE_READY', m['old_group'],
                                 m['old_epoch'], {'client': m['client']},
                                 transaction_id=m['tx'],
                                 lease_ms=max(1, m['lease'] - now))
                             try:
-                                self.radio.send_sd(m['target'], ready)
-                                m['invitation_ready_sent'] = True
-                                self.log.event('WFD_INVITATION_READY_SENT',
-                                               transaction_id=m['tx'],
-                                               client=m['client'])
+                                scheduled = self.radio.send_sd(m['target'], ready)
+                                if scheduled is not False:
+                                    m['invitation_ready_sent'] = True
+                                    m['invitation_ready_last_send'] = time.monotonic()
+                                    m['invitation_ready_attempts'] = 1
+                                    self.log.event('WFD_INVITATION_READY_SENT',
+                                                   transaction_id=m['tx'],
+                                                   client=m['client'])
+                                else:
+                                    self.log.event('WFD_INVITATION_READY_DEFERRED',
+                                                   transaction_id=m['tx'],
+                                                   client=m['client'])
                             except (OSError, RuntimeError, ValueError) as exc:
                                 self.log.event('WFD_INVITATION_READY_SEND_ERROR',
                                                transaction_id=m['tx'],
                                                reason=type(exc).__name__)
-                        self.recent_moves[m['tx']] = m
-                        self.log.event('MOVE_OLD_GROUP_RELEASED', transaction_id=m['tx'],
-                                       client=m['client'])
+                        if (m.get('invitation_ready_sent') or
+                                now >= min(m.get('lease', 0), m['deadline'])):
+                            self.recent_moves[m['tx']] = m
+                            self.log.event('MOVE_OLD_GROUP_RELEASED', transaction_id=m['tx'],
+                                           client=m['client'])
+                        else:
+                            # Keep the transaction for another bounded attempt.
+                            # send_sd can defer while another request owns this GO.
+                            retain_outbound = True
                     else:
                         self.log.event('MOVE_HOLD', transaction_id=m['tx'],
                                        reason='expired_or_member_left' if stale
                                        else 'target_denied')
-                    self.move_outbound = None
+                    if not retain_outbound:
+                        self.move_outbound = None
                 elif m['phase'] == 'REQUESTED' and time.monotonic() - m['last_send'] > 8:
                     m['last_send'] = time.monotonic()
                     if m['request'].lease_until_utc_ms <= now + 25_000:
@@ -1792,6 +1945,32 @@ class Agent(Node):
                     self.log.event('MOVE_ROLLBACK_COMPLETE', transaction_id=c['tx'])
                     self.move_client = None
             if self.radio and self.membership.get().role == 'GO':
+                for tx, item in list(getattr(self, 'recent_moves', {}).items()):
+                    if now >= item.get('lease', 0):
+                        self.recent_moves.pop(tx, None)
+                        continue
+                    if (now >= item['deadline'] or
+                            item.get('invitation_ready_ack') or
+                            not item.get('invitation_ready_sent') or
+                            item.get('invitation_ready_attempts', 0) >= 3 or
+                            time.monotonic() - item.get('invitation_ready_last_send', 0) < 5):
+                        continue
+                    ready = self.factory.create(
+                        item['target'], 'INVITE_READY', item['old_group'],
+                        item['old_epoch'], {'client': item['client']},
+                        transaction_id=tx,
+                        lease_ms=max(1, item['lease'] - now))
+                    try:
+                        if self.radio.send_sd(item['target'], ready) is not False:
+                            item['invitation_ready_last_send'] = time.monotonic()
+                            item['invitation_ready_attempts'] += 1
+                            self.log.event('WFD_INVITATION_READY_RETRY',
+                                           transaction_id=tx,
+                                           attempt=item['invitation_ready_attempts'])
+                    except (OSError, RuntimeError, ValueError) as exc:
+                        self.log.event('WFD_INVITATION_READY_SEND_ERROR',
+                                       transaction_id=tx,
+                                       reason=type(exc).__name__)
                 for tx, item in list(self.reservations.items()):
                     if (item.get('app_verified') and not item.get('post_confirmed') and
                             now < item['lease'] and
@@ -1811,6 +1990,8 @@ class Agent(Node):
 
     def _radio_group(self, role, interface, go_mac, go_ip, ssid):
         self.radio_group_events.put((role, interface, go_mac, go_ip, ssid))
+        if self.radio_group_guard and not self.stop_event.is_set():
+            self.radio_group_guard.trigger()
 
     def _drain_radio_groups(self):
         while not self.radio_group_events.empty():
@@ -1824,6 +2005,10 @@ class Agent(Node):
                 self.live.stop()
             self.pending_group = None
             self.member_misses.clear()
+            self.member_station_macs.clear()
+            with self.station_lock:
+                self.station_left_macs.clear()
+            self.client_status.clear()
             self.membership.set(GroupSnapshot('DISCONNECTED', '', 0, '', '', {}))
             if self.transport:
                 self.transport.stop()
@@ -1838,6 +2023,10 @@ class Agent(Node):
         # appear verified. Rebuild only from the new group event and interface.
         self.membership.set(GroupSnapshot('DISCONNECTED', '', 0, '', '', {}))
         self.member_misses.clear()
+        self.member_station_macs.clear()
+        with self.station_lock:
+            self.station_left_macs.clear()
+        self.client_status.clear()
         if self.transport:
             self.transport.stop()
             self.transport = None
@@ -1854,6 +2043,8 @@ class Agent(Node):
                                ip_transport=False)
             return
         self.pending_group = (role, interface, go_mac, go_ip, ssid)
+        if self.network_guard and not self.stop_event.is_set():
+            self.network_guard.trigger()
 
     def _network_tick(self):
         if self.pending_group is None:
@@ -1887,6 +2078,9 @@ class Agent(Node):
                                                 cfg['socket_timeout_s'],
                                                 member_admission=self._member_admission,
                                                 on_status=self._client_status_rx,
+                                                on_status_wake=self._wake_status,
+                                                on_member_idle=self._move_member_idle,
+                                                on_local_idle=self._local_transfer_idle,
                                                 test_drop_first_app_ack=cfg.get(
                                                     'test_drop_first_app_ack', False),
                                                 test_image_ack_delay_s=cfg.get(
@@ -1923,6 +2117,8 @@ class Agent(Node):
                                                go_id: go_ip}))
         self.log.event('GROUP_OBSERVED', role=role, group_id=group_id,
                        go_id=self.membership.get().go_id, interface=interface)
+        self._wake_status()
+        self.delivery_wake.set()
         if self.live:
             try:
                 self.live.sync(address, group_id)
@@ -1982,6 +2178,7 @@ class Agent(Node):
                         fields[3].lower() in current_stations and
                         fields[5] == self.radio.group_interface and
                         int(fields[2], 16) & 2):
+                    self.member_station_macs[robot_id] = fields[3].lower()
                     return True
             return False
         except (OSError, ValueError):
@@ -1991,6 +2188,9 @@ class Agent(Node):
         state = self.membership.get()
         if state.role != 'GO':
             return
+        with self.station_lock:
+            station_left = set(self.station_left_macs)
+            self.station_left_macs.clear()
         departed = []
         for rid, address in state.members.items():
             if rid == self.settings.robot_id:
@@ -1999,16 +2199,44 @@ class Agent(Node):
                 self.member_misses.pop(rid, None)
             else:
                 self.member_misses[rid] = self.member_misses.get(rid, 0) + 1
-                if self.member_misses[rid] >= 3:
+                if (self.member_misses[rid] >= 3 or
+                        self.member_station_macs.get(rid) in station_left):
                     departed.append(rid)
         if departed:
             for rid in departed:
                 state.members.pop(rid, None)
                 self.member_misses.pop(rid, None)
+                self.member_station_macs.pop(rid, None)
                 self.client_status.pop(rid, None)
                 self.log.event('LOCAL_MEMBER_LEFT', member_id=rid,
                                reason='association_or_wfd_neighbor_absent')
             self.membership.set(state)
+            if self.move_guard:
+                self.move_guard.trigger()
+
+    def _station_left(self, mac):
+        with self.station_lock:
+            self.station_left_macs.add(mac)
+        if self.membership_guard and not self.stop_event.is_set():
+            self.membership_guard.trigger()
+
+    def _sd_timeout(self, peer, kind, transaction_id):
+        if kind not in ('MOVE_REQUEST', 'INVITE_READY'):
+            return
+        with self.move_lock:
+            outbound = self.move_outbound
+            relevant = bool(outbound and outbound['target'] == peer and
+                            outbound['tx'] == transaction_id)
+            if relevant and kind == 'MOVE_REQUEST' and \
+                    outbound['phase'] == 'REQUESTED':
+                outbound['last_send'] = 0.0
+            if not relevant and kind == 'INVITE_READY':
+                recent = self.recent_moves.get(transaction_id)
+                relevant = bool(recent and recent['target'] == peer)
+                if relevant and not recent.get('invitation_ready_ack'):
+                    recent['invitation_ready_last_send'] = 0.0
+        if relevant and self.move_guard and not self.stop_event.is_set():
+            self.move_guard.trigger()
 
     def _sd_tick(self):
         state = self.membership.get()
@@ -2018,24 +2246,32 @@ class Agent(Node):
         if initiator and initiator != self.settings.robot_id:
             return
         for peer in list(self.radio.peers):
-            if self.move_outbound and self.move_outbound['target'] == peer and \
-                    self.move_outbound['phase'] == 'REQUESTED':
-                continue
-            if (self.role_outbound and self.role_outbound['action'] == 'MERGE' and
-                    self.role_outbound['target'] == peer and
-                    self.role_outbound['phase'] == 'REQUESTED'):
-                continue
-            lease_ms = max(60_000, int((self.settings.runtime['radio']['sd_timeout_s']
-                                        + 20) * 1000))
-            msg = self.factory.create(peer, 'GO_HELLO', state.group_id,
-                                      state.epoch,
-                                      self._go_hello_payload(),
-                                      lease_ms=lease_ms)
-            try:
-                self.radio.send_sd(peer, msg)
-            except (OSError, RuntimeError, ValueError) as exc:
-                self.log.event('SD_SEND_FAILED', peer=peer,
-                               reason=type(exc).__name__, detail=str(exc)[:120])
+            self._send_hello(peer)
+
+    def _send_hello(self, peer):
+        state = self.membership.get()
+        if not self.radio or state.role != 'GO' or peer not in self.radio.peers:
+            return
+        initiator = self.settings.runtime['radio'].get('sd_initiator_id')
+        if initiator and initiator != self.settings.robot_id:
+            return
+        if (self.move_outbound and self.move_outbound['target'] == peer and
+                self.move_outbound['phase'] == 'REQUESTED'):
+            return
+        if (self.role_outbound and self.role_outbound['action'] == 'MERGE' and
+                self.role_outbound['target'] == peer and
+                self.role_outbound['phase'] == 'REQUESTED'):
+            return
+        lease_ms = max(60_000, int((self.settings.runtime['radio']['sd_timeout_s']
+                                    + 20) * 1000))
+        msg = self.factory.create(peer, 'GO_HELLO', state.group_id,
+                                  state.epoch, self._go_hello_payload(),
+                                  lease_ms=lease_ms)
+        try:
+            self.radio.send_sd(peer, msg)
+        except (OSError, RuntimeError, ValueError) as exc:
+            self.log.event('SD_SEND_FAILED', peer=peer,
+                           reason=type(exc).__name__, detail=str(exc)[:120])
 
     def _status_tick(self):
         if not self.transport:
@@ -2128,6 +2364,8 @@ class Agent(Node):
                 c['phase'] = 'VERIFIED'
                 self.log.event('MOVE_APP_VERIFY', transaction_id=c['tx'],
                                target_go=c['target'], group_id=state.group_id)
+                if hasattr(self, 'delivery_wake'):
+                    self.delivery_wake.set()
                 if c.get('case') == 0:
                     self.log.event('COVERAGE_REASSIGN_COMPLETE',
                                    transaction_id=c['tx'], target_go=c['target'])
@@ -2208,19 +2446,32 @@ class Agent(Node):
                                 lease_until_utc_ms=control['lease'],
                                 now_utc_ms=now, join_budget_ms=35_000) != 'ACCEPTED':
                     return
-                if guard.permit(now_utc_ms=now, queue_report_utc_ms=now,
-                                inbound_active=self.transport.active_for(self.settings.robot_id) > 0,
-                                outbound_active=False,
-                                bytes_unacked=self.transport.bytes_unacked_for(
-                                    self.settings.robot_id),
-                                guard_ms=250, join_budget_ms=35_000) != 'ACCEPTED':
+                result = guard.permit(
+                    now_utc_ms=now, queue_report_utc_ms=now,
+                    inbound_active=self.transport.active_for(self.settings.robot_id) > 0,
+                    outbound_active=False,
+                    bytes_unacked=self.transport.bytes_unacked_for(self.settings.robot_id),
+                    guard_ms=250, join_budget_ms=35_000)
+                if result != 'ACCEPTED':
+                    self.move_permit_blocked = (control['tx'] if
+                                                result == 'HOLD_ACTIVE_TRANSFER' else None)
                     return
+                self.move_permit_blocked = None
                 self.move_client = {'tx': control['tx'], 'job_id': control['job_id'],
                                     'target': control['target'], 'old_go': state.go_id,
                                     'phase': 'PERMITTED', 'guard': guard,
                                     'case': control.get('case', 2)}
                 self.log.event('MOVE_PERMIT_RX', transaction_id=control['tx'],
                                target_go=control['target'], job_id=control['job_id'])
+                # The second STATUS carries the PERMIT acknowledgement as soon
+                # as the local guard interval passes, not at the next 3 s tick.
+                if getattr(self, 'status_guard', None):
+                    delay = max(0.0, (guard.permit_after_utc_ms -
+                                      int(time.time() * 1000)) / 1000) + 0.05
+                    timer = threading.Timer(delay, self._wake_status)
+                    timer.daemon = True
+                    self.status_followup_timer = timer
+                    timer.start()
         elif control.get('type') == 'COMMIT' and c and c['phase'] == 'PERMITTED':
             if control.get('tx') != c['tx'] or not self.radio:
                 return
@@ -2315,6 +2566,9 @@ class Agent(Node):
                            action=decision.action, reason=decision.reason,
                            target_go=decision.target_go,
                            detach_permitted=False)
+            if (decision.action == 'HOLD' and
+                    decision.reason == 'destination_owner_unknown_or_expired'):
+                self._request_hello_on_demand()
             choice = None
             if (self.settings.runtime.get('features', {}).get('relay') and
                     decision.target_go and state.role == 'GO' and
@@ -2636,6 +2890,9 @@ class Agent(Node):
 
     def close(self):
         self.stop_event.set()
+        self.delivery_wake.set()
+        if self.status_followup_timer:
+            self.status_followup_timer.cancel()
         if rclpy.ok():
             self._cancel_owned_goal()
         elif self.nav_goal is not None or self.nav_pending:

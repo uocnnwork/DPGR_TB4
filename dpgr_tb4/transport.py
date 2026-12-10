@@ -101,7 +101,9 @@ class ImageTransport:
                  test_drop_first_app_ack=False, test_image_ack_delay_s=0,
                  on_image_ack_sent=None, custody_store=None,
                  custody_admission=None, go_pose_provider=None,
-                 payload_allowed=None, startup_ready_provider=None):
+                 payload_allowed=None, startup_ready_provider=None,
+                 on_status_wake=None, on_member_idle=None,
+                 on_local_idle=None):
         if not interface or not bind_address:
             raise ValueError('WFD interface and address required')
         if not interface_has_address(interface, bind_address):
@@ -122,6 +124,9 @@ class ImageTransport:
         self.startup_ready_provider = startup_ready_provider
         self.payload_allowed = payload_allowed
         self.on_image_ack_sent = on_image_ack_sent
+        self.on_status_wake = on_status_wake
+        self.on_member_idle = on_member_idle
+        self.on_local_idle = on_local_idle
         self.custody_store = custody_store
         self.custody_admission = custody_admission
         self.test_drop_first_app_ack = bool(test_drop_first_app_ack)
@@ -169,6 +174,20 @@ class ImageTransport:
                 self._active_images.pop(rid)
             if not self._unacked_bytes[rid]:
                 self._unacked_bytes.pop(rid)
+
+    def _idle_frozen_members(self, participants):
+        """Caller holds _traffic_lock; callbacks run only after releasing it."""
+        return [rid for rid in participants if rid in self._frozen and
+                not self._active_images.get(rid, 0) and
+                not self._unacked_bytes.get(rid, 0)]
+
+    def _report_idle_members(self, members):
+        if self.on_member_idle:
+            for rid in members:
+                self.on_member_idle(rid)
+        if (self.on_local_idle and not self.active_for(self.robot_id) and
+                not self.bytes_unacked_for(self.robot_id)):
+            self.on_local_idle()
 
     def unfreeze(self, robot_id):
         with self._traffic_lock:
@@ -222,6 +241,8 @@ class ImageTransport:
                     raise ValueError('wrong run')
                 if header.get('type') == 'STATUS':
                     response = self._status(header, peer_ip)
+                elif header.get('type') == 'STATUS_WAKE':
+                    response = self._status_wake(header, peer_ip)
                 elif header.get('type') in ('IMAGE', 'CUSTODY'):
                     if self.payload_allowed and not self.payload_allowed(
                             header.get('source')):
@@ -264,6 +285,8 @@ class ImageTransport:
                         with self._traffic_lock:
                             self._track_image(participants, -image_bytes, -1,
                                               header.get('job_id'))
+                            idle_members = self._idle_frozen_members(participants)
+                        self._report_idle_members(idle_members)
                 else:
                     raise ValueError('unknown WFD message')
                 send_header(conn, response)
@@ -322,6 +345,40 @@ class ImageTransport:
             go_pose = self.go_pose_provider()
             if go_pose is not None:
                 response['go_pose'] = go_pose
+        return response
+
+    def _status_wake(self, header, peer_ip):
+        """A WFD-only hint to report STATUS now; it never changes membership."""
+        state = self.membership.get()
+        wake_id = header.get('wake_id')
+        if (state.role != 'CLIENT' or not state.group_id or
+                header.get('group_id') != state.group_id or
+                header.get('source') != state.go_id or
+                header.get('target') != self.robot_id or
+                peer_ip != state.go_ip or
+                not isinstance(wake_id, str) or not 1 <= len(wake_id) <= 64):
+            raise ValueError('STATUS_WAKE outside current GO group')
+        self.telemetry.event('STATUS_WAKE_RX', wake_id=wake_id,
+                             source=state.go_id)
+        if self.on_status_wake:
+            self.on_status_wake()
+        return {'ok': True, 'type': 'STATUS_WAKE_ACK', 'wake_id': wake_id}
+
+    def send_status_wake(self, client_id, wake_id):
+        state = self.membership.get()
+        address = state.members.get(client_id)
+        if (state.role != 'GO' or not state.group_id or not address or
+                client_id == self.robot_id):
+            raise ValueError('STATUS_WAKE target is not a current local Client')
+        response = self._send(address, {
+            'type': 'STATUS_WAKE', 'run_id': self.run_id,
+            'source': self.robot_id, 'target': client_id,
+            'group_id': state.group_id, 'wake_id': wake_id})
+        if (response.get('type') != 'STATUS_WAKE_ACK' or not response.get('ok') or
+                response.get('wake_id') != wake_id):
+            raise ValueError('STATUS_WAKE was not acknowledged by Client')
+        self.telemetry.event('STATUS_WAKE_TX', wake_id=wake_id,
+                             client=client_id)
         return response
 
     def _image(self, header, conn, peer_ip):
@@ -528,6 +585,9 @@ class ImageTransport:
             with self._traffic_lock:
                 self._track_image({job.source, job.destination}, -job.size_bytes, -1,
                                   job.job_id)
+                idle_members = self._idle_frozen_members(
+                    {job.source, job.destination})
+            self._report_idle_members(idle_members)
         if (reply.get('type') != 'APP_ACK' or reply.get('job_id') != job.job_id or
             reply.get('sha256') != job.sha256 or reply.get('receiver') != job.destination):
             raise ValueError('missing or invalid end-to-end APP_ACK')

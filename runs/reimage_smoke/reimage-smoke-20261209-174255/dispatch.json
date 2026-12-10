@@ -1,0 +1,20 @@
+{
+  "run_id": "reimage-smoke-20261209-174255",
+  "robots": [
+    "R1",
+    "R2",
+    "R4"
+  ],
+  "duration_s": 120,
+  "startup_wait_s": 100,
+  "payload_bytes": 16384,
+  "mobility": false,
+  "camera": false,
+  "go_ids": [
+    "R1",
+    "R2"
+  ],
+  "client_go": {
+    "R4": "R1"
+  }
+}

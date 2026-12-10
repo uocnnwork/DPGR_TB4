@@ -107,6 +107,43 @@ class F1CoreTests(unittest.TestCase):
         self.assertEqual(len(radio.pending), 1)
         self.assertIn('SD_DEFERRED', [name for name, _ in log.events])
 
+    def test_move_request_preempts_only_periodic_hello(self):
+        class Settings:
+            run_id = 'run-1'
+            robot_id = 'R1'
+            runtime = {'radio': {'sd_max_payload_bytes': 768}}
+            robots = ()
+
+        class Command:
+            def __init__(self):
+                self.calls = []
+
+            def request(self, command):
+                self.calls.append(command)
+                return 'a1' if command.startswith('P2P_SERV_DISC_REQ ') else 'OK'
+
+        log = FakeLog()
+        radio = RadioOwner(Settings(), log, lambda _: None)
+        radio.role = 'GO'
+        radio.peers['R2'] = '02:00:00:00:00:02'
+        radio.command = Command()
+        factory = MessageFactory('run-1', 'R1')
+        hello = factory.create('R2', 'GO_HELLO', 'group-a', 1,
+                               {'members': ['R1']})
+        move = factory.create('R2', 'MOVE_REQUEST', 'group-a', 1,
+                              {'client': 'R3', 'job_id': 'j1',
+                               'destination': 'R2', 'old_epoch': 1,
+                               'deadline_utc_ms': int(time.time() * 1000) + 120_000})
+        self.assertTrue(radio.send_sd('R2', hello))
+        self.assertTrue(radio.send_sd('R2', move))
+        self.assertEqual([item[1].kind for item in radio.pending.values()],
+                         ['MOVE_REQUEST'])
+        self.assertTrue(any(command.startswith('P2P_SERV_DISC_CANCEL_REQ ')
+                            for command in radio.command.calls))
+        self.assertFalse(radio.send_sd('R2', hello))
+        self.assertEqual([item[1].kind for item in radio.pending.values()],
+                         ['MOVE_REQUEST'])
+
     def test_audit_requires_five_verified_logs_and_reports_damage(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder) / 'run-1'
