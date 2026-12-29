@@ -84,9 +84,13 @@ class LiveSelection:
             self.selected = None
             if rid is not None:
                 proxy = rid != row['go_id']
+                state = json.loads(self.gateway_state.read_text())
+                go_control_ip = (state['go_address']
+                                 if state.get('transport') == 'ethernet'
+                                 else row['members'][row['go_id']])
                 selected = {'robot_id': rid, 'ip': row['members'][rid],
                             'group_id': row['group_id'], 'run_id': row['run_id'],
-                            'control_ip': row['members'][row['go_id']],
+                            'control_ip': go_control_ip,
                             'control_path': '/live/proxy/' if proxy else '/live/'}
                 self._request(selected['control_ip'], selected['control_path'] + 'start', selected)
                 self.selected = selected

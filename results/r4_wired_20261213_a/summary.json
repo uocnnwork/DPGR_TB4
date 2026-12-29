@@ -1,0 +1,30 @@
+{
+  "run_id": "r4-wired-20261213-a",
+  "photo": {
+    "photos": 82,
+    "by_source": {
+      "R1": 10,
+      "R2": 38,
+      "R5": 34
+    },
+    "median_ms": 68.4556585,
+    "min_ms": 51.383679,
+    "max_ms": 2154.442983,
+    "mean_ms": 101.53524757317074
+  },
+  "video": {
+    "frames": 3566,
+    "by_source": {
+      "R4": 164,
+      "R1": 3181,
+      "R2": 62,
+      "R5": 159
+    },
+    "sessions": 12,
+    "active_seconds": 496,
+    "mean_active_fps": 7.189516129032258,
+    "max_one_second_fps": 8
+  },
+  "photo_latency_definition": "camera capture to Pi5 receipt via WFD and Ethernet",
+  "video_fps_definition": "Pi5 received frames in each active viewing second"
+}

@@ -1,4 +1,109 @@
-/.agents
-/.codex
-/.pytest_cache
-/taskResult
+# ==============================================================================
+# Build, Python, ROS 2, test, editor, and AI agent artifacts
+# ==============================================================================
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+/build/
+/install/
+/log/
+/dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.agents/
+.codex/
+.claude/
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*~
+*.tmp
+*.bak
+
+# ==============================================================================
+# Local lab state, runtime outputs, and intermediate process records
+# ==============================================================================
+/known_hosts
+/logs/
+/spool/
+/taskResult/
+/evidence/
+
+# ==============================================================================
+# Raw run artifacts — keep only the summary linked by README.md
+# ==============================================================================
+/runs/*
+!/runs/reimage_smoke/
+/runs/reimage_smoke/*
+!/runs/reimage_smoke/four-smoke-20261209-184308/
+/runs/reimage_smoke/four-smoke-20261209-184308/*
+!/runs/reimage_smoke/four-smoke-20261209-184308/README.md
+
+# ==============================================================================
+# Configs, launch files, and maps — allowlist only final assets
+# ==============================================================================
+/config/*
+!/config/robots.yaml
+!/config/runtime.yaml
+!/config/arena.yaml
+!/config/full_experiment.yaml
+!/config/nav2_full_experiment_r*.yaml
+!/config/dpgr-pi5-live.service
+
+/launch/*
+!/launch/dpgr.launch.py
+
+/maps/*
+!/maps/map_r1.yaml
+!/maps/map_r1.pgm
+
+# ==============================================================================
+# Tools — allowlist only essential runtime, restore, scenario, observer, and audit scripts
+# ==============================================================================
+/tools/*
+
+# Core radio/power safety restore & preflight
+!/tools/wfd_private_restore.py
+!/tools/txpower_restore.py
+!/tools/wfd_session_preflight.py
+!/tools/f0.py
+
+# Final scenarios & Pi5 observer/gateway
+!/tools/run_wfd_scenario.py
+!/tools/run_pi5_selective_live.py
+!/tools/run_pair_full_synthetic.py
+!/tools/run_live_view.py
+!/tools/live_view_start.sh
+!/tools/live_view_stream.py
+!/tools/open_pi5_web.py
+!/tools/pi5_gallery_receiver.py
+!/tools/pi5_live_control.py
+!/tools/pi5_static_photo_sender.py
+!/tools/pi5_stop_request.py
+!/tools/pi5_wfd_gateway.py
+!/tools/lidar_roam.py
+
+# Shared remote/worker helpers imported by the final scenario runners
+!/tools/f0_1_camera_probe.py
+!/tools/f0_deploy_isolated.py
+!/tools/f0_remote_probe.py
+!/tools/f1_4_agent_worker.py
+!/tools/f1_4_remote.py
+!/tools/f1_4_restore.py
+!/tools/f2_1_trial.py
+!/tools/f2_1_worker.py
+!/tools/f2_3_trial.py
+!/tools/gate2_relay_trial.py
+
+# Offline analysis, auditing & plotting
+!/tools/full_experiment_offline.py
+!/tools/f1_2_audit.py
+!/tools/f2_audit.py
+!/tools/f4_2_audit.py
+!/tools/plot_cross_group_stage_times.py

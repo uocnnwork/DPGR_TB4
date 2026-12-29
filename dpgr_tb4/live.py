@@ -380,7 +380,11 @@ class LiveCameraControl:
             def log_message(self, *_args):
                 pass
 
-        self.server = ThreadingHTTPServer((address, int(self.config.get('port', 42372))), Handler)
+        # A wired observer reaches the GO through eth0, while WFD Clients
+        # continue to use the same control server on the GO group address.
+        bind_address = ('0.0.0.0' if self.agent.membership.get().role == 'GO' and
+                        self.config.get('wired_observer') else address)
+        self.server = ThreadingHTTPServer((bind_address, int(self.config.get('port', 42372))), Handler)
         self.address, self.group_id = address, group_id
         self.server_thread = threading.Thread(target=self.server.serve_forever, daemon=True)
         self.server_thread.start()

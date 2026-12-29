@@ -249,7 +249,9 @@ class RadioOwner:
                     return next(iter(current_ids))
                 if self.initial_profile_id in ids:
                     return self.initial_profile_id
-                raise RuntimeError('ambiguous persistent P2P profiles')
+                # Multiple profiles can coexist after a MOVE. No single ID
+                # is safe for a future cross-run invitation at this point.
+                return None
             if ids:
                 return next(iter(ids))
         return None
@@ -334,7 +336,12 @@ class RadioOwner:
                 # The radio loop can issue the invitation on its next pass.
                 'mac': device_mac.lower(), 'due': time.monotonic(),
                 'attempts': 0, 'lease': int(lease_until_utc_ms),
-                'local_deadline': time.monotonic() + 12}
+                'local_deadline': time.monotonic() + 45,
+                'scan_started': False, 'peer_seen': False}
+            # A single radio cannot scan for SD peers reliably while it is
+            # accepting a returning Client through an invitation.
+            self.find_holdoff_until = max(self.find_holdoff_until,
+                                          time.monotonic() + 45)
             self.log.event('WFD_INVITATION_SCHEDULED', client=client_id,
                            peer_mac=device_mac.lower())
 
@@ -492,6 +499,20 @@ class RadioOwner:
 
     def _p2p_ops(self):
         return self.parent_command or self.command
+
+    def _reopen_p2p_ops(self):
+        """Discard a control socket after an ambiguous command timeout."""
+        if self.parent_command:
+            replacement = WpaControl(self.control_directory, 'wlan0')
+            old = self.parent_command
+            self.parent_command = replacement
+            old.close()
+        else:
+            replacement = WpaControl(self.control_directory,
+                                     self.cfg['p2p_device'])
+            old = self.command
+            self.command = replacement
+            old.close()
 
     def _find_command(self, duration_s=None):
         # The optional window is used only by bounded radio experiments.
@@ -779,18 +800,54 @@ class RadioOwner:
                         continue
                     if now < item['due']:
                         continue
+                    if not item['scan_started']:
+                        try:
+                            with self.command_lock:
+                                self._p2p_ops().request(self._find_command())
+                            item['scan_started'] = True
+                            item['due'] = now + 1
+                            self.log.event('WFD_INVITATION_PEER_FIND_STARTED',
+                                           client=client_id)
+                        except (OSError, RuntimeError, TimeoutError) as exc:
+                            item['due'] = now + 3
+                            self.log.event('WFD_INVITATION_PEER_FIND_FAILED',
+                                           client=client_id,
+                                           reason=type(exc).__name__)
+                        continue
+                    if not item['peer_seen']:
+                        item['due'] = now + 1
+                        continue
                     item['attempts'] += 1
                     item['due'] = now + 5
                     try:
                         with self.command_lock:
+                            try:
+                                self._p2p_ops().request('P2P_STOP_FIND', timeout=8)
+                            except TimeoutError:
+                                # STOP_FIND may have completed despite a lost
+                                # control reply. Use a fresh socket for INVITE.
+                                self.log.event('WFD_INVITATION_STOP_FIND_REPLY_TIMEOUT',
+                                               client=client_id)
+                                self._reopen_p2p_ops()
                             self._p2p_ops().request('P2P_INVITE group=' +
                                                     self.group_interface + ' peer=' +
-                                                    item['mac'])
+                                                    item['mac'], timeout=8)
                         self.log.event('WFD_INVITATION_REQUESTED', client=client_id,
                                        attempt=item['attempts'])
                     except (OSError, RuntimeError, TimeoutError) as exc:
+                        item['scan_started'] = False
+                        item['peer_seen'] = False
+                        if isinstance(exc, TimeoutError):
+                            try:
+                                with self.command_lock:
+                                    self._reopen_p2p_ops()
+                            except (OSError, RuntimeError, TimeoutError) as reset_error:
+                                self.log.event('WFD_INVITATION_CONTROL_RESET_FAILED',
+                                               client=client_id,
+                                               reason=type(reset_error).__name__)
                         self.log.event('WFD_INVITATION_COMMAND_FAILED',
-                                       client=client_id, reason=type(exc).__name__)
+                                       client=client_id, reason=type(exc).__name__,
+                                       detail=str(exc)[:100])
             self._check_client_link_rssi(now)
             if self.wps_rearm_due is not None and now >= self.wps_rearm_due:
                 self.wps_rearm_due = None
@@ -844,6 +901,7 @@ class RadioOwner:
             # then GO-only topologies can also exchange SD metadata.
             if (self.role == 'GO' and now >= next_find and
                     now >= self.find_holdoff_until and
+                    not self.pending_invitations and
                     not (self.pending and
                          self.cfg.get('sd_pause_find_while_pending', False)) and
                     (not self.private or
@@ -955,8 +1013,15 @@ class RadioOwner:
             if self.private:
                 self.private.configure_group(self.role, self.group_interface)
                 if self.group_is_persistent:
-                    self.private.save_profile()
+                    if self.private.save_profile():
+                        # This profile is for a future session. Do not try to
+                        # use its network ID as an invitation to another GO
+                        # later in this same MOVE cycle.
+                        self.cross_run_invite_attempted = True
                     self.cross_run_profile_id = self._saved_persistent_id()
+                    if (self.initial_profile_id is None and
+                            self.cross_run_profile_id is not None):
+                        self.initial_profile_id = self.cross_run_profile_id
             go_mac = re.search(r'go_dev_addr=([0-9a-fA-F:]{17})', raw)
             go_ip = re.search(r'go_ip_addr=([0-9.]+)', raw)
             frequency = re.search(r'\bfreq=(\d+)\b', raw)
@@ -1031,7 +1096,7 @@ class RadioOwner:
                                 self._p2p_ops().request('P2P_CONNECT ' + target_mac +
                                                         ' pbc auth join')
                             self._p2p_ops().request('P2P_LISTEN')
-                            self.invitation_wait_until = time.monotonic() + 25
+                            self.invitation_wait_until = time.monotonic() + 45
                             self.log.event('WFD_INVITATION_LISTENING',
                                            target_go=self.initial_go_id,
                                            peer_mac=target_mac,
@@ -1089,6 +1154,12 @@ class RadioOwner:
                            p2p_device_mac=mac.group(1).lower() if mac else None,
                            advertised_name=advertised,
                            go_capable=bool(go_cap and int(go_cap.group(1), 16) & 1))
+            if mac and MAC.fullmatch(mac.group(1)):
+                for client_id, item in self.pending_invitations.items():
+                    if item['scan_started'] and item['mac'] == mac.group(1).lower():
+                        item['peer_seen'] = True
+                        self.log.event('WFD_INVITATION_PEER_FOUND',
+                                       client=client_id)
             if not mac or not name or not MAC.fullmatch(mac.group(1)):
                 return
             if not go_cap or not int(go_cap.group(1), 16) & 1:
@@ -1144,9 +1215,10 @@ class RadioOwner:
                                        peer_mac=mac.group(1).lower(),
                                        group_observed=False)
                         with self.command_lock:
+                            invite_now = (self.cross_run_profile_id is not None and
+                                          not self.cross_run_invite_attempted)
                             try:
-                                if (self.cross_run_profile_id is not None and
-                                        not self.cross_run_invite_attempted):
+                                if invite_now:
                                     self.cross_run_invite_attempted = True
                                     if self.initial_role == 'CLIENT':
                                         self.initial_invite_attempts += 1
@@ -1166,7 +1238,7 @@ class RadioOwner:
                                     ' pbc persistent join freq=' +
                                     str(int(self.cfg['frequency_mhz'])))
                             except RuntimeError as exc:
-                                if not self.cross_run_invite_attempted:
+                                if not invite_now:
                                     raise
                                 self.log.event('WFD_CROSS_RUN_INVITE_REJECTED',
                                                reason=str(exc)[:80])
@@ -1183,7 +1255,7 @@ class RadioOwner:
                                     ' pbc persistent join freq=' +
                                     str(int(self.cfg['frequency_mhz'])))
                             except TimeoutError:
-                                if self.cross_run_invite_attempted:
+                                if invite_now:
                                     self.log.event('WFD_CROSS_RUN_INVITE_REPLY_TIMEOUT',
                                                    target_go=self.initial_go_id)
                                     return

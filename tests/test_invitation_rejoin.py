@@ -223,6 +223,31 @@ class InvitationRejoinTest(unittest.TestCase):
             if command == 'LIST_NETWORKS' else 'OK')
         self.assertEqual(radio._saved_persistent_id(), '3')
 
+    def test_ambiguous_move_profiles_do_not_reject_group_event(self):
+        radio = self.make_radio()
+        radio.cfg['cross_run_profile_enabled'] = True
+        radio.command.request = lambda command, timeout=3: (
+            'network id / ssid / bssid / flags\n'
+            '3\tDIRECT-old\tany\t[P2P-PERSISTENT]\n'
+            '4\tDIRECT-new\tany\t[P2P-PERSISTENT]\n'
+            if command == 'LIST_NETWORKS' else 'OK')
+        self.assertIsNone(radio._saved_persistent_id())
+
+    def test_invitation_waits_for_fresh_peer_discovery(self):
+        radio = self.make_radio()
+        radio.role = 'GO'
+        radio.group_interface = 'p2p-wlan0-0'
+        radio.group_is_persistent = True
+        lease = int(time.time() * 1000) + 60_000
+        radio.schedule_invitation('R1', '02:aa:bb:cc:dd:ee', True, lease)
+        pending = radio.pending_invitations['R1']
+        self.assertFalse(pending['peer_seen'])
+        pending['scan_started'] = True
+        radio._handle("P2P-DEVICE-FOUND 02:aa:bb:cc:dd:ee "
+                      "p2p_dev_addr=02:aa:bb:cc:dd:ee name='R1' "
+                      "group_capab=0x00")
+        self.assertTrue(pending['peer_seen'])
+
     def test_cross_run_first_join_attempts_invite_before_pbc(self):
         radio = self.make_radio()
         radio.cfg['cross_run_profile_enabled'] = True

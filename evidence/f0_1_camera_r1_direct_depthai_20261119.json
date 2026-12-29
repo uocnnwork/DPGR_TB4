@@ -1,7 +1,0 @@
-{
-  "ip": "10.11.57.171",
-  "probe": {
-    "error": "ModuleNotFoundError",
-    "detail": "No module named 'depthai'"
-  }
-}

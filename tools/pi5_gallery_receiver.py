@@ -515,7 +515,14 @@ def serve(bind, port, token, directory, gateway_state):
             if url.path == '/':
                 self.reply(PAGE, 'text/html; charset=utf-8')
             elif url.path == '/observer':
-                if (self.client_address[0] != '10.77.1.1' or
+                try:
+                    observer_state = json.loads(Path(gateway_state).read_text())
+                    go_address = (observer_state.get('go_address', '10.77.1.1')
+                                  if observer_state.get('transport') == 'ethernet'
+                                  else '10.77.1.1')
+                except (OSError, ValueError):
+                    go_address = '10.77.1.1'
+                if (self.client_address[0] != go_address or
                         self.headers.get('X-DPGR-Token') != token):
                     self.send_error(403)
                     return

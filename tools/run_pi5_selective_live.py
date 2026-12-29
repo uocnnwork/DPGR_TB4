@@ -112,7 +112,7 @@ def robot_manifest(pilot=False, go_id='R2', raw=False, full_experiment=False):
 
 def runtimes(duration, stationary=False, pilot=False, raw=False,
              default_tx_power=False, full_experiment=False,
-             synthetic_pair=False, mobile_robot=None):
+             synthetic_pair=False, mobile_robot=None, wired_go_id=None):
     template = yaml.safe_load((ROOT / 'config/runtime.yaml').read_text())
     template['run_duration_s'] = duration
     template['transport']['enabled'] = True
@@ -201,6 +201,9 @@ def runtimes(duration, stationary=False, pilot=False, raw=False,
     result = {}
     for rid in NODES:
         node = yaml.safe_load(yaml.safe_dump(template))
+        if rid == wired_go_id:
+            node['live']['pi5_wfd_ip'] = '192.168.250.2'
+            node['live']['wired_observer'] = True
         if mobile_robot is not None and rid != mobile_robot:
             # Keep all DPGR traffic/roles active; suppress only Nav2 motion.
             node['features']['mobility'] = False
@@ -319,6 +322,20 @@ def check_local_gallery():
                        'start python3 tools/open_pi5_web.py in another terminal')
 
 
+def check_r4_wired(password):
+    """Keep R4's existing eth0 address and add the observer subnet."""
+    ip = base.ROBOTS['R4']['ip']
+    result = sudo_remote(ip, password,
+                         ['ip', 'address', 'replace', '192.168.250.1/30',
+                          'dev', 'eth0'], timeout=20)
+    if result['rc'] != 0:
+        raise RuntimeError('R4 Ethernet observer address could not be set')
+    result = remote(ip, password,
+                    'ping -I eth0 -c 2 -W 2 192.168.250.2', timeout=12)
+    if result['rc'] != 0:
+        raise RuntimeError('R4 cannot reach Pi5 over Ethernet')
+
+
 def dispatch(run_id, duration, password, pilot=False, startup_wait=0,
              delays_override=None):
     delays = ({rid: 10 + 45 * index for index, rid in enumerate(NODES)}
@@ -416,6 +433,10 @@ def main():
                         help='run five robots and Pi5 with all robot motion disabled')
     parser.add_argument('--pilot', action='store_true',
                         help='one static GO; no motion, demands, MOVE or relay')
+    parser.add_argument('--one-group-wired', action='store_true',
+                        help='five stationary robots in one WFD group, Pi5 Ethernet observer, manual stop')
+    parser.add_argument('--r4-wired-bridge', action='store_true',
+                        help='R4 WFD GO, R1/R2/R5 Clients, Pi5 wired gallery on management Wi-Fi')
     parser.add_argument('--manual-stop', action='store_true',
                         help='pilot runs until uoc02 stop command; three-hour emergency restore')
     parser.add_argument('--three-robot', action='store_true',
@@ -435,6 +456,15 @@ def main():
     parser.add_argument('--synthetic-pair', action='store_true',
                         help='R1 GO, R2 Client, Pi5 observer; one synthetic demand and no camera or motion')
     args = parser.parse_args()
+    if args.one_group_wired or args.r4_wired_bridge:
+        if (args.three_robot or args.r3_only or args.four_robot or
+                args.five_robot_roam or args.full_experiment or args.synthetic_pair or
+                args.raw or args.mobile_only or
+                (args.one_group_wired and args.r4_wired_bridge)):
+            parser.error('wired observer cannot be combined with another run variant')
+        args.pilot = True
+        args.manual_stop = True
+        args.stationary = True
     if (args.three_robot or args.r3_only or args.four_robot or
             args.five_robot_roam) and not args.pilot:
         parser.error('robot pilot variants require --pilot')
@@ -452,9 +482,15 @@ def main():
                                 args.three_robot or args.r3_only):
         parser.error('--synthetic-pair cannot be combined with other variants')
     global NODES
-    go_id = ('R3' if args.three_robot or args.r3_only or args.four_robot or
+    go_id = ('R4' if args.r4_wired_bridge else
+             'R3' if args.three_robot or args.r3_only or args.four_robot or
              args.five_robot_roam else 'R1' if args.synthetic_pair else 'R2')
-    if args.three_robot:
+    if args.r4_wired_bridge:
+        NODES = ('R4', 'R1', 'R2', 'R5')
+        global PI5_SSH_TARGET, PI5_SSH_OPTIONS
+        PI5_SSH_TARGET = os.environ.get('DPGR_PI5_SSH_TARGET', 'pi5@10.11.58.233')
+        PI5_SSH_OPTIONS = []
+    elif args.three_robot:
         NODES = ('R3', 'R4', 'R5')
     elif args.r3_only:
         NODES = ('R3',)
@@ -480,7 +516,8 @@ def main():
                 .get('startup_gate', {}) if args.full_experiment else {})
         print(json.dumps({'mode': 'check_only', 'robots': list(NODES),
                           'initial_go': [go_id] if args.pilot else ['R1', 'R2'],
-                          'pi5_group': go_id,
+                          'pi5_group': None if args.r4_wired_bridge else go_id,
+                          'wired_observer_go': go_id if args.r4_wired_bridge else None,
                           'mobility': (args.mobile_only if args.mobile_only else
                                        'external LiDAR roam on R1-R5' if args.five_robot_roam
                                        else 'external LiDAR roam on R1/R2' if args.four_robot
@@ -489,6 +526,13 @@ def main():
                           'random_jobs': not args.pilot and not args.synthetic_pair,
                           'synthetic_pair': args.synthetic_pair,
                           'observer_photos': args.full_experiment,
+                          'periodic_camera_photos': args.pilot,
+                          'photo_interval_s': [9, 18] if args.pilot else None,
+                          'video_fps_cap': 10 if args.pilot else None,
+                          'observer_link': ('R4 WFD GO + Ethernet to Pi5 + Pi5 management Wi-Fi to server'
+                                            if args.r4_wired_bridge else
+                                            'Pi5 WFD + Ethernet to uoc02 + management Wi-Fi to server'
+                                            if args.one_group_wired else None),
                           'role_change': args.full_experiment,
                           'startup_gate': gate,
                           'active_duration_s': args.duration_s,
@@ -507,14 +551,18 @@ def main():
         base.NODES = NODES
         base.runtimes = lambda _duration, _mode: runtimes(
             args.duration_s, stationary=args.stationary, pilot=args.pilot,
-            raw=args.raw, default_tx_power=args.four_robot or args.five_robot_roam,
+            raw=args.raw, default_tx_power=(args.one_group_wired or args.r4_wired_bridge or args.four_robot or
+                                            args.five_robot_roam),
             full_experiment=args.full_experiment,
             synthetic_pair=args.synthetic_pair,
-            mobile_robot=args.mobile_only)
+            mobile_robot=args.mobile_only,
+            wired_go_id='R4' if args.r4_wired_bridge else None)
         base.robots_text = lambda: robot_manifest(
             args.pilot, go_id, args.raw, args.full_experiment)
         check_pi5_idle(pi5_password)
-        if args.full_experiment:
+        if args.r4_wired_bridge:
+            check_r4_wired(robot_password)
+        if args.full_experiment or args.one_group_wired or args.r4_wired_bridge:
             check_local_gallery()
         deploy_and_build(robot_password, NODES, folder)
         if args.full_experiment and not args.stationary:
@@ -525,6 +573,11 @@ def main():
         args.out = folder
         args.mode = 'pi5_selective_live'
         base.prepare(args)
+        if args.r4_wired_bridge:
+            command = ('sudo /usr/bin/python3 /home/pi5/DPGR_TB4/src/DPGR_TB4/'
+                       'tools/pi5_wfd_gateway.py start-wired-observer --run-id '
+                       + shlex.quote(args.run_id) + ' --go-id R4')
+            pi5_ssh(command, pi5_password, sudo=True)
         # Arm all five motion timers while management SSH is still available.
         # A failed radio dispatch cannot cause movement: each controller also
         # requires this run's active WFD marker and group address.
@@ -545,19 +598,25 @@ def main():
                    + 'start-client --run-id ' + args.run_id
                    + ' --go-id ' + go_id + ' --duration-s ' + str(args.duration_s + startup_wait)
                    + (' --manual-stop' if args.manual_stop else '')
-                   + (' --default-tx-power' if args.full_experiment else ''))
-        pi5_ssh(command, pi5_password, sudo=True)
+                   + (' --default-tx-power' if args.full_experiment or
+                      args.one_group_wired else ''))
+        if not args.r4_wired_bridge:
+            pi5_ssh(command, pi5_password, sudo=True)
         if args.four_robot:
             schedule_lidar_roam(args.run_id, robot_password)
         (folder / 'dispatch.json').write_text(json.dumps({
-            'run_id': args.run_id, 'robots': list(NODES), 'pi5_go': go_id,
+            'run_id': args.run_id, 'robots': list(NODES),
+            'pi5_go': None if args.r4_wired_bridge else go_id,
+            'wired_observer_go': go_id if args.r4_wired_bridge else None,
             'duration_s': args.duration_s, 'token_staged': True,
             'restore_armed': True, 'stationary': args.stationary,
             'pilot': args.pilot, 'manual_stop': args.manual_stop,
+            'one_group_wired': args.one_group_wired,
+            'r4_wired_bridge': args.r4_wired_bridge,
             'full_experiment': args.full_experiment,
             'synthetic_pair': args.synthetic_pair,
             'mobile_robot': args.mobile_only,
-            'tx_power': ('radio_default' if args.synthetic_pair or args.four_robot or args.five_robot_roam or
+            'tx_power': ('radio_default' if args.one_group_wired or args.r4_wired_bridge or args.synthetic_pair or args.four_robot or args.five_robot_roam or
                          (args.full_experiment and yaml.safe_load(
                              (ROOT / 'config/full_experiment.yaml').read_text())['tx_power_dbm'] is None)
                          else 'configured'),

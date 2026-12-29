@@ -6,6 +6,7 @@ Pi5 serves port 8088 on its wired interface. The browser-facing port is
 """
 import argparse
 import getpass
+from pathlib import Path
 import time
 from urllib.request import urlopen
 
@@ -15,14 +16,21 @@ import pexpect
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--local-port', type=int, default=18088)
+    parser.add_argument('--pi5-direct', action='store_true',
+                        help='Pi5 uses management Wi-Fi; no uoc02 SSH hop')
+    parser.add_argument('--pi5-host', default='10.11.58.233')
     args = parser.parse_args()
-    password = getpass.getpass('uoc02 SSH password: ')
+    password = getpass.getpass('Pi5 SSH password: ' if args.pi5_direct
+                               else 'uoc02 SSH password: ')
+    target = f'pi5@{args.pi5_host}' if args.pi5_direct else 'uoc-02@10.11.50.183'
+    destination = '127.0.0.1:8088' if args.pi5_direct else '192.168.250.2:8088'
     child = pexpect.spawn('ssh', [
         '-N', '-o', 'ExitOnForwardFailure=yes',
         '-o', 'StrictHostKeyChecking=accept-new',
+        '-o', 'UserKnownHostsFile=' + str(Path(__file__).resolve().parents[1] / 'known_hosts'),
         '-o', 'ServerAliveInterval=15',
-        '-L', f'127.0.0.1:{args.local_port}:192.168.250.2:8088',
-        'uoc-02@10.11.50.183',
+        '-L', f'127.0.0.1:{args.local_port}:{destination}',
+        target,
     ], encoding='utf-8', timeout=15)
     child.setecho(False)
     try:

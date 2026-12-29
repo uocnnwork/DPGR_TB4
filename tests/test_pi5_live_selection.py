@@ -58,3 +58,24 @@ def test_group_identity_and_video_cache(tmp_path):
     page = PAGE.decode()
     assert 'Chọn camera trong cụm' in page and "n<=5" in page
     assert 'DejaVu Sans' in page
+
+
+def test_wired_observer_controls_go_over_ethernet(tmp_path):
+    state = tmp_path / 'gateway.json'
+    state.write_text(json.dumps({'run_id': 'wired1', 'go_id': 'R4',
+                                 'transport': 'ethernet', 'group_interface': 'eth0',
+                                 'go_address': '192.168.250.1'}))
+    control = LiveSelection(state, 'long-enough-test-token')
+    calls = []
+
+    def request(ip, path, data=None):
+        calls.append((ip, path))
+        return ({'run_id': 'wired1', 'go_id': 'R4', 'group_id': 'group1',
+                 'members': {'R4': '10.77.1.1', 'R1': '10.77.1.2'}}
+                if path == '/roster' else {'active': True})
+
+    control._request = request
+    assert control.peers()['available'] == ['R1', 'R4']
+    assert control.select('R1')['selected'] == 'R1'
+    assert calls[-1] == ('192.168.250.1', '/live/proxy/start')
+    assert calls[0] == ('192.168.250.1', '/roster')

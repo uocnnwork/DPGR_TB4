@@ -74,6 +74,25 @@ def test_roster_start_and_move_priority(tmp_path):
         controller.stop()
 
 
+def test_wired_go_control_listens_on_ethernet_too(tmp_path):
+    token = tmp_path / 'token'
+    token.write_text('long-enough-test-token')
+    agent = FakeAgent()
+    controller = LiveCameraControl(agent, {'token_file': str(token),
+                                           'pi5_wfd_ip': '127.0.0.1',
+                                           'wired_observer': True, 'port': 0})
+    try:
+        controller.sync('127.0.0.1', 'group1')
+        assert controller.server.server_address[0] == '0.0.0.0'
+        request = urllib.request.Request(
+            f'http://127.0.0.1:{controller.server.server_port}/roster',
+            headers={'X-DPGR-Token': 'long-enough-test-token'})
+        with urllib.request.urlopen(request, timeout=2) as response:
+            assert json.load(response)['go_id'] == 'R2'
+    finally:
+        controller.stop()
+
+
 def test_go_proxies_selected_client_and_rejects_move(tmp_path, monkeypatch):
     token = tmp_path / 'token'
     token.write_text('long-enough-test-token')

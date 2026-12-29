@@ -48,7 +48,7 @@ def groups():
 def wired_ready():
     route = json.loads(run('ip', '-j', '-4', 'route', 'get', '192.168.250.1'))[0]
     if route.get('dev') != 'eth0' or route.get('prefsrc') != '192.168.250.2':
-        raise RuntimeError('Pi5 wired route to uoc02 is not 192.168.250.2 on eth0')
+        raise RuntimeError('Pi5 wired route to peer is not 192.168.250.2 on eth0')
     run('ping', '-c', '2', '-W', '1', '192.168.250.1', timeout=5)
     with urllib.request.urlopen('http://192.168.250.2:8088/status', timeout=3) as response:
         if response.status != 200:
@@ -96,6 +96,11 @@ def stop():
         return
     state = json.loads(STATE.read_text())
     unit = 'dpgr-pi5-wfd-' + hashlib.sha256(state['run_id'].encode()).hexdigest()[:10]
+    if state.get('transport') == 'ethernet':
+        run('systemctl', 'stop', unit + '-restore.timer', check=False)
+        STATE.unlink(missing_ok=True)
+        print(json.dumps({'event': 'WIRED_OBSERVER_STOPPED', 'run_id': state['run_id']}))
+        return
     interface = state.get('group_interface')
     if interface is None and len(groups()) == 1:
         interface = next(iter(groups()))
@@ -109,19 +114,51 @@ def stop():
 
 
 def stop_pilot(run_id):
-    """One command from uoc02: stop GO/Clients over WFD, then restore Pi5."""
+    """Stop the robot group through its current GO, then release Pi5."""
     state = json.loads(STATE.read_text())
     if state.get('run_id') != run_id or not state.get('group_interface'):
         raise RuntimeError('pilot run is not the active Pi5 WFD group')
     token = (ROOT / 'state/pi5-live-token').read_text().strip()
-    request = urllib.request.Request('http://' + GO_IP + ':42372/pilot/stop',
+    go_address = state.get('go_address', GO_IP)
+    request = urllib.request.Request('http://' + go_address + ':42372/pilot/stop',
         data=json.dumps({'run_id': run_id}).encode(), method='POST',
         headers={'Content-Type': 'application/json', 'X-DPGR-Token': token})
-    with urllib.request.urlopen(request, timeout=20) as response:
+    opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
+    with opener.open(request, timeout=20) as response:
         result = json.load(response)
     print(json.dumps({'event': 'PILOT_STOP_SENT', 'robots': result}), flush=True)
     time.sleep(8)
     stop()
+
+
+def start_wired_observer(run_id, go_id):
+    """Reserve Pi5's Ethernet gallery without changing its management Wi-Fi."""
+    if os.geteuid() != 0:
+        raise RuntimeError('start-wired-observer requires sudo')
+    if not re.fullmatch(r'[A-Za-z0-9_-]{1,48}', run_id):
+        raise ValueError('run-id must be 1..48 simple characters')
+    if not re.fullmatch(r'R[1-5]', go_id):
+        raise ValueError('go-id must be one of R1..R5')
+    if STATE.exists() or groups():
+        raise RuntimeError('Pi5 observer reservation or WFD group already exists')
+    wired_ready()
+    state = {'run_id': run_id, 'go_id': go_id, 'role': 'OBSERVER',
+             'transport': 'ethernet', 'group_interface': 'eth0',
+             'go_address': '192.168.250.1', 'manual_stop': True,
+             'started_utc_ns': time.time_ns()}
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    STATE.write_text(json.dumps(state, indent=2) + '\n')
+    unit = 'dpgr-pi5-wfd-' + hashlib.sha256(run_id.encode()).hexdigest()[:10]
+    try:
+        run('systemd-run', '--quiet', '--collect', '--unit=' + unit + '-restore',
+            '--on-active=10800s', '--timer-property=AccuracySec=1s',
+            '/usr/bin/python3', str(SOURCE), 'stop')
+        if run('systemctl', 'is-active', unit + '-restore.timer', check=False) != 'active':
+            raise RuntimeError('wired observer restore timer did not arm')
+    except Exception:
+        STATE.unlink(missing_ok=True)
+        raise
+    print(json.dumps({'event': 'WIRED_OBSERVER_READY', **state}))
 
 
 def start_client(run_id, go_id, duration, discovery, frequency,
@@ -204,6 +241,9 @@ def main():
     start.add_argument('--discovery-s', type=int, default=65)
     start.add_argument('--frequency-mhz', type=int, default=5200)
     start.add_argument('--default-tx-power', action='store_true')
+    wired = sub.add_parser('start-wired-observer')
+    wired.add_argument('--run-id', required=True)
+    wired.add_argument('--go-id', required=True)
     sub.add_parser('stop')
     stop_cmd = sub.add_parser('stop-pilot')
     stop_cmd.add_argument('--run-id', required=True)
@@ -217,6 +257,8 @@ def main():
         start_client(args.run_id, args.go_id, args.duration_s,
                      args.discovery_s, args.frequency_mhz, args.manual_stop,
                      args.default_tx_power)
+    elif args.action == 'start-wired-observer':
+        start_wired_observer(args.run_id, args.go_id)
     elif args.action in ('stop', 'stop-pilot'):
         if os.geteuid() != 0:
             parser.error('stop requires sudo')

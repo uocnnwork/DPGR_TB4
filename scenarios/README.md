@@ -1,4 +1,11 @@
-# Ba kịch bản WFD, chạy một lệnh
+# Các kịch bản WFD
+
+Lượt một cụm có R4 làm GO, R1/R2/R5 gửi ảnh qua WFD, R4 chuyển dữ liệu bằng
+Ethernet tới Pi5 đang giữ Wi-Fi quản trị: [10_r4_wired_gallery.md](10_r4_wired_gallery.md).
+
+Kịch bản một cụm gồm năm robot và hai Pi để gửi ảnh định kỳ, chọn live trên web:
+[08_one_group_wired_observer.md](08_one_group_wired_observer.md). Xem cấu hình
+không phát WFD bằng `./scenarios/08_one_group_wired_observer.sh`.
 
 Lượt thực nghiệm năm robot di chuyển với hai cụm và Pi5 quan sát có mã nguồn/hướng dẫn riêng tại [06_full_dpgr.md](06_full_dpgr.md). Cấu hình đó hiện mới được kiểm thử tĩnh, chưa chạy trên phần cứng.
 
